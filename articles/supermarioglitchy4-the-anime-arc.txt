@@ -1,0 +1,172 @@
+<center>{{Quote|bgcolor = The Anime Arc| text = Mario and friends pay the ultimate price in a war waged against anime.|saidby = Official Description}}
+</center>{{Controversial|story arc|reason=Divisive tone and outcome, [[Desti]]'s death, and split opinions regarding [[Meggy Spletzer|Meggy]] and her redesign in the finale}}{{Spoilers|article|an intensive story arc}}
+{{Story Tab|background = -webkit-linear-gradient(0deg,Red,Orange,#c756f4,#00561b,#00561b,Yellow)}}
+{{Infobox Arc
+|title = [[File:The Anime Arc Logo.png|center|250px]]
+|image = Anime Arc.jpg
+|imagecaption = The arc's fanmade poster.
+|number = 3
+|premiere = March 16, 2019 (''[[SMG4: Mario and the Anime Challenge|Mario and the Anime Challenge]]'')
+|finale = June 8, 2019 (''[[SMG4: Final Hours|Final Hours]]'')
+|episodes = 12
+|protagonists = *[[Fishy Boopkins]]
+*[[Mario]]
+*[[Meggy Spletzer]]
+*[[Axol]]
+*[[Desti]]
+|antagonist = *[[Francis]]
+*[[Peach Toadstool]]
+*[[Desti]] <small>(redeemed)</small> 
+*[[Anime Cartel]]
+|previous = ''[[The Rapper Bob Arc]]''
+|next = ''[[The SMG4 Cosmology Lore]]''/''[[The YouTube Arc]]''
+|caption=Fanmade Poster
+|postpremiere=June 15, 2019 (''[[SMG4: Mario Does The Chores|Mario Does The Chores]]'')|postfinale=February 29, 2020 (''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]]'')}}
+'''''The Anime Arc''''' is a science fiction adventure comedy-drama story arc and the third major story arc in the ''[[SMG4 (series)|SMG4]]'' series, after the [[The Waluigi Arc|Waluigi Arc]] and the [[The Rapper Bob Arc|Rapper Bob Arc]]. Its episodes are part of a story involving the '''[[Anime Crisis]]''', which serves as the main storyline of the arc. The crisis involves two major events: One, [[Peach Toadstool|Peach]]'s banning of all anime after [[Bob Bobowski]] destroys her castle and, two, a wide-scale kidnapping of [[Inkling|Inklings]] orchestrated by [[Francis]] and the [[Anime Cartel]]. It is the most well-known arc in the series, setting a standard in future arcs.
+
+It is also the only major story arc in [[Season 9]], though it is referenced by future episodes in the rest of the season and in [[Season 10]]. Spanning 12 episodes across 3 months, it is tied in length with the [[Genesis Arc]] and is the first arc to have two plots with two viewpoints, as well as the first one to have more than one major antagonist. It is followed by [[The YouTube Arc|YouTube Arc]], the first arc of the [[The SMG4 Cosmology Lore|Cosmology Saga]].
+<div style="display:block;width:100%;left:60px;z-index:-1;position:fixed;top:-710px;bottom:0px">[[File:Anime Arc.jpg|1461px]]</div>
+==Synopsis==
+Two major catastrophes both centered around anime begin to wreak havoc upon the SMG4 world. From an anime ban to a massive kidnapping of Inklings, the crew must travel to Japan to receive help from [[Axol|a famous manga artist]] and figure out a plan. When [[Francis|a much greater evil]] is plotting the madness behind the scenes, Meggy and her friends plan to stop the catastrophes and bring an end to the crisis and justice to all things anime, not knowing that it would resulting [[Desti|significant casualties]].
+
+==Plot==
+{{Main|The Anime Arc/Plot}}
+
+==Episodes==
+===Pre-Arc===
+*[[SMG4: If Mario Was In... Splatoon]] {{Minor}}
+*[[SMG4: AREA 64]]
+*[[SMG4: Mario waits for pizza]] {{Minor}}
+*[[SMG4: If Mario Was In... Splatoon 2]]
+*[[SMG4: The Mario Carnival]]
+*[[SMG4: Mario Goes to the Fridge to Get a Glass Of Milk]]
+*[[SMG4: Super Challenge 64]]
+*[[SMG4: Mario's Prison Escape]]
+===Main Episodes===
+====Part 1: The Anime Ban====
+{{EpisodeheadingArc}}
+{{Episodelist2|1|[[File:SMG4 Mario and the Anime Challenge|140px]]|[[SMG4: Mario and the Anime Challenge|Mario and the Anime Challenge]]|March 16, 2019|[[Mario]] and friends have a contest on who can be the most weeb. Who do you think won?}}
+{{Episodelist2|2|[[File:SMG4 Mario's Illegal Operation|140px]]|[[SMG4: Mario's Illegal Operation|Mario's Illegal Operation]]|March 23, 2019|Anime has been banned in the Mushroom Kingdom! What will [[Mario]] and [[Fishy Boopkins|Boopkins]] do for that sweet 2D?}}
+{{Episodelist2|3|[[File:SMG4 Mario's Lemonade Stand|140px]]|[[SMG4: Mario's Lemonade Stand|Mario's Lemonade Stand]]|March 30, 2019|[[Mario]] opens up a lemonade stand to make some money... only things don't go as planned.}}
+{{Episodelist2|4|[[File:SMG4 The Japan Trip|140px]]|[[SMG4: The Japan Trip|The Japan Trip]]|April 6, 2019|[[SMG4]] and friends spend a day in [[Japan]]... but things don't go exactly as planned.}}
+{{Episodelist2|5|[[File:SMG4 Meggy's Bootcamp|140px]]|[[SMG4: Meggy's Bootcamp|Meggy's Bootcamp]]|April 13, 2019|Meggy pushes [[Mario]], [[Tari]] and [[Luigi]] to their limits as she puts them through intense, Splatoon style training.}}
+{{Episodelist2|6|[[File:SMG4 The Mario Showdown|140px]]|[[SMG4: The Mario Showdown|The Mario Showdown]]|April 20, 2019|[[Mario]] and friends team up to fight a growing threat. But... they may prove to be too strong for them!}}
+{{Episodelist2|7|[[File:SMG4 Mario Saves Anime|140px]]|[[SMG4: Mario Saves Anime|Mario Saves Anime]]|April 27, 2019|It's time... time to unban anime.}}
+
+====Part 2: The Missing Inklings and the [[Battle of Anime Island]]====
+{{EpisodeheadingArc}}
+{{Episodelist2|8|[[File:SMG4 The Splatfest Incident|140px]]|[[SMG4: The Splatfest Incident|The Splatfest Incident]]|May 4, 2019|Finally, [[Splatfest]] day has come! But wait... things are... different?}}
+{{Episodelist2|9|[[File:SMG4 The Inkling Disappearances|140px]]|[[SMG4: The Inkling Disappearances|The Inkling Disappearances]]|May 11, 2019|[[Meggy Spletzer|Meggy]] is missing. What lengths will [[Mario]], [[SMG4]] and friends go to find her?!}}
+{{Episodelist2|10|[[File:SMG4 Mario And The Experiment|140px]]|[[SMG4: Mario And The Experiment|Mario And The Experiment]]|May 25, 2019|Mario and friends are off to save Meggy. But what has happened to her?}}
+{{Episodelist2|11|[[File:SMG4-SMG4 World War Mario|140px]]|[[SMG4: World War Mario|World War Mario]]|June 1, 2019|[[Mario]] and friends [[Battle of Anime Island|storm Anime Island]] in an attempt to rescue [[Meggy Spletzer|Meggy]] & [[Desti]].}}
+{{Episodelist2|12|[[File:SMG4 Final Hours|140px]]|[[SMG4: Final Hours|Final Hours]]|June 8, 2019|The grand finale to the anime arc. What a crazy journey this has all been. We sincerely hope you all enjoyed it.}}
+
+===Post-Arc===
+*[[SMG4: Mario Does The Chores]] {{Note|Post-Arc Beginning}}
+*[[SMG4: Mario Works at Mcdonalds]]
+*[[SMG4: Stupid Mario Maker 2]]
+*[[SMG4: There's Something Up With Meggy...]]
+*[[SMG4: A Day In The Life Of Everyone]]
+*[[SMG4: Treasure Hunt With The Bois]]
+*[[SMG4: Mario and The Lost City...]]
+*[[SMG4: The Day SMG4 Posted Cringe]]
+*[[SMG4: The Minecraft Plague]]
+*[[SMG4: If Mario Was Smart]]
+*[[SMG4: The Grand Festival]]
+*[[SMG4: Mario School Club]]
+*[[SMG4: Bowser Loses Custody Of His Children]]
+*[[SMG4: Mario's Magical TV]] {{Note|represented poorly}}
+*[[SMG4 Movie: Meggy's Destiny]] {{Note|post-arc ending}}
+
+===Related===
+*[[A genuine message to our fans]]
+*[[SMG4: 3 MILLION SUB FAN COLLABORATION!]]
+*[[About the Anime Arc]]
+*[[Meggy's Destiny - ANNOUNCEMENT TRAILER]]
+*[[SMG4: War of the Simps]] (mentioned)
+*[[Mario Plays: Smash Or Pass]] (Referenced)
+*[[SMG4: Welcome To Mario Mart™|SMG4: Welcome to Mario Mart™]]
+*[[SMG4: The Meme Games 2022]]
+*[[SMG4: SMG4 Gets Sued]]
+*[[SMG4: Mario Can't Play With You Anymore...]]
+*[[SMG4: If Mario Was In... Splatoon 3]]
+
+==Trivia==
+*This is the first arc on SMG4's channel:
+**To not to have a character's name in the title.
+**To follow two different viewpoints until [[SMG4: The Mario Showdown]].
+**To have two parts, with the first about un-banning anime and the second about rescuing Meggy, Axol, Desti, and the Inklings from the Anime Cartel.
+**In which [[Bowser]] does not play a role. However, Bowser is present at [[Desti]]'s funeral in [[SMG4: Final Hours]], albeit without a speaking role.
+***It is also the first arc in which [[Waluigi]] does not play a major role, though he does have a brief minor appearance in [[SMG4: Mario's Lemonade Stand]].
+***Additionally, it is the first in which [[Toad]], [[Wario]], and [[SMG3]] are not present at all.
+**To have a character or multiple characters officially killed, those being [[Desti]], who was impaled to death by False Sephiroth's Masamune and [[Francis]] who was, at the end of the arc, in that same episode, absorbed by the Ink Zuccer 2000 and exploded from Super Saiyan God Goku's self-destruct which destroyed Anime Island along with everyone who was still on the island.
+**In which an antagonist is not redeemed, with [[Francis]] instead being killed in an explosion.
+*[[Hideo Kojima]] appeared in almost every single episode, usually briefly, most likely as a reference to him being born in Japan where anime originated.
+*During the first two episodes of the arc, it was originally entitled the anime prohibition arc but was later renamed.
+*Also in the beginning of the arc, this was going to remove Saiko at first but was changed.
+*This arc did not have an episode on May 18 as this is due to the fact that SMG4 released his [[SMG4: 3 MILLION SUB FAN COLLABORATION!|Collaboration Special]] special on May 18 to commemorate his channel having 3 million subscribers.
+*The anime ban in the arc is probably inspired by the {{W|Directive on Copyright in the Digital Single Market|Article 13 of the Directive on Copyright in the Digital Single Market}}, or the European Union's meme ban, which has tech firms responsible to take down any content posted without permission. Coincidentally, just like the anime ban, Article 13 failed.
+*After the events of [[SMG4: The Splatfest Incident]], the channel banner had a hole where [[Meggy Spletzer|Meggy]]'s face is.
+**After the events of [[SMG4: Final Hours]], the channel banner was changed again to feature only [[Mario]] and [[SMG4]].
+***Later, before the release of [[SMG4: A Day In The Life Of Everyone]], the channel was renovated to be renamed SMG4 // Glitch Productions and the channel banner was updated yet again to feature the main cast on the left side (with [[Meta Runner]] characters on the right side and [[Luke Lerdwichagul]], [[Kevin Lerdwichagul|Kevin]] and the [[Glitch Productions]] logo in the center), including Human [[Meggy Spletzer|Meggy]] and [[Axol]].
+*This is widely regarded as the second darkest arc in the series only behind the Genesis Arc, due to a genuinely serious villain, high stakes, the first permanent death and a bunch of scenes that are actually played for horror.
+*As of April 2023, this is currently the longest arc on the channel, with the foundations of it being set up in much earlier videos.
+*Much like The Waluigi Arc, it deals with a character being permanently altered from what they were before as a lasting consequence, with Waluigi retaining his new powers even after his reformation, and Meggy being drained completely of her ink, becoming an anime-esque human girl as a result, much to her horror.
+*This arc contains depressing, darkest, and traumatizing themes which also includes [[Desti|someone]] dying seriously at the end of the arc. 
+*This is the first arc where a character ([[Meggy Spletzer|Meggy]]) gets redesigned at the finale episode. The second will be [[The Lawsuit Arc]], also this is the last standalone arc until that said arc as the [[The YouTube Arc|next arc]] will be a part of [[The SMG4 Cosmology Lore]]. 
+*According to SMG4 and Kevin in the video [[About the Anime Arc]], the arc was originally supposed to be focused on [[Fishy Boopkins]]. He was also supposed to be part of the [[Anime Cartel]] from the video [[SMG4: Mario's Illegal Operation]].
+*The Anime Arc is the most prominent story arc in the series as there are numerous references in post-arc episodes, including in movies like ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]]'' and [[SMG4 Movie: WESTERN SPAGHETTI|''Western Spaghetti'']]. Events from [[the Waluigi Arc]] and [[The Rapper Bob Arc]] are barely mentioned again.
+*This is the first arc on SMG4's channel to end on a bittersweet note, considering the fact that, while Francis and the Anime Cartel were defeated and all the inklings were saved, everyone attended Desti's funeral. The second was Genesis Arc in which after Eldritch Ax0l/Niles was defeated (although it only caused him and SMG0 to be separated and made Niles latch on Melony while SMG0 was sent back into the depths of the God Box which started the Revelations Arc) and the universe was saved, Axol has been killed and died. 
+*Technically speaking, [[Bob Bobowski]] was the one who started the arc in the first place, as his anime-inspired recklessness is what destroyed [[Peach's Castle]] and caused [[Peach Toadstool|Peach]] to ban anime in the first place.
+*In a way, Boopkins was at fault for the second half of the Anime Arc, due to him mentioning the workings of Inkweaver to the Anime Cartel, who proceeded to kidnap all the Inklings and eventually led to the death of Desti.
+*According to [[2019 Was The Biggest Year Of My Life]], Luke said that originally, Axol was supposed to be the villain of the arc that involved the kidnapping of the Inklings but could not find a good reason for his motives. So he and Kevin eventually made Axol a hero and gave that idea to Francis instead. It was until the [[Genesis Arc]] where Axol played as a villain, albeit possessed by [[Niles|Niles/]][[SMG0|Eldritch SMGO]]. 
+*Despite banning anime in the first place, [[Peach Toadstool|Peach]] had very minimal screen time, appearing in only three episodes with [[SMG4: Mario Saves Anime]] being her only speaking appearance. She doesn’t even appear at Desti’s funeral.
+*This is the only official arc to not include a musical number of some kind, as the Waluigi Arc, Youtube Arc, Genesis Arc and the Lawsuit Arc had a rap battle during WOTFI, and The Rapper Bob Arc had the Ultimate Diss Track and Darkest Hour. 
+*This is one of the only three arcs to not have a WOTFI as the finale, the other being [[The Rapper Bob Arc]] and [[Revelations Arc]].
+*This is currently the only arc that did not end with an annual special episode since [[The Waluigi Arc]], [[The YouTube Arc]], [[Genesis Arc|The Genesis Arc]] and [[The Lawsuit Arc]] ended with a [[War of the Fat Italians (series)|War of the Fat Italians]] episode, [[The Rapper Bob Arc]] ended with a [[Christmas Specials|Christmas Special]] and [[Revelations Arc|The Revelations Arc]] ended with a [[SMG4 Movie: REVELATIONS|movie]].
+**However, the final episode hold the record for the longest regular episode (that isn't part of an another series or isn't a movie).
+==Characters==
+===Main Characters===
+*[[Meggy Spletzer]] {{Note|Main Protagonist}}
+*[[Mario]] {{Note|1st Deuteragonist}}
+*[[Fishy Boopkins]]{{Note|2nd Deuteragonist}}
+*[[Saiko Bichitaru]]{{Note|3rd Deuteragonist}}
+*[[Desti]]{{Note|4th Deuteragonist}}
+===Major Characters===
+*[[SMG4]]
+*[[Francis]]{{Note|Antagonist (Part 2)}}
+*[[Peach Toadstool]]{{Note|Antagonist (Part 1)}}
+*[[Tari]]
+*[[Swagmaster6969696969]]
+*[[Chris Gordman]]
+*[[Luigi]]
+*[[Bob Bobowski]]
+*[[Axol]]{{Note|Debut}}
+*Anime Drawings{{Note|Axol's and Francis'}}
+*[[Anime Cartel]]
+*[[Anime Secret Service]]
+===Minor Characters===
+*[[Lemmy Koopa]]
+*[[Jeeves]]
+*[[Shroomy]]
+*[[Jotaro Kujo]]
+*[[Marie]]
+*[[Callie]] 
+*[[Hatsune Miku]]
+===Gallery===
+<gallery>
+Mural.jpg|The channel banner in Part 2 of the Anime Arc, with Meggy's face burnt away.
+The Anime Arc.png|Unofficial Logo for the Anime Arc (by OverDriver05).
+The Anime Arc Logo.png|Unofficial Logo for the Anime Arc (by HeroesSquad).
+File:E-da95sXEAgKWoc.jpg|Fanmade poster 2
+</gallery>
+
+{{The Anime Arc}}
+[[Category:Arcs]]
+[[Category:The Anime Arc]]
+[[Category:A to Z]]
+[[Category:Bloopers]]
+[[Category:Season 9]]
+[[Category:Bloopers made in 2019]]
+[[Category:Playlist]]
+[[Category:Splatoon]]
