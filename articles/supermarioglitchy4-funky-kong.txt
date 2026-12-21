@@ -1,0 +1,107 @@
+{{Character Tab 2|SMG4|background=#784808|History=yes}}
+<choose uncached="">
+<option>{{Quote|text = <font color="brown">"How do you think this will end?"</font> <br /> <font color="red">"It will end with Mario getting his friends back! YOU BIG MONKEY!!"</font>|saidby = Lawyer Kong when asking [[Mario]] how he thinks their confrontation will end|source=[[SMG4: Goodbye, SMG4]]}}</option>
+<option>{{Quote|text = <font color="brown">"Screw this! Whats the point of being a Nintendo Lawyer if Nintendo doesnt even believe in me!!!"</font> <br /> '''*Turns back into Funky Kong*'''<br><font color="brown">"Im gonna go and dance to funky music and sell weapons instead."</font>|saidby = Lawyer Kong after being defeated by the [[SMG4's Gang]]|source=[[SMG4: War Of The Fat Italians 2022]]}}</option>
+</choose>
+{{Character Infobox
+|name=Funky Kong<br>[[File:Donkey Kong Icon.png|link=wikipedia:Donkey Kong|This character originates from the Donkey Kong franchise|25px]] [[File:SMG4 Icon.svg|link=SMG4 (series)|This character's lawyer persona originates from the SMG4 series|25px]]
+|T1 = Funky Kong
+|1st Tab = <gallery>
+Funky Kong artwork.webp|Nintendo
+Funky Kong Render.png|GMOD
+</gallery>
+|T2 = Lawyer Kong
+|2nd Tab = <gallery>
+Lawyer Kong Blender Render.png|Blender
+LawyerKongGMOD.png|GMOD
+</gallery>
+|first = [[SMG4: Mario VS Donkey Kong]]<br>[[SMG4: SMG4 Gets Sued]] {{Note| As Lawyer Kong}}
+|last = [[SMG4: War Of The Fat Italians 2025]] {{Note| As Lawyer Kong}}<br>[[SMG4: THE END]] {{note|As Normal}}
+|friends = [[Donkey Kong]]<br>[[Diddy Kong]]<br>[[Chunky Kong]]<br>[[Lanky Kong]]<br>[[Shigeru Miyamoto]]<br>[[Inkling Police Department]]<br>[[SMG4]]<br>[[Mario]]<br>[[Luigi]]<br>[[Meggy Spletzer]]<br>[[SMG3]]
+|enemies = [[SMG4's Gang]] <small>(formerly)</small>
+|inspiration = Himself<br>O'Brien from ''Nineteen Eighty-Four'' novel (role in Lawsuit Arc)<br>[https://www.youtube.com/watch?v=KNnBY_z-ZmQ ''Lawyer Kong is Here!''] video
+|voice = Toshihide Tsuchiya<br>George Andreas<br>Text-to-Speech DK Rap Voice
+|occupation=NFT Salesman (formerly)<br>Lawyer of the Nintendo Corporation (possibly formerly)<br>Arms Dealer<br>|powers=Authority<br>
+Superhuman strength<br>
+Leadership<br>
+Fighting skills<br>
+Charisma<br>
+Immense wealth and resources<br>
+Lawyer Skills and Knowledge
+|goal=To get rid of the non-Nintendo Mushroom Kingdom citizens (partially succeeded as of [[SMG4: NINTENDO HAS CLAIMED THIS VIDEO]], but later failed in [[SMG4: Goodbye, SMG4]])<br>Turn Mushroom Kingdom into a dictatorship of Nintendo HQ (partially succeeded as of [[SMG4: NINTENDO HAS CLAIMED THIS VIDEO]], but later failed in [[SMG4: War Of The Fat Italians 2022]])<br>Brainwash the imprisoned Nintendo Mushroom Kingdom citizens in firewall into how they were before SMG4 arrived (partially succeeded as of [[SMG4: Mario Can't Play With You Anymore...]], but later failed in [[SMG4: Breaking Luigi]])<br>Imprison grey area non-Nintendo Mushroom Kingdom citizens (failed)<br>Shut down SMG4's YouTube channel and permanently, even if it means deleting the SMG4verse with it (partially succeeded as of [[SMG4: NINTENDO HAS CLAIMED THIS VIDEO]], but later failed in [[SMG4: War Of The Fat Italians 2022]])
+|fate=Returned to his old persona, Funky Kong, after losing the trial as Lawyer Kong, deciding to quit and dance to funky music and sell weapons instead.
+|alias=Fat Ape (by Meggy)<br>Big Monkie (by [[SMG4]])
+|nationality=DK Isle<br>Mushroom Kingdom
+|alignment=Good (as Funky kong)
+Neutral/Bad (as Lawyer kong)
+|alliance=Nintendo (as Lawyer Kong)|home=Mushroom Kingdom|family=Kong Family|victims=Non-Nintendo IP Characters (Temporarily)
+|minions=Nintendo Ninjas (as Lawyer Kong)
+|likes=Being Funky<br>Dancing to Funky Music<br>Guns<br>Nintendo and its IPs being as they should be (as Lawyer Kong)
+|dislikes=SMG4 using Mario and co to make videos/content (As Lawyer Kong)
+|weapons=Various Firearms<br>D.M.C.A.s (as Lawyer Kong)
+|international_voice=Juan Carlos Tinoco (Latin spanish)
+|age=43
+|height=300% bigger and heaviest than Bob Bobowski and Francis|quote="You Are Legally Dead!"|status=Alive (as Funky Kong)|gender=Male}}
+'''Funky Kong''' is an ape (though he is also a monkey according to himself) from the ''Donkey Kong'' series and recurring character in the [[SMG4 (series)|SMG4 series]]. As '''Lawyer Kong''', he serves as one of the two main antagonists (alongside [[Niles]]) of [[Season 12]], serving as the main antagonist of [[The Lawsuit Arc]].
+
+He is the former corrupt lawyer working on behalf of a stricter and progressively more draconian [[Nintendo Headquarters|Nintendo]], aiming to kick SMG4 and all of the series' influence and aspects out in order to restore the SMG4verse's iteration of Mushroom Kingdom to its original status as Nintendo's Mushroom Kingdom in order for make it possible for his bosses in Nintendo to make more games in peace. 
+
+In the aftermath of the [[SMG4 v. Nintendo]] lawsuit, Lawyer Kong is eventually defeated and decides to give up his lawyer job and go back to his old ways of playing funky music and selling weapons.
+
+His lawyer persona temporarily makes a return in [[SMG4: War Of The Fat Italians 2025]] alongside the other main SMG4 villains to take down the SMG4 crew, which didn't last long as he was defeated and taken back to his own point in time. 
+
+===Appearance===
+In his normal appearance, he wears a white tank top, red bandana, and ripped shorts. As Lawyer Kong, he resembles his normal self, but with a Nintendo head bandana and a small gray top hat on his head, matched with an unbuttoned short-sleeved suit (with a black belt and yellow buckle without the trousers) with two buttons but still including the short-sleeved white shirt and black tie. Lawyer Kong has 8 fingers and toes, similar to [[Chunky Kong]].
+
+===Personality===
+Although Lawyer Kong claimed to want to restore the Mushroom Kingdom after SMG4's influence had corrupted its inhabitants, notably Mario, he held a callous disregard for all the non-Nintendo characters such as Meggy, referring to them as a 'disease' and aimed to segregate them from the Nintendo characters. His lack of empathy is also clear when the DMCA is signed as he takes pleasure in seeing the majority of the SMG4 cast perish.  
+
+As an oppressive and crooked attorney, Lawyer Kong is not hesitant to resort to underhanded methods to keep Mario and Nintendo in order, such as relying on ninja minions, Inkopolis' police force and even forcibly knocking Meggy's documents away from her to prevent her from disputing the Super DMCA in time. 
+
+==Criminal Record / Law Violations==
+As Lawyer Kong, despite being a lawyer, he violated some laws in order to get rid of almost every non-Nintendo character/IP, including [[SMG4]] and his influence. However, all of these charges may have been dropped after he redeemed himself as Funky Kong following his defeat.
+* '''Abuse of Office:''' He abused his position to destroy many people's happy lives who were ultimately doing nothing illegal.
+* '''Attorney's Incompetence:''' He was so incompetent that he didn't want to give SMG4 a chance to survive and didn't let Meggy finish speaking so she could dispute the Super DMCA.
+*'''Attempted Genocide:''' He attempted to kill all non-Nintendo characters using the Super DMCA.
+*'''Attempted Omnicide:''' As Judge Kirby begins the trial, Lawyer Kong plans to shut down SMG4's Channel permanently if he wins, even if it means it could potentially wipe out the entire universe with it. He would've succeeded if SMG4 and his gang hadn't won.
+
+==Trivia== 
+*His role seems to be inspired from O'Brien, the main antagonist from George Orwell's British dystopian science fiction novel, ''{{W|1984}}''.
+*He's the third person who's against SMG4 and his channel, the first being [[SMG3]] who used to want to copy or steal SMG4's content and the second being [[Susan Wojcicki]], who demonetized SMG4's videos. However, Lawyer Kong needed the help of his employer, Shigeru Miyamoto.
+* Lawyer Kong is the second arc villain to have succeeded in their goal at some point, the first was [[SMG3]] in the [[The YouTube Arc]].
+*Lawyer Kong is the fifth arc villain to be redeemed, the first being [[Waluigi]] in the [[The Waluigi Arc|Waluigi Arc]], the second being [[Bob Bobowski|Bob]] in the [[The Rapper Bob Arc|Rapper Bob Arc]], the third being [[Peach Toadstool|Princess Peach]] in the first part of [[The Anime Arc]], and [[SMG3]] during [[The SMG4 Cosmology Lore]].
+*As Lawyer Kong, he shares a few similarities to [https://ducktales.fandom.com/wiki/Bradford_Buzzard Bradford Buzzard] from ''Ducktales''. 
+**Both are against their series' respective main characters, for their main aspects (Scrooge McDuck because of his adventures for Bradford, SMG4 because of his use of Mario for Lawyer Kong.) 
+**Both also believe these things are bad (Bradford believed that adventures cause chaos, while Lawyer Kong wanted SMG4 sued for using Mario). 
+**Both separated the main character from their friends to prevent them from moving forward (Bradford tricks Della into going to the moon in order to break Scrooge’s spirit, Lawyer Kong uses the firewall to block out SMG4 and Meggy in order to have the Mario games made without any interruption) 
+**They had to use a magic sheet of paper in their attempts to end the fun (the [https://ducktales.fandom.com/wiki/Papyrus_of_Binding Papyrus of Binding] for Bradford to stop Scrooge from adventuring, the [[Super DMCA]] for Lawyer Kong to terminate all the non-Nintendo characters including SMG4), 
+**Both claimed that they were doing this for good intentions, whilst almost succeeding in their plans but failed due to small details they missed (Lawyer Kong failed because Meggy was able to hide the Parody contract in Mario's hat to deliver to Kirby while Bradford Buzzard failed due to Scrooge McDuck pointing out a loophole thus breaking the Papyrus of Binding). 
+***However, a major difference they have is that while Lawyer Kong gave up and turns back into Funky voluntarily, Bradford is forcibly turned into a regular bird for his actions.
+*Throughout the entire Lawsuit Arc, Lawyer Kong has likely committed more real life crimes than anyone else did throughout the entire arc. The full list of his crimes throughout the Lawsuit Arc is in [https://www.youtube.com/watch?v=CTHX0HsXUkc this video]. 
+*Lawyer Kong is the final major villain in the series to NOT have any [[Demonic Goop|affi]][[Oneshot Wren|liat]][[Marty|ion]] [[Mr. WPNZ|with]] [[Mr. Puzzles]]. 
+
+==GMOD models==
+{{Removed Models}}
+*{{GMOD|160323666|<s>Funky Kong</s>}}
+**{{GMOD|3316792542|Funky Kong - different model, included in the Rareware All-Stars (REUPLOAD)}}
+*{{GMOD|2879656746|<u>Lawyer Kong</u>}}
+{{Character Navbox}}
+[[Category:Characters]]
+[[Category:Minor Characters]]
+[[Category:Males]]
+[[Category:Game Characters]]
+[[Category:Kongs]]
+[[Category:Animals]]
+[[Category:A to Z]]
+[[Category:T-Pose Zombies]]
+[[Category:Nintendo]]
+[[Category:Arc-based characters]]
+[[Category:The Lawsuit Arc]]
+[[Category:Nintendo employees]]
+[[Category:Season 12]]
+[[Category:Antagonists]]
+[[Category:Villains]]
+[[Category:Main Antagonists]]
+[[Category:Season 7 Debuts]]
+[[Category:Redeemed Antagonists]]
+[[Category:Season 12 Debuts]]
