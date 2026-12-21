@@ -1,0 +1,450 @@
+{{DISPLAYTITLE:<b style="background: linear-gradient(to right,#000000,Yellow,#00ffe1,#1aff00,#f79cf4,Red,Blue,#000000); -webkit-text-fill-color: transparent; -webkit-background-clip: text;">Mr. Puzzles</b>}}{{Featured article}}
+{{Character Tab 2|History=yes|appearances=yes|background = -webkit-linear-gradient(0deg,#000000,Yellow,#00ffe1,#1aff00,#f79cf4,Red,Blue,#000000)|relationships=Yes}}
+<choose uncached="">
+<option>{{Quote|text=Like you, Meggy! Your performance in Western Spaghetti brought me to tears! Watching you '''DIE OVER AND OVER —''' oh, the emotion was so '''RAW!''' And SMG4! Who knew you could play an antagonist so ''well?'' High marks from me. You are all the best cast a producer can ask for!|saidby=Mr. Puzzles mocking both Meggy and SMG4|source=[[SMG4 Movie: PUZZLEVISION|PUZZLEVISION]] (2024)}}</option>
+<option>{{Quote|text='''YOU!!!''' You somehow continue to come up with UNIQUE and creative ways '''TO RUIN MY LIFE!!!''' I will GET YOU, MARIO! '''I'LL GET ALL OF YOU!!!'''|saidby=Mr. Puzzles expressing his hatred to [[Mario]] and his friends|source=[[A Night At SMG4's…]] (2024)}}</option>
+<option>{{Quote|text=I was so foolish… All this time I was chasing 5-star ratings and fame… '''HA!''' Fame is but a fleeting shadow. What I really needed is a friend… Friends are eternal… Isn't that right, Leggy 2.0? And now, we're free to chase NEW dreams, you and I! Perhaps we could express ourselves in painting, or maybe we'll adopt an adorable little puppy, '''OR we can assassinate our enemies and anyone who's ever double-crossed us!''' The world is full of possibilities… ''and we shall experience them all…'' '''HA HA HA HA HA HA HA HA HA!!!'''|saidby=Mr. Puzzles while locked in solitary confinement and starting to lose his sanity|source=[[War Of The Fat Italians 2024]]}}</option>
+<option>{{Quote|text=I know all too well what it's like… to be on the cusp of something MAGNIFICENT… only for it to be RIPPED AWAY… leaving you scarred… broken… ''and alone.'' Hurts, doesn't it? In my darkest hour… the one thing I needed more than ANYTHING… was simply… ''a friend.'' So whaddya say…? ''Wanna be friends?''|saidby=Mr. Puzzles to [[Mr. WPNZ]], offering his hand in alliance|source=[[SMG4 Movie: Silence Of The Cats|Silence Of The Cats]] (2025)}}</option>
+<option>{{Quote2|text=What have I done?|saidby=Mr Puzzles realizing he selfishly betrayed WPNZ and Toomp just so he can go through with his plan and finally coming face to face with the consequences of all of his actions towards the Glitchy Gang|source=[[SMG4 Movie: Guns N' Puzzles|Guns N' Puzzles]] (2025)}}</option>
+<option>{{Quote2|text=I'm… going to fix this…|saidby=Mr. Puzzles after vowing to fix his friendship with WPNZ and Toomp and atone for his actions|source=[[SMG4 Movie: Guns N' Puzzles|Guns N' Puzzles]] (2025)}}</option>
+{{Quote|text=I'm… going to make things right.|saidby=Mr. Puzzles, tearfully revealing his intentions to Mr. WPNZ & Toomp in front of the SMG4 Crew|source=[[SMG4: SOUL SEARCH|SOUL SEARCH]] (2025)}}</option>
+<option>{{Quote|text=MEGGY!! I've wronged you more than I could ever atone for. We'll never be friends… and maybe that's how it always had to end. But if my leaving brings you even an INKLING of peace, then at least I did one thing right.|saidby=Mr. Puzzles, tearfully offering his final words to Meggy for all the pain he caused her, also his final words in the original series|source=[[SMG4: War Of The Fat Italians 2025]] (2025)}}</option></option>
+<option>{{Quote|text=That's All Folks!|saidby=Mr. Puzzles' final goodbye to Meggy & the SMG4 Crew as he & [[Mr. WPNZ]] close up the temporal anomaly|source=[[SMG4: War Of The Fat Italians 2025]] (2025)}}</option></option>
+<option>{{Quote|text=Mr. Puzzles! Yay! [sighs] One day they'll remember that. No nametag required. Probably...|saidby=Mr. Puzzles' first words in Calling All Villains, also his first words after he & [[Mr. WPNZ]] closed up the temporal anomaly and were banished from the SMG4verse|source=[[Calling All Villains - Pilot]] (2026)}}</option></option>
+</choose>
+{{Character Infobox
+|name = [[File:Mrpuzzles updated.png|center|250px]]
+[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]]
+|T1 = Calling All Villains
+|1st Tab = <gallery>
+Mr Puzzles Calling all Villains Render HD.png|Render
+File:MrPuzzlesPlush1.png|Plush
+File:CAV Jester Puzzles Pose.png|Jester 
+File:JesterMrPuzzles1.png|Jester Plush
+</gallery>
+|T2 = SMG4
+|2nd Tab = <gallery>
+File:Downloading-me-is-pretty-rude.png|Render
+File:Blender Mr.Puzzles Render.png|Blender
+File:Mr.Puzzles Render (Normal).png|GMOD
+File:Mr.PuzzlePlush.png|Plush
+File:Insanity Mr.Puzzles Render.png|Prisoner
+Engine Room Render.png|Engine Room
+TV Adware.png|Adware
+Little Mr Puzzles by Gaby Star Studios.png|Child
+</gallery>
+|T4 = 
+|4th Tab = 
+|T5 = 
+|5th Tab = 
+|first = *''[[SMG4 Movie: IT'S GOTTA BE PERFECT]]'' {{Note|adware persona}}
+*''[[SMG4: War Of The Fat Italians 2023]]'' {{Note|Physical, unnamed}}
+*''[[Mario's Mysteries]]'' {{Note|Name revealed}}
+|last = *''[[Calling All Villains: PILOT]]''
+|status = Alive
+|goal(s) = {{Scroll|* Make friends (as young Mr. Puzzles) <small>(originally failed, then newfound it)</small>
+* Start an amusement park (as young Mr. Puzzles) <small>(originally abandoned then succeeded but later failed)</small>
+**Take over Didney Worl <small>(succeeded)</small>
+* Manipulate [[SMG4]] to make him the "antagonist" of his horror show by giving him [[The Mysterious Keyboard]] which creates the [[Demonic Goop]], while also destroying Peach's castle and killing SMG4 and the rest of the crew<small> (Partially failed though mostly succeeded)</small>
+* Create an alliance with a desperate [[Oneshot Wren]] and give a second chance at what he wants to do in his life by giving him simulation tech<small> (succeeded)</small>
+** Kidnap [[SMG4's Gang]] and force them into his simulation to serve as performers in his western show<small> (By proxy of Oneshot Wren; partially succeeded but later failed)</small>
+** Mentally scar Meggy by making her think she’s been killed agin and again<small> (Retroactively; by proxy of Oneshot Wren; succeeded)</small>
+* Send [[Marty]] a fax to print out directions meant to trick him and [[Mario]] into stealing [[SMG3's Sussy Notebook]] for the sole purpose of creating a spy espionage heist show out of the result<small> (succeeded)</small>
+* Sell SMG4 the Showgrounds for a new castle location for easy manipulation<small>   (succeeded)</small>
+* Create a series for himself by means other than opportunistic antagonization of the SMG4 Crew <small> (failed)</small>
+* Enslave [[SMG4's Gang]] as his shows' performers <small> (initially succeeded but later failed)</small>
+* Enslave Mario as his shows' performer <small> (Inconsistently succeeded, later abandoned)</small>
+* Obtain perfect 5-Star ratings on his shows <small> (partially succeeded, later failed, then eventually abandoned)</small>
+* Turn the SMG4 Universe into a TV show where he serves as the main character<small> (partially succeeded but later failed)</small>
+* Murder SMG4's Gang for resisting and ruining his plans <small>(failed)</small>
+* Get to the [[Meme Factory#Room 3: Comedy Zone|Comedy Zone]] of the Meme Factory <small>(briefly succeeded then failed)</small>
+* Make a living through his Puzzlebox content farm <small> (briefly succeeded: later regretted)</small>
+* Take over the SMG4 cast’s lives <small> (failed)</small>
+* Get revenge on the SMG4 gang <small> (failed and abandoned)</small>
+* Find the main source of Funny to become famous <small> (abandoned)</small>
+* Destroy Mario for ruining his schemes <small>(failed and abandoned after being catapulted out of the Showgrounds by The Death Cube)</small>
+* Form an alliance with [[Mr. WPNZ]] and [[Toomp]] to hire them to kill the SMG4 crew and those who "wronged" him <small>(discontinued)</small>
+* Avoid the death penalty (succeeded, but with unfavorable results)
+* Gain Meggy's trust to avoid the death penalty (Briefly succeeded then Failed)
+* Redeem himself (succeeded)
+*Make things right with Mr. WPNZ and Toomp (succeeded)
+*Atone for all of the trauma he caused 2 years ago (succeeded)
+}}
+|minions = {{Scroll|
+*[[SMG4]] <small>(indirectly; formerly)</small>
+*[[Demonic Goop]] <small>(Own creation)</small>
+*[[Oneshot Wren]] '''†'''
+*[[SMG4]] <small>(temporarily)</small>
+*[[Marty]] <small>(indirectly; formerly)</small>
+*[[Mario]] <small>(indirectly; formerly)</small>
+*[[Mr. L (Too Late.EXE)|Mr. L]] '''†''' <small>(animatronic)</small>
+*[[SMG4's Gang]] (when brainwashed, and by proxy in WOTFI 2023)
+*[[Leggy|His Leggy]]  <small>(temporarily)</small>
+*[[Leggy]]s forces <small>(in [[Despicable Mr. Puzzles]])</small>
+*[[Pedro]] <small>(formerly)</small>
+*[[Goomba|Goomba Kid]] <small>(formerly)</small>
+*Didney Characters
+*[[Peach Toadstool]] <small>(by indirect proxy)</small>
+*[[Mr. WPNZ]] <small> (formerly)</small>
+*[[Toomp]]<small> (formerly)</small>}}
+|enemies =  
+{{Scroll|*<s>[[SMG4's Gang|The SMG4 Crew]] <small>(arch-enemies)</small></s>
+**<s>[[Mario]] <small>(most hated arch-nemesis/victim/victim by proxy/indirect self sabotaging pawn)</small></s>
+**<s>[[SMG4]] <small>(arch-nemesis/victim/victim by proxy)</small></s>
+**<s>[[SMG3]] <small>(arch-nemesis/victim/victim by proxy)</small></s>
+**<s>[[Meggy Spletzer]] <small>(arch-nemesis/victim/victim by proxy)</small></s>
+**<s>[[Luigi]] <small>(victim/victim by proxy)</small></s>
+**<s>[[Tari]] <small>(victim/victim by proxy)</small></s>
+***<s>[[Clench]] <small>(by association)</small></s>
+**<s>[[Fishy Boopkins]] <small>(victim/victim by proxy)</small></s>
+**<s>[[Bob Bobowski]] <small>(victim/victim by proxy)</small></s>
+**<s>[[Melony]] <small>(victim/victim by proxy)</small></s>
+**<s>[[Saiko Bichitaru]] <small>(victim/victim by proxy)</small></s>
+*<s>[[Karen]] <small>(victim/victim by proxy)</small></s>
+*[[Mickey Mouse]] <small>(victim)</small>
+*[[Mr. Puzzles' Dad|His father]]
+*[[Hal Monitor]]
+*<s>[[Mr. WPNZ]]</s>
+*<s>[[Toomp]]</s>
+*[[The Death Cube]]
+}}
+|voice = *[[Brendan Blaber]]
+*[[Temmie]]'s talking sound <small>(Appearance in [[SMG4 Movie: IT'S GOTTA BE PERFECT|IGBP]])</small>
+|international_voice = Micael Muñoz<small>(Latin American Spanish, First Voice)</small><br>Yū Hayashi <small>(Japanese; Calling All Villains)</small><ref>https://x.com/CAV_JP/status/2116734078674428385</ref><br>Lucas Gama <small>(Brazilian Portuguese; Calling All Villains)</small><br>Ivan Soldatenkov <small>(Russian; Calling All Villains)</small><br>
+|alias = Professor P<br>Boxhead ([[Mr. WPNZ]])<br>Shakespeare (Mr. WPNZ)<br>Broadway (Mr. WPNZ)<br>Jackass (Mr. WPNZ)<br>TV Boy (The Pink Thing)<br>Mr. P (Bone Drone)<br>TV Guy (Lord General)<br>Jester (Paper King)<br>Drama Queen (WPNZ) (non-canon)<br>Mr. Stupid (The Pink Thing) (non-canon)
+|victims = *[[SMG4]] <small>(temporarily)</small>
+*[[SMG3]] <small>(temporarily)</small>
+*[[Meggy Spletzer]] <small>(Indirectly)</small>
+*[[Oneshot Wren]] <small>(Used by him)</small>
+*[[Mario]] <small>(Indirectly)</small>
+*[[Mickey Mouse]] <small>(Thrown off a balcony)</small>
+*[[Donald Duck]]
+|signature = [[File:Puzzle Vision.svg|150px|middle]]
+|occupation = *<s>Entertainer and content creator</s>
+*<s>Owner of the Showgrounds</s><ref>''[[SMG4: Our New Home|Our New Home]] (2023)''</ref>
+*Founder and host of [[Puzzlevision]]<ref>''[[Mario's Mysteries]] (2024)''</ref>
+*Fairy godmother<ref group="Note" name="PV">Within the Puzzlevision Universe.</ref>
+*Pizzeria owner<ref group="Note" name="PV" />
+*Game show host<ref group="Note" name="PV" />
+*<s>Content farm operator</s><ref name="MPLP">''[[Mr Puzzles' Lowest Point]] (2024)''</ref>
+*<s>Owner by proxy of Didney</s><ref>''[[Mr. Puzzles Clubhouse]] (2024)''</ref>
+*<s>Walmart Deputy Store Manager</s>
+*Self-proclaimed leader of Batch Z
+|quote = * “Ready for the next show?”
+*"So whaddya say...? Wanna be friends?"
+*"Change of schedule gentlemen. The breakout is happening... tonight!"
+*"Punch this, shoot that. It's no wonder you're only capable of bonding with a MINDLESS BLOB!!"
+*"You're a waste of time...! It's no wonder your family abandoned you!!"
+*"I'm... going to fix this..."
+*"I'll find a way to right my wrongs... one way or another."
+*"What can I say...? I love a good drama."
+*"MEGGY!! I've wronged you more than I could ever atone for. We'll never be friends. And maybe that's how it always had to end. But if my leaving brings you even an INKLING of peace, then at least I did one thing right..."
+|affiliation = *<s>[[Puzzlevision]]</s>
+*<s>[[Puzzlebox]]</s><ref name="MPLP"/>
+*<s>[[Didney]]</s>
+*[[Batch Z]]
+|home = *[[Puzzlevision HQ]] <small>(formerly)</small>
+*[[Mr. Puzzles' mansion]] <small>(formerly)</small>
+*[[Puzzle Park]] <small>(formerly)</small>
+*[[Prison]] <small>(formerly)</small>
+*[[Castle Claw]] <ref>''[[Calling All Villains]]''</ref>
+|nationality={{MUK}} [[Mushroom Kingdom|Mushroom Kingdomite]]
+|likes = {{Scroll|* Putting on Shows
+*Manipulating and toying with the [[SMG4's Gang|SMG4 Crew]]
+*Corrupting people and turning them into ruthless and power-hungry villains
+*Getting 5-star ratings for his shows <small>(formerly)</small>
+*Everything going exactly as planned
+*[[Leggy|His sidekick Leggy]] <small>(although he tries to play it off cool)</small>
+*Having a friend <small>(although he tries to play it off cool)</small>
+*Getting Praised
+}}
+|powers = {{Scroll|* Mind Control
+*Genius-level Intelligence
+*Television Manipulation
+*Omniscience
+*Technological manipulation
+*Exceptionally High Charisma
+*Antagonistic instigation
+*Literal manipulation 
+*Teleportation
+*Self decapitation
+*Time reversal
+*Forced Brainwashing
+*Madness inducement
+*Reality warping
+*Life creation
+*Muting any sound
+*Volume Adjustment
+}}
+|dislikes = {{Scroll|*[[SMG4's Gang]] (Mostly Mario, SMG4 himself, and Meggy)
+*Ratings below 5 Stars
+*His "performers" breaking out of character when realizing they are trapped in his show
+*Mario being annoying, and rightfully fighting back, or messing stuff up
+*Not being able to make friends
+*Losing his first friend Leggy
+*Mario taking away his sidekick Leggy and leaving him friendless again
+*Mario somehow ruining all his plans
+*Creating brainrot
+*Prison
+*Finally realizing his mistakes
+}}
+|weapons=*His magic TV Remote <small>(destroyed)</small>
+*Ray Gun <small>(Despicable Mr. Puzzles)</small>
+*Rubber Hammer
+|fate = Stranded in a dimension beyond time and space
+|hobbies=*Putting on "fun" shows<small> (formerly)</small><br>
+*Scheming and plotting revenge against the SMG4 Crew<small> (especially Mario) (formerly)</small>
+*Self-discovery
+|friends = *[[Mr. L (Too Late.EXE)|Mr. L]] '''†''' <small>(Animatronic Pawn)</small>
+*[[Leggy]]
+*[[SMG3]]  <small>(in [[Despicable Mr. Puzzles]])</small>
+*Pete <small>(Didney)</small>
+*<s>[[Mickey Mouse]]</s>
+*[[Goofy]]
+*[[Mr. WPNZ]]
+*[[Toomp]]
+*[[SMG4's Gang]]
+**[[Mario]]
+**[[Meggy Spletzer]]
+**[[Luigi]]
+**[[Tari]]
+***[[Clench]]
+**[[Bob Bobowski]]
+**[[Fishy Boopkins]]
+**[[Melony Melone]]
+**[[Saiko Bichitaru]]
+*[[Karen Katphish]]
+*[[RED (NES Godzilla Creepypasta)|RED]]
+*[[Demonic Goop]]
+|font_speech = Main: Black<br>Border: White<br>Font: Super Mario 286
+|age=30-35+ (unconfirmed)
+|family = *[[Mr. Puzzles' Dad|Unnamed father]]
+*Unnamed mother
+|gender = Male
+|6th Tab = 
+|T6 =The Big Bad's Broadcast 
+|7th Tab = 
+|T7 = |3rd Tab=|T3=||Nicknames=|birthday=6/22}}
+'''Mr. Puzzles''' is the main antagonist (replacing [[SMG3]] after the latter’s redemption) of the ''[[SMG4 (series)|SMG4 series]]'', being the titular main antagonist of the [[PUZZLEVISION]] Saga and the entire Showgrounds Era. He has since become the longest-recurring antagonist in the series for 3 years. He is one of the two main antagonists (alongside [[Mr. WPNZ]]) of the 15th and final season of the show, reigniting his role as a recurring foe throughout the series.
+
+He now serves as the [https://zamination-productions.fandom.com/wiki/Mr._Puzzles main protagonist] in ZAMination's SMG4 sequel series, ''[[Calling All Villains]],'' their first fully original animated show.
+
+He is a powerful TV entity who started out as an ordinary person before replacing his head with a television set, which gives him many powerful but dangerous abilities centered around television and an obsession for control. His childhood loneliness and the dismissal of his "creative" dreams by his father and those around him fueled an obsession with media and a desire to gain fame and recognition through entertainment, which ultimately led him to establish his own entertainment company and streaming platform, "[[PUZZLEVISION]]". His self-centered nature often lauds his own achievements and prefers to work independently. Known for his insane perfectionism, he strives for impeccable results from his plans and creations with the belief that they are flawless, and wants as little interference from collaborators as possible. He was the longest-running opponent of the [[SMG4's Gang|SMG4 Crew]] as he has instigated numerous [[SMG4 Movie: IT'S GOTTA BE PERFECT|cha]][[SMG4 Movie: WESTERN SPAGHETTI|otic]] [[SMG4: War Of The Fat Italians 2023|events]] and committed various crimes in his relentless pursuit of achieving his goals, with [[Oneshot Wren|his worst of them all being giving Meggy enduring crippling PTSD]].
+
+Following numerous failed attempts, he became a stigmatized disgrace to the Mushroom Kingdom, as well as public enemy number 1, the definition of a menace to society and the best of a bad situation, where his relentless pursuit of five-star reviews over the past two years ultimately led to his downfall. Mr. Puzzles would experience friendship for the first time initially by [[Leggy]], but Mr. Puzzles was finally arrested by the SMG4 crew after his amusement park dream failed. During his time in captivity, he became disillusioned about his desire for fame and made him realized that what he truly needed was a friend of his very own. This realization led him to understand that his efforts to "improve" the SMG4 show were futile, prompting him to abandon his pursuit of Creative Control over the SMG4 series and began his newfound desire to become a better person. He later learned of an assassin named [[Mr. WPNZ]], whom was recently divorced, and together they plotted an escape from prison. 
+
+Mr. Puzzles aimed to gain the trust of the SMG4 crew through an act of redemption, but he unexpectedly formed a genuine bond with Mr. WPNZ, making him his first true friend. However, Mr. Puzzles' neurotic tendencies and indecision to go along with his revenge plan towards the SMG4 crew or to win Meggy’s trust for his changing his evil ways led him to selfishly betray his friendship with Mr. WPNZ, resulting in the latter revealing and foiling his deceit to the Glitchy Gang. This betrayal permanently shattered Meggy Spletzer's faith in him, ultimately concluding that he will never change his ways and has Leggy end her friendship with him for good.  
+
+Those harsh words made Puzzles realize that he has gone too far in his quest for fame. Although mad to have been thwarted once again, Mr. Puzzles comes to a painful realization that not only he has permanently lost Meggy's trust in him because of his duplicity, he has also temporarily lost the budding friendship he had recently formed with Mr. WPNZ, as a result, he finally sees Meggy as a manipulative person who caused him to temporarily lose the [[Mr. WPNZ|only]] [[Toomp|two]] that saw him as true friend after he caused her to lose the one person she always looked up for back when she was a young inkling two years ago. With nothing left to lose, whilst now knowing that Meggy and her friends now ultimately despise him with a burning fire and will never want anything to do with him ever again, he resolves to make amends with WPNZ and Toomp by seeking the [[YouTube Remote|"key"]] within [[the Internet Archives]], intending to use it to "fix his past wrongdoings" at any cost. 
+
+After some time traveling, Puzzles manages to snap WPNZ out of his murderous rage and mends their friendship. Just then, a temporal anomaly emerges, threatening to cause the extinction of all of SMG4’s existence. With the whole SMG4 timeline on the line, Puzzles sacrifices himself to seal the anomaly from within, and WPNZ steps in to help, knowing they never return. Puzzles shares his final words with Meggy, tearfully apologizing for turning her hero into a monster, almost paralyzing her, and lying about turning over a new leaf, acknowledging that they will never be friends because no amount of atonement and temporal rewriting can erase the pain and torment he inflicted into her and her friends lives over the past two years, and trying to improve the show wasn't worth it, yet he hopes his sacrifice signifies he finally had already done enough, and something right. With gratitude for the life he lived, he thanks everyone before the anomaly closes on both him and WPNZ, permanently banishing them to a new dimension beyond the SMG4verse and finally ending the threat of PUZZLEVISION once and for all. After witnessing Puzzles’ departure, Meggy fearfully realizes that the hurtful things she said to Leggy are unfortunately true, and because of her, she will never '''truly''' see Puzzles again.
+
+With Mr. Puzzles severed from the SMG4verse and Leggy gone forever, [[Mario]] contemplates with Meggy about the complexity and loneliness of Mr. Puzzles after everything he did as she was on the verge of tears after seeing how far Puzzles went, how he sometimes resorts to desperate and erratic measures like torture to gain people's attention and affection. Ultimately, in his last moments in the SMG4 Universe, Mr. Puzzles' sacrifice led to a significant achievement; as it marked his very first genuine act of goodness. Moreover even in the face of seeming death, he also formed a genuine friendship with Mr. WPNZ, who was able to forgive him for the betrayal, bringing a sense of closure to the loneliness that had plagued him throughout his troubled life. As a result, Mr. Puzzles has came to realize that there's more to life than just fame, and Meggy finally regrets everything she said to both Puzzles and Leggy, ultimately giving closure to One-shot Wren's torment for good. Little do they know, [[Calling All Villains|he and WPNZ are still alive...]]
+
+A few years after [[SMG4: War Of The Fat Italians 2025|he and Mr. WPNZ sacrificed themselves to close the temporal anomaly from within]] and [[SMG4: THE END|SMG4's inevitable retirement from content making]], having integrated himself to life in his new home dimension. A directionless Mr. Puzzles permanently abandons his long-held obsessions with the SMG4 crew and finally lets Meggy go for good, with him having had done enough torment to them and accomplished one genuinely good act, unfortunately, he will never see Leggy or Toomp ever again. Left without a clear purpose or ambition after trying to start fresh and also doesn't have any chance to revive his TV company, he faced a crisis regarding his future while trying to distance himself from the Glitchy Gang. Just when he was about to "turn himself off" and end it all, destiny stepped in, presenting him and WPNZ with an invitation to a prestigious villain tournament led by [[The Big Bad|a dying villain]] that promised them the perfect chance at salvation. Together with WPNZ and a new group of [[The Pink Thing|quirky]] [[Lord General|villainous]] [[Lady Killer|allies]], they set out to compete against the universe's most sadistic villains for the coveted title of the next [[The Big Bad|Big Bad]] to find his true purpose.
+
+== Roles ==
+Mr. Puzzles serves as the main antagonist of [[PUZZLEVISION|the ''Puzzlevision Saga'']] and the Showgrounds Era, serving as the greater-scope antagonist of [[Season 13]], [[SMG4 Movie: IT'S GOTTA BE PERFECT]]'','' ''[[SMG4 Movie: WESTERN SPAGHETTI|SMG4 Movie: Western Spaghetti]]'', and ''[[SMG4: War Of The Fat Italians 2023|War of the Fat Italians 2023]]'', the main antagonist of [[Season 14]], ''[[SMG4 Movie: PUZZLEVISION]]'' and one of the two false main protagonists (alongside [[Leggy|his Leggy]]) of ''The Meme Factory Arc'', and [[A Night At SMG4's…|A Night At SMG4’s]] and the main antagonist of ''[[War Of The Fat Italians 2024|War of the Fat Italians 2024]].'' In [[Season 15|the 15th and final Season]], he serves as one of the two main antagonists, (alongside [[Mr. WPNZ]]) serving as one of the two greater-scope antagonists (alongside [[??? (We Must Kill Mario)|Karen's ex-boss]]) of [[the Karen Arc]] and ''[[SMG4 Movie: Silence Of The Cats|SMG4 Movie: Silence of the Cats]]'', and one of the two villainous main protagonists (alongside [[Mr. WPNZ]]) of the breakout mini-arc, the villainous main protagonist of [[SMG4 Movie: Guns N' Puzzles]], The heroic main antagonist of [[SMG4: War Of The Fat Italians 2025]], and the main protagonist of [[ZAMination]]'s ''[[Calling All Villains]]''.
+
+==Appearance==
+In his first appearance, Mr. Puzzles takes the form of a TV adware, heavily inspired by [[Bonzi Buddy|BonziBuddy]] and other virtual assistants, being a dark gray analog television with googly eyes and a cartoonish grin.
+
+Physically, Mr. Puzzles is a tall and thin humanoid, with a gray 50s/60s television box head that is identical to his adware form, minus his face.   
+
+His real face is a light gray static background with differently shaped eyes with his left eye being larger than his right eye along with a large grin taking up most of the lower half of his face. His teeth's colors, which are yellow, cyan, lime green, pink, red, and blue, are intended to resemble a {{W|SMPTE color bars|TV ‘s SMPTE color bars}}.  Heavily inspired by [https://the-property-of-hate.fandom.com/wiki/RGB RGB from The Property of Hate] (2012). Although his face is depicted as a screen, it is implied that his face is actually behind it as it remains intact even after the screen is shattered by Mario, implying it is made of light or plasma. The bottom edge of his head has the word "[[Puzzlevision]]" printed on it in a ligature type font, which was an entertainment streaming service platform that he owns. His original face prior to his self-decapitation is never fully seen.  
+
+He also seems to have a black cable-like neck that connects to the back of his TV head, which bares similarity to what actual cables do with TVs. He wears a black bowler hat with a gray band on his head, with two TV antennas sticking out, though one is bent. He wears a grey vest with a white undershirt and a black bow tie, as well as white elongated four fingered rubber hose gloves and black and white dress sneakers. His pants are dark grey, with silver puzzle patterns, his pants also come with suspenders with grey puzzle pieces as buttons. His pants are also a tad bit short and thin black cable-like legs are visible if one looks closer. Then sad, paranoid, crazy or slowly descending to anger, he shows one cyan pupil on his left eye. 
+
+He cycles through different facial expressions that appear on his screen, using the same colored grin, gray eyes, and eyebrows for majority of them and he is capable of showing random images on his screen to show expressions or project something. But when he is really upset or goes insane, he cycles through more eerie and creepy faces which represents his rage and frustration. These faces are more distinct than then the usual faces he displays and has different features than the normal ones. Face features include creepy looking eyes, unsettling grins and darker backgrounds. This is usually dubbed by fans as Photoshop Mr. Puzzles or just the Insane face. (See faces below). 
+
+In his childhood, during flashbacks, his appearance was identical to Ninten and [[Ness]] (model wise). His body was shown as a silhouette with white glowing eyes and he presumably wore a baseball cap of some kind.
+
+During his time in prison, he had changed into an orange outfit similar to his usual outfit representing a prison jumpsuit, retaining his bow tie, however there is now a noticeable amount of rust around the edges of his TV screen. He would eventually change back to his original outfit when he went to the Internet Archives.  
+
+In [[SMG4: Mr Puzzles Works At Walmart]], when he was an employee, his clothes changed from orange to blue representing a Walmart uniform.
+
+In the SMG4 sequel series, [[Calling All Villains]], Mr. Puzzles’ design was remade. His antennas become thick with bigger caps. The knobs become smoothly round and his vents have six instead of seven. The exterior of his frame became warped, showing a more distance from his screen.  He now wears a red bowtie and his grey vest becomes darker. Instead of displaying facial expressions that appear on his screen that he cycles through, he can move his face freely, like blinking his eyes and moving his mouth naturally when he is talking.
+
+==Personality==
+Despite the charismatic and showmanship demeanor he portrays, in reality, Mr. Puzzles is an attention-seeking, sociopathic TV host with a strong ego and an expectancy for control due to his desire to become famous and to hopefully find a friend he can call his own. This is because, deep down inside his heart, he was actually a very lonely individual who did terrible things out of finding real friendship due to his loneliness throughout his childhood and his father’s dismissal of his dream of running an amusement park because he believed Puzzles lacked "creative vision". This would plague him and motivate him to prove to the world that he does have creative vision and would watch every form of television media ever made in his pastime and became a TV show creator after replacing his head with a TV set. He would then start creating his own shows in orders to prove to the world that he does actually have creative vision. Due to his over-obsession and desperation for attention, he often loved and savored any amount of attention and praise he receives from anyone, even from his enemies. His huge obsession to achieve his dream for gaining fame and recognition from his works was the driving force for his manipulative and egotistical nature, as he had no problem manipulating those around him for his own gain and benefit, including the SMG4 crew, making them obsess over their objectives, and turning them into adversaries for his twisted shows.
+
+In his first appearances, Mr. Puzzles was a charismatic and joyful TV host who seem liked he only wanted to entertain his viewers with his show. However, this was a facade to hide his true personality and motives and to keep his reputation safe while attempting to expand his Puzzlevision streaming service. After the facade drops, he is shown to have unstable mental tendencies and sociopathic traits, demonstrating a troubling lack of empathy and a talent for exploiting others for his benefit which he demonstrated many times throughout his appearances. For instance, he showed enjoyment in seeing Meggy tortured and becoming [[SMG4 Movie: WESTERN SPAGHETTI|emotionally scarred by Oneshot Wren]] and took delight in SMG4's ability to "[[SMG4 Movie: IT'S GOTTA BE PERFECT|play an antagonist so well]]." His unstable mentality made him have severe breakdowns when something kept going wrong, and his temper reflected it, as seen in "[[Mr. Puzzles' Incredible Game Show Spectacular!]]" due to his plan not going the way he intended and the fact that he was striving for perfectionism for his Puzzlevision service to dominate the world.
+
+His dedication to entertainment was so compulsive that he transformed into a cyborg with a television set for a head; and once he took over Didneyland and replaced it with Puzzle Park, he fused with the engine room of his new amusement park, becoming its power source. All of this symbolized his obsessive nature to gain fame from his creations and his willingness to sacrifice his dignity and sanity in order to achieve his dreams. Even though he possessed ruthless ambition and craved for control over his entertainment platform, Mr. Puzzles was still able to be affable when he wanted to, as evidenced by his temporary bond with Leggy. He experienced deep emotional distress when she was taken away, revealing his underlying vulnerability and shreds of humanity, as he has never had friends before which was the main reason that contributed to his malevolent villain persona.
+
+Following Mr. Puzzles’ imprisonment, he would most likely never be able repent on his flagitious acts, nor change his ways due to his deteriorating sanity and desire for vengeance on the SMG4 crew for destroying his plans of achieving fame and recognition. However, as of the events of "[[SMG4: A VERY Unlikely Friendship]], [[SMG4: The Final Step]]", and "[[SMG4 Movie: Guns N' Puzzles]]", Mr. Puzzles's affability and ability to make friends began to develop again. For the first time since his friendship with [[Leggy]], Mr. Puzzles achieved normalcy with Mr. WPNZ and Toomp. However, when Meggy offered to consult with him and determine whether or not he has changed, Mr. Puzzles became torn over choosing Meggy's offer or going through with the "kidnapping" with Mr. WPNZ and Toomp. Over the course of his prison break, Mr. Puzzles had shown signs of self-doubt, wondering if his plans for revenge against the SMG4 Crew were really worth it, or if he should keep putting Mr. WPNZ and Toomp through the mangle to put his staged kidnapping plan into action, especially after being called "pal" by Mr. WPNZ on many occasions. This indicated that deep down, Mr. Puzzles appreciated being seen as a friend to someone else. Additionally, after a long talk with Mr. WPNZ about letting go of the past and moving on, Mr. Puzzles seemed to want to let things go, but he still had trouble deciding on whether to move on or continue with the staged kidnapping. His indecisiveness and anxiety, combined with his attempts to maintain his villainous persona, ultimately costed him his friendship with [[Mr. WPNZ]] and [[Toomp]], as well as [[Meggy Spletzer|Meggy's]] trust.
+
+Mr. Puzzles' life came crashing down when Meggy found out that he lied to her about changing, even though he admitted to wanting to show her he could change. After failing to gain Meggy's trust, he succumbed to depression and remorse for his actions. This was his final and most excruciatingly painful regret, as he realized his betrayal shattered his chances for redemption and his actions from the past has eroded the trust of '''''everyone''''' he ever knew. Witnessing the consequences of his two years of tormenting the crew finally led him to an emotional breakdown. His tears were not from the loss of a scheme, but from a genuine, painful recognition of the damage and trauma he has caused over the years, realizing that his obsession with fame had led him to hurt others and betray his [[Mr. WPNZ|true]] [[Toomp|friends]]. With nothing left, a dejected Mr. Puzzles vowed to mend the damage and atone for his mistakes, beginning his newfound desire to become a better person.
+
+Aside from his dilemmas and faults, Mr. Puzzles demonstrated another interesting quirk—the willingness to teach others. This example was shown in the episode, "[[SMG4: Mr. Puzzles Teaches Cinema|Mr. Puzzles Teaches Cinema]]", where he disguised himself in his Professor P. persona and taught [[Zack Katphish|Zack]], [[Cory Katphish|Cory]], and [[Katie Katphish|Katie]] about cinema. Mr. Puzzles also demonstrated surprisingly great skills in drawing comparisons between classic cinema and modern-day trends like The Minecraft Movie with  "chicken jockey," as well as inspiring the Katphish kids to utilize cinema as a means to pursue their dreams. He used this quirk in order to break the ice with the Katphish kids and to help them develop an interest creating their own films. When Zack, Cory, and Katie successfully created their own film while Mr. Puzzles and Mario clashed with each other behind their backs, Mr. Puzzles actually exhibited pride and appreciation for the kids' interest and efforts in making their own movie, blending modern-day trends with classic cinema elements.[[File:Mr. Puzzles realized with remorse what he had done.png|right|thumb|Mr. Puzzles realized with remorse for what he had done to Mr. WPNZ and Toomp just to stick to his plan.]]
+
+Despite the fact Mr. Puzzles regretted manipulating [[Mr. WPNZ|WPNZ]] and [[Toomp]] and wanted to redeem himself, he still maintained his obsession over entertainment and fame, as shown in "[[SMG4: Mr Puzzles Works At Walmart]]". Furthermore, he expressed disbelief and disdain at the fact he stooped so low as to work a part-time job at a Walmart against his will, describing it as "subpar customer service." If anything, this obsession grew stronger, as he went completely manic at the idea of making something as mundane as a Walmart into something big and popular. This was likely due to the fact he had been in complete obscurity for over a year and had very little chances to use his creativity like he used to compared to when he was making shows for his PUZZLEVISION service and running Puzzle Park. This trait remained unchanged, but was not directly responsible for the ruination of his friendship with Mr. WPNZ to start with. Mr. Puzzles' impulsiveness and obsession with entertainment and fame lead him to make dramatic, unnecessary, and even outright ridiculous changes to the store, ranging from redesigning the bathroom to make it aesthetically pleasing for the employees, driving Wild Wing cars throughout the store instead of pushing shopping carts, "reforming" [[Wario]], [[Dr. Pootis]], [[Marty]], and [[El Bombo]] by forcing them to watch a 28-hour training video, and changing the Freddy Fivebears toy aisle into an entire Blockbuster revival section for pure nostalgia, much to Karen's chagrin and the store manager's delight. However, despite his obsession and mania, Mr. Puzzles' creative vision had undergone significant improvement, as it had actually earned him a promotion as deputy store manager.
+
+On a side note, Mr. Puzzles took pride in his appearance. He was very particular about his clothes and his TV head and did not appreciate either one getting touched or dirty. Mr. Puzzles also didn't like his TV dials being fiddled around with by anyone other than himself, as he reprimanded [[Leggy]] for doing so in "[[A Night At SMG4's…]]" when she fiddled with them, even though it ultimately helped the duo defeat [[Bob Bobowski|Bob]] in the Monster Energy River. He especially disliked getting his TV screen smashed in or collecting rust on his TV head. This was evidenced when Mario would punch his screen on multiple occasions, and when he looked at his appearance in the mirror outside of Walmart and became hysteric over his head collecting rust, becoming desperate to shoplift for a container of TV polish before Karen stopped him.
+
+When visiting "[[The Internet Archives]]", he found [[YouTube Remote|the perfect key]] to "fix his mistakes." With his reputation ruined, [[Mr. WPNZ|his]] [[Toomp|friends]] [[Leggy|gone]], and his Puzzlevision empire in shambles, he genuinely desired to fix all of his mistakes by rewinding time and returning to the exact point in time where he, Mr. WPNZ, and Toomp had escaped the Death Cube and began discussing letting go of past mistakes and grudges. However, in reality, Mr. Puzzles began to realize that he wasn't rewriting the past just to make amends with Mr. WPNZ and Toomp, but to use that chance to erase his own guilt despite the consequences of rewriting the timeline. In the end, Mr. Puzzles showed a great deal of humility and decided to no longer go through with rewriting history and decided to talk it out with Mr. WPNZ in the present and allow him to vent his frustration on him without resistance. 
+
+In "[[SMG4: War Of The Fat Italians 2025]]", he proved his humility and newfound maturity once again by sacrificing himself to seal the time rift, which would potentially mean ending his life. But before sealing the time rift, Mr. Puzzles' remorse and gratefulness was put on full display, calling out to Meggy and telling her that he knew he could never truly atone for all of his actions, but that he hoped his sacrifice would mean something. Furthermore, he wished that his final act of heroism would allow [[Meggy Spletzer|Meggy]] to find peace in the future to come. His final moments in the SMG4 universe are filled with a tearful apology to Meggy, acknowledging the harm he caused over three years by manipulating their ambitions and obsessions for his own selfish desire to be considered better. He fully understands his obsession for her was corrupting him throughout his last years in the SMG4 universe. Before the rift closed, Puzzles spoke his last words to Meggy, tearfully apologizing for the torment he caused. He admitted that his actions to make their lives "entertaining" were not worth the pain and that he could never forgive himself. He hoped his sacrifice would give her a brighter future.
+
+Overall, although Mr. Puzzles has displayed multiple sociopathic traits and his abilities to manipulate, torment, and gaslight those around them in an act to be famous and to have control over the SMG4 show, which was his long term goal before abandoning it altogether, after all of his plans failed at the hands of the SMG4 crew, it is shown that he wasn’t really evil on the inside, just very lonely and willing to do anything in his power to be recognized and accepted by anyone after he was lonely as a child and his dreams to make people happy was dismissed which would plague him and motivate him to become a TV media producer in order to prove his creative vision which was the main reason for his sociopathic nature. He really wanted to have someone to accompany him, although he wasn’t used to having anyone by his side, hence why he was still trying to act villainous when he bonded with Leggy, even though in reality, he was really happy that he had made a friend, even if he didn’t want to show it. It was only until he met Mr. WPNZ that he shows his more sympathetic side and normalcy compared to the villainous persona that he tries to portray by when he was with Leggy in the Meme Factory and he genuinely wanted to make things right after he betrays both [[Meggy Spletzer|Meggy]] and [[Mr. WPNZ|WPNZ]]. 
+
+After he realized that his ways of achieving his goals weren’t worth it if it was impacting everyone around him so negatively, he would then turn into an anti-hero, becoming one of the few villains to team up with the SMG4 crew (apart from SMG3) when trying to escape with the SMG4 crew from the time portals and when the time rift was threatening the universe. He is also among the few villains who had an major change in motives and character development, from being the crazy and sociopathic TV media producer to wanting to have friends of his very own and feeling normalcy over his newfound relationships he made along the way even when he still retained a bit of his creative obsession after abandoning his plan to become famous. He also is among the few villains to finally learned to face the consequences of his actions rather than trying to avoid them in order to get rid of his guilt and went out on his own terms rather than going out through the result of the consequences of his actions for five star reviews and fame (although he accidentally created the time rift in the first place.), then he sacrificed himself and he tearfully apologized to the crew for everything he has done for the past 2 years. making him slightly redeemed with the SMG4 crew.
+
+In the "[[Calling All Villains]]" announcement trailer, Mr. Puzzles is revealed to be still alive. Years after the events of "[[SMG4: War Of The Fat Italians 2025]]" and "[[SMG4: THE END]]" with the permanent cancelation of Puzzlevision and fame no longer an option, Mr. Puzzles has a choice to make while competing to be the next Big bad, between still remaining a villain and seek power, or discover who he truly is deep down.
+
+==Powers and Abilities==
+Mr. Puzzles is one of the more dangerous and powerful enemies the [[SMG4]] crew has faced, having been at odds with the crew for two and a half years ever since his first interaction with [[SMG4]] indirectly as an [[SMG4 Movie: IT'S GOTTA BE PERFECT|adware]] on his computer. Despite his numerous face-offs with the crew, which always end in failure, he has shown a multitude of different ways to confront them, such as [[Mr. WPNZ|lying]] and [[Toomp|manipulation]], [[Oneshot Wren|technological]], [[Pedro|imitation]] and most notably, his brainwashing ability that allows him to enslave people inside his of his TV-themed mindscape or by being blasted by his finger beam to control anyone who comes in contact with it in the real world. While most of the time he's not a physical fighter, his ability to tap into the digital world can make him nigh unstoppable. In addition, he has demonstrated he can hold his own in a fight at times, as seen in the beginning [[SMG4: War Of The Fat Italians 2025]] when he took out 3 guards.  
+*'''Genius-Level Intelligence''': Mr. Puzzles is a calculative, cunning, and intelligent entity who is capable of exploiting people who are their lowest by giving what they want, at the cost of them falling to villainy due to the power, and is a capable strategist, able to use the SMG4 Gang's tendencies to get him to 5 Stars due to how entertaining it is. This ingenuity also extends with certain tools in his arsenal such as the YouTube Remote.
+*'''Digital Omnipotence''': Due to his nature of being one with television itself, Mr. Puzzles is practically a god within the digital world, able to shape the laws of reality and existence to his preferences. 
+**'''Creative Control''': An ability he obtains by achieving a 5-star rating; Mr. Puzzles is able to harness all of his immense powers in the real world.
+*'''Television Manipulation''': He can cause TVs to turn on or off and play commercials.
+*'''Omniscience''': It has been shown that he watches and spies on the SMG4 Crew. This is amplified in the digital world where his awareness to other shows implies he has well versed knowledge of them. 
+*'''Reality Warping''': His capability to manipulate reality, such as creating alternate dimensions, scenarios or altering the internet, showcases his immense power and control over the environment. 
+**'''Complete control of Puzzle Park:''' Once he fused with Puzzle Park's engine room, he's able to control all of the machines of the park with the strength of his will, as well as being able to change the reality around the park to his will, like summoning a door that leads to a strange, eerie setting with mirrors.
+*'''Creation''': The ability to create objects like the [[The Mysterious Keyboard|Mysterious Keyboard]] and the [[Wild West Simulation|Wild-West simulation]] demonstrates his creativity and proficiency in crafting tools to achieve his goals. These creations are able to cause mass devastation, [[Destruction of Peach's Castle|even outside of]] [[SMG4 Movie: WESTERN SPAGHETTI|the digital world.]]  
+*'''Technological Manipulation''': His capacity to manipulate various forms of technology, from computers to printers, extends his control over the digital and physical realms.
+*'''Charisma''': Despite his malevolent nature, Mr. Puzzles' charismatic demeanor enables him to manipulate and persuade others effectively, making him a formidable adversary.
+*'''Shapeshifting''': The ability to take on different forms, such as an internet pop-up adware or a humanoid figure, this grants him versatility and stealth in his interactions with others.
+*'''Sound Manipulation''': He was able to mute [[Mario]] and [[SMG3]] using his remote when they annoyed him. Even without it, Mr. Puzzles can adjust the volume of his voice, as shown in [[Despicable Mr. Puzzles]].
+*'''Self-Decapitation''': While unconventional, the ability to detach and control his head suggests a unique aspect of his nature. 
+*'''Time Reversal''': Mr. Puzzles can reverse time, as shown when [[SMG4]] referenced [[Mario's Mysteries]], and when [[Mario]] and [[Luigi]] discovered a room they weren't supposed to enter.
+*'''Brainwashing''': His most common power is his brainwashing ability, he has the power to brainwash people when making shows for himself, he was even capable of brainwashing The SMG4 Crew (especially [[Melony]]) with his western simulation. He even managed to [[Despicable Mr. Puzzles|brainwash himself]].
+*'''Fourth Wall Awareness''': In addition to his range and awareness of shows outside of SMG4, Mr. Puzzles' awareness of the audience and occasional direct communication with them adds an meta-fictional layer to his character, putting a gradient between the lines of both fiction and reality, he also created the PuzzleVision website which was able to be interacted from the real world. 
+*'''Teleportation:''' Mr. Puzzles is shown to be able to teleport to other TV's within the real world and can grow his full body out of a TV (granting him a new vessel to control) This is shown when he comes out of the TV back at the Castle to capture [[Mario]]. This requires the TV to have [[Puzzlevision]] branding, however it is revealed in [[Mr. Puzzles Clubhouse]] that he can come out of any TV as Meggy’s TV formed into his actual TV head, saying he had to put her TV out of his misery.
+*'''Screen Shifting:''' He has shown to be able to switch his screen.
+*'''Regeneration:''' While he has gotten his screen shattered before, he is capable of restoring it, such as transporting to a new TV. 
+
+==Weaknesses==
+Despite his threat level, his abilities are far more finite in the real world. Compared to the digital world such as his TV Dimension where he can control those who end up inside it against their will, he has noticeable weaknesses which makes him far more vulnerable and prone to defeat, especially in a fight as he is mostly incapable of directly fighting against people like [[Mario]] and [[Meggy Spletzer]], while being no match against much more seasoned, capable fighters such as [[Mr. WPNZ]] despite having a size advantage to all of them. Thus, he relies on his intelligence and ability to lie and contort people's feelings to his advantage and manipulate them rather than facing them and fighting head on, as he has shown multiple times against people like SMG4 and Meggy.
+
+However, his gaslighting isn't infallible as someone with a much stronger will like Mr. WPNZ is capable of breaking through his facade and turning the tables against him through sheer anger alone, which leaves Puzzles in a state of shock when his greatest weapon fails and leaves him in a vulnerable state long enough for his enemy to retaliate, which WPNZ and [[Toomp]] succeeded in doing after they managed to defeat him inside of his own TV Dimension, a feat of which the SMG4 crew were incapable of doing as they were far more like insects to Puzzles in his mind. 
+*'''Vulnerable Screen''': His weakest spot is notably his screen, as it is easily breakable and can weaken him.
+**'''Electricity (to his head)''': If enough electricity is discharged straight at his head, it can cause a malfunction which results in him and anybody else around him to be sucked into a TV parody. This also results in him becoming brainwashed himself, not having any awareness that he is trapped in his own show.
+**'''Fluids (ex. water, Monster Energy):''' Just like an actual TV, Mr. Puzzles is weak against liquid matter because they can cause his TV head to malfunction and break upon contact.
+*'''Digital Environment Dependence''': While in the digital world he can rival forces such as that of [[SMG0]]/[[Niles]] or the [[YouTube Remote]], in the real world Mr. Puzzles powers are much more limited, along with having the vulnerability of an average person. This can be seen when he fled and barely escaped [[Mario|a fat Italian]] whose TV time was stolen by Mr. Puzzles. And despite having a brief size advantage against the other crew, he was weakened and eventually taken out.
+*'''Show Upstaging and Interference''': Though a 5-star rating allows Mr. Puzzles to retain his god-like status in the real world, this effect is nullified if any sort of media surpasses his ratings, even reducing him offline. His powers are also threatened if his own show is disrupted, such as [[Mario]] causing chaos.
+
+==Crimes==
+*'''Murder:''' In [[Mr. Puzzles Clubhouse]], Mr. Puzzles usurps [[Mickey Mouse|Mickey]]'s role as owner of Didney by throwing him to his doom off of [[Didney Worl|Didney Worl's]] Engine Room balcony. He also murders [[Donald Duck|Donald]] by choking him to death, to prevent him from accusing him and calling 911. In [[Calling All Villains - Pilot|the pilot of the sequel series]], he kills [[the Paper King]].
+*'''Stalking''': Mr. Puzzles stalked [[SMG4]] through his computer while he was making his [[SMG4's "Perfect Video"|"Perfect Video"]]. He also continued to watch the [[SMG4's Gang|SMG4 Gang]] ever since and possibly before.
+*'''Assault and Battery:''' Numerous occasions.
+*'''Attempted mass murder''': Through the goop his keyboard created, he has endangered [[SMG4's Gang]] when they tried to stop it from escaping the castle. Later in [[Mr. Puzzles' Incredible Game Show Spectacular!]], he endangers the lives of everyone in the room by crushing them with all of his show props.
+*'''Destruction of property''': The Goop from the [[The Mysterious Keyboard|Mysterious Keyboard]] resulted in the destruction of [[Destruction of Peach's Castle|Peach's Castle]] and what remained was left to rot inside the [[Demonic Goop Caverns|caverns]], which he pronounces the event as "High Marks". This has also forever changed the lives of the SMG4 gang.
+*'''False Imprisonment:''' He imprisoned and SMG4 unlawfully in order to make him complete his [[SMG4's "Perfect Video"|"Perfect Video"]], even when [[SMG4]] broke free of his influence and wanted to leave. He later has forced the entire gang to perform shows for him under his Puzzlevision banner.
+*'''Bodily Mutilation:''' The Demonic Goop his keyboard created resulted in [[SMG3]] temporarily mutated and fused to a monster. As well as forcefully transforming Meggy into Leggy to be his mascot in Puzzle Park.
+*'''Mass kidnapping''': He helped [[Oneshot Wren]] kidnap [[SMG4's Gang]] and trap them inside of Wren's [[Wild West Simulation]] and kidnapped all of SMG4's crew execpt SMG4 and Mario in [[Welcome To Puzzle Park]]
+*'''Psychological torture and abuse''': Mr. Puzzles helped and deliberately enabled [[Oneshot Wren]] to psychologically and mentally torture [[Meggy Spletzer|Meggy]] as it has "brought him into tears". Possibly one of the most despicable and most darkest things Mr. Puzzles has ever done, he's also indirectly responsible for the trauma she still has of him.
+*'''Theft:''' In [[Mario Loses His Mustache]], Mr. Puzzles steals Mario's mustache to give it to His evil copy, [[Pedro]].
+**'''Inciting theft:''' By sending a fax to [[Marty]], he convinced him and Mario to steal [[SMG3's Sussy Notebook]] for his own personal gain.
+*'''Coercion:''' Through the [[Demonic Goop]], he was able to corrupt both [[SMG4]] and [[SMG3]] during the events of [[SMG4 Movie: IT'S GOTTA BE PERFECT]]. Since SMG4 still shows some signs of sane sentience while corrupted and is aware of his actions after escaping, this can be considered an extreme form of coercion.
+*'''Attempted Mass Enslavement''': With a 5-star rating under his possession, Mr. Puzzles has sought to turn '''the entire world''' into a TV show (forcefully enslaving its inhabitants), with him as the main character, only to be neutralized by the antics of [[Mario]] (who Mr. Puzzles had come to view as the source of his shows' bad ratings).
+*'''Manslaughter''' (possible '''Gross Negligent Homicide'''): [[Oneshot Wren|Oneshot Wren']]<nowiki/>s death was caused by the collapse of the simulation equipment Mr. Puzzles gave him, his death would not have occurred if the equipment did not allow the user to warp reality, and makes Mr. Puzzles liable for his death.
+*'''Trespassing:''' In [[Despicable Mr. Puzzles|Despicable Mr. P]][[Despicable Mr. Puzzles|u]]<nowiki/>[[Despicable Mr. Puzzles|zzles]], he entered the Meme Factory without SMG4's permission. 
+**He breaks into [[Mario's House]] in [[Mario Loses His Mustache|M]]<nowiki/>[[Mario Loses His Mustache|ario Loses His Mustache]]. 
+**He enters Karen's house without her permission in [[Mr Puzzles' Lowest Point|Mr. Puzzles' Lowest Point]].
+**In [[Mr. Puzzles Clubhouse]], he brea<nowiki/>ks into Meggy's house by hijacking her TV.
+*'''Intimidation:''' In [[Mario Loses His Mustache]], when SMG4 and SMG3 decide to rig the votes to get Mario's mustache back, Mr. Puzzles threatens them with violence if they don't stand down.
+*'''Shoplifting:''' In [[SMG4: Mr Puzzles Works At Walmart|SMG4: Mr. Puzzles Works At Walmart]], Mr. Puzzles shoplifts for a container of TV polish. Even after receiving his first paycheck, when Karen scanned the item, the TV polish turned out to be one dollar higher than Mr. Puzzles' paycheck, prompting the TV man to snatch it and run away.
+*'''Mass brainwashing:''' In SMG4: War Of The Fat Italians 2024, he brainwashed SMG3, Luigi, Melony, Saiko, Tari, Bob, Boopkins and Karen.
+
+==Trivia ==
+* Mr. Puzzles was designed by [https://mcgaglione.com/ Matt Gaglione], modeled by [[Guillaume Coquel-Danchin]], and was rigged by [https://twitter.com/doritofu?lang=en Evan Huang].
+*He is generally considered to be one of the most sadistic villains in the series due to the permanent effects he inflicted on the main cast.
+*In [[SMG4: Our New Home]], when [[SMG4]] buys [[The Showgrounds]], his theme plays when [[Fishy Boopkins|Boopkins]] is talking. In addition, the Showgrounds purchase has a '''[[Puzzlevision]]''' icon next to its name, showing he used to own it. His theme plays in several other important places in the series: 
+**When the Adware appears in [[SMG4 Movie: IT'S GOTTA BE PERFECT|It's Gotta Be Perfect]].
+**In the [[SMG4: War Of The Fat Italians 2023|War Of The Fat Italians 2023]] rap battle, [https://youtube.com/clip/UgkxxUor_5qf8M8KVxv9RE8DfmnIN4A_2E5w?si=RkmbnECCXPSliVKj from 31:51 to 31:57]. It can also be heard at the end of the rap on the official song on Spotify. During when [[Marty]] received the fax, his theme is playing too. It is also heard when his physical form is finally revealed.
+**In the intros for the first four [[Puzzlevision]] originals, albeit a slightly different version made to sound like an old TV program.
+**As the background of [[TV Time]]
+** In [[Scooby Mario, Where'd You Go!|Scooby Mario, Where’d You Go!]], his theme can be heard in the ad for his pizzeria.
+**In [[Mr. Puzzles' Incredible Game Show Spectacular!|Mr. Puzzles’ Incredible Game Show Spectacular!]], his theme can be heard for most of the intro.
+** In [[COMING UP NEXT]], during the ad segment where he asks the viewer to rate them, his theme plays multiple times. After the 45-hour mark, it sounds almost like it’s playing at a distance. After the 21 hour mark, the song is corrupted heavily.
+**In [[SMG4 Movie: PUZZLEVISION]], the Puzzlevision Original remix of the song plays, but repeats a note at the end several times as the screen goes corrupt.
+*During the events of [[SMG4: We Interrupt This Broadcast]], several signs are pointing that Mr. Puzzles was the one behind the events of the episode and the gang heading for the "[[Wild West Simulation|Wild West]]" to spend their vacation:    
+**[[Meggy Spletzer|Meggy]] and [[Tari]] come across a TV that plays a commercial about [[Oneshot Wren]]'s whereabouts just as [[Meggy Spletzer|Meggy]] enters the room. This is so coincidental that [[Tari]] herself believes something to be wrong due to the TV somehow showing this commercial ''just'' as they appear and turns off on his own.
+**The description of the thumbnail is just a TV emoji, identical to the one that appeared on the Showgrounds advertisement on the real estate website and [[Fishy Boopkins|Boopkins]] himself being suspicious of how he came upon their website in the first place, further hinting that he is manipulating these events behind the scenes and attempting to trick the [[SMG4's Gang|SMG4 gang]] into doing what he wants for his own amusement.
+*[[Meggy Spletzer|Meggy]] appears to have seen his symbol before, but it is currently unknown where she's seen it. In [[SMG4 Movie: WESTERN SPAGHETTI|WESTERN SPAGHETTI]], she sees the logo and thinks that she's seen it before. This may be an error due to only [[SMG4]] seeing the logo in the previous movie, or he could have shown her the listing for the Showgrounds with the logo offscreen.
+*He is the second character with a screen head as an original character.   
+**[[Hal Monitor]] is the first.
+*In the credits of ''[[SMG4: War Of The Fat Italians 2023|WOTFI 2023]]'' he is listed as "Mysterious TV Guy", the first time he was given some sort of official yet unnamed alias.   
+**In [[Mario's Mysteries]], his real name is revealed to be Mr. Puzzles.
+*He is the second character to become a marketable plushie but later be defeated in the same episode he was promoted. The first being [[Axol]].
+*He is the first [[SMG4]] villain to be voiced by [[Brendan Blaber]], who is also known for creating ''Epithet Erased''. He is also Blaber's first villainous role in general.
+*His voice is shown to get out of tune when his screen has been punched in. This has been seen in SMG4 Movie: PUZZLEVISION and SMG4: Mario Loses His Moustache.
+*A fan-animatic created by former MOB Entertainment artist [http://opossol.weebly.com/ Opossol], entitled "[https://youtu.be/CRd3QJzn1q4?si=W_3_zhmmhTPwSWWK Creative Control]", features Mr. Puzzles (voiced by official SMG4 writer, [[Zachary Preciado]]) battling against Eliza, one of Opposol's OCs, and was uploaded on April 8, 2024. It was recognized and respected officially by SMG4 himself, in a X/Twitter [https://twitter.com/smg4official/status/1777885925613449693 post] on April 9. What’s ironic is the fact that Mr. Puzzles' song is also called “[[Creative Control]]”.
+* Some people have stated he is quite similar to [[w:c:hazbinhotel:Vox|Vox]] from Hazbin Hotel and/or that [https://deltarune.fandom.com/wiki/Tenna Tenna] from Deltarune is similar to him as both are eccentric entertainers who revel in media control albeit with varying moralities;  
+**Vox controls the media, to exert tyrannical control over Hell and Heaven, Mr. Puzzles wants to make good media for his own selfish desire of achieving recognition for his work, and Tenna simply wants to not be lonely and is somewhat rejected by the Dreemurrs.
+**Humorously, Vox would later make a cameo in [[SMG4 Movie: PUZZLEVISION]] in which he is mistaken for Mr. Puzzles by [[Mario]] and gets attacked as a result.
+*Despite never being put on a official tier list, it is notable that he has an impressive amount of abilities due to his fourth wall awareness and brainwashing abilities, even overpowering characters such as Melony who attempted to use the Fierce Deity (though it's worth mentioning she was in state of atrophy, having never trained in two years.)
+*While the silhouette and white glowing eyes make him look like the humans from [[Murder Drones]], his young form model looks like Ninten as well. 
+**Although, Ness's model was used once in [[Mr. Puzzles Clubhouse]] before the custom Ninten model was repurposed. It can be easily confusing due for both sharing the same body shape.
+* As revealed in the [[SMG4 Movie: PUZZLEVISION|PUZZLEVISION movie]], he is shown to smoke cigarettes, despite his face being behind a screen.
+*The new faces that first appear in the episode "The Despicable Mr. Puzzles" are the fan made works of [https://youtube.com/@richardoficial1900?si=dqrfEIDIvmUcp8dm Richard Animations ™] as well as a Twitter/X user by the name of [https://x.com/SapphzeaI Sapphzeal], ported to GMOD by JustSomeDrone.
+*In [[YOU WILL SEE]], he says "Thank you!" in 3 Languages: Italian, French and German<ref>"Grazie! Merci! Danke!"</ref>
+* As shown in [[A Night At SMG4's…|A Night at SMG4’s…]], Mr. Puzzles has an Android phone.  
+**This is a reference to Apple's 'no villain' clause, where Apple does not allow villains or bad guys to use their products on-screen in movies or other forms of media.
+*In [[Mr Puzzles' Lowest Point]], when he's near reaching his breaking point, the background of his “deranged” face has a warning sign on top of it.
+*Mr. Puzzles' core form may have came from a piece of fanart from the discord user Sunhex, in particular as the clothes appear to be based off this fanart and there's an indication he has a director’s gun.<ref>Mr. Puzzles' Core Form [https://media.discordapp.net/attachments/1025970403077783595/1235032395732881419/made-a-version-of-mr-puzzles-after-he-was-defeated-and-v0-hrzzqzhkhoxc1.png?ex=6702894c&is=670137cc&hm=a978cb96023cae665fdfa82d88bc62da5425056d5b32f13973995c283e899cd2&=&format=webp&quality=lossless&width=231&height=411 Origin] Fanart by Sunhex</ref>
+*In SMG4 INSIDE OUT, on the milk cartridge, Mr. Puzzles appears to resemble a similar appearance to Leggy.
+**Apparently, this version of Mr. Puzzles is called "Goomba Puzzles," and was made by a Discord user by the name Blue Doofus on May 17. She has a DeviantArt profile of the same name where [https://www.deviantart.com/bluedoofus/art/Little-Mr-Puzzles-1053629670 she posted him the day after].
+** This is an indirect reference to how Leggy resembles a Goomba, as Mr. Puzzles had a Leggy for a temporary sidekick.
+
+* Ironically, he resembles [[Mario]] in terms of history, because just like Mario, they both had a father who scorned them. In Mr. Puzzles' case, his [[Mr. Puzzles' Dad|father]] told him that he would never be anything in this life. In Mario's case, a [[Mario's Father|father]] who hated his son to death.
+*He serves as a dark reflection of [[SMG4]], specifically, him in [[SMG4 Movie: IT'S GOTTA BE PERFECT]], as both of them are directors and are known to create videos that's entertaining and hilarious, but while SMG4 is a compassionate person who cares for his friends and doesn’t manipulate them for his own benefit and lets go of his obsession with the perfect video, Mr. Puzzles is a downright sociopath who manipulates both physically and psychologically his victims for him to get his 5-Star Rating and plans to involve everyone in the world in to his platform, to the point of devoting his time to torment SMG4 and his friends just for the sake of his entertainment. If SMG4 hadn’t let go of his obsession for perfection and having people he cared for, he would've ended up like Mr. Puzzles.
+**Their similarities are later mentioned in [[SMG4: The Final Step]] when Mr. Puzzles names SMG4 as a “nitpicky little perfectionist,” Mr. WPNZ replying with the phrase “pot calling the kettle black,” which led into their brief argument.
+*His appearance in [[Welcome To Puzzle Park]] seems to be similar to Omega Flowey from Undertale, a reference to the game.
+* Mr. Puzzles had sung in six whole songs; [[TV Time]], [[Creative Control]], [[Tunnel of Puzzles]], [[Puzzle Park (Rap Battle)]], [[SMG4 Movie: Guns N' Puzzles|Jailbreak Jive]] and [[Worlds Collide]].
+* Unlike most villains who are killed ([[Francis]] and [[Niles]]) or reformed ([[Waluigi]], [[Bob Bobowski]], [[SMG3]] and [[Funky Kong|Lawyer Kong]]), Mr. Puzzles is the only villain who was imprisoned for his actions in his villainous arc.
+**While [[Marty]] was arrested in the [[SMG4: War Of The Fat Italians 2023|preceding WOTFI]], he was apparently released from custody. Although Marty has recently been incarcerated again. 
+**Ironically, Mr. Puzzles along with Mr. WPNZ would later sacrifice themselves order to save the crew and ultimately the entirety of the universe.
+*Mr. Puzzles is the second character besides Mario and SMG4 to have a major focus in more than one WOTFI ([[War Of The Fat Italians 2024|WOTFI24]] and [[SMG4: War Of The Fat Italians 2025|WOTFI25]]), the first being [[SMG3]] ([[War Of The Fat Italians 2020|WOTFI20]] and [[SMG4: War Of The Fat Italians 2023|WOTFI23]])
+*Of all the antagonists in SMG4, Mr. Puzzles is the one who holds the record of most merchandise, having a total of 11, which consists of a regular plush and keychain from the Puzzlevision Movie, a lanky plush, Hoodie, another keychain in the form of the Puzzlevision logo, and (alongside the SMG4 Crew, Karen, and Leggy) a poster from War Of The Fat Italians 2024, an Animatez figurine from the Silence Of The Cats movie, a Plush Keychain, Acrylic Standee, and Hat from the Guns N' Puzzles movie, and a Pillow Plush, Pin Set, Sticker Pack, and (alongside Mr. WPNZ and Toomp) a t-shirt from War Of The Fat Italians 2025.
+==GMOD Model==
+*{{GMOD|3027741271|Avatar}}
+*{{GMOD|3023569508|Physical (Old design)}} 
+**{{GMOD|3247970989|Custom Faces}}<ref>Used in [[Despicable Mr. Puzzles]] and [[A Night At SMG4's…]]</ref>
+**[https://steamcommunity.com/sharedfiles/filedetails/?id=3771233593 Red-Screen Puzzles] ({{GMOD|3609952873|REUPLOAD}})
+*{{GMOD|3251966230|Goomba Puzzles' GMOD Model}}<ref>Used in [[SMG4 INSIDE OUT]] as a brain juice carton brand</ref>
+*{{GMOD|3850085765|Physical (New design, FANMADE)}}
+*{{GMOD|1157173355|Child appearance/Kid Puzzles}}
+
+==Notes & References==
+===Notes===
+<references group="Note" />
+
+=== References ===
+{{Reflist}}
+<gallery>
+Brendan Blaber on X.jpeg
+</gallery>
+
+==Navigation==
+{{Character Navbox}}
+
+[[Category:Viruses]]
+[[Category:Villains]]
+[[Category:Antagonists]]
+[[Category:Main Antagonists]]
+[[Category:Arc-based characters]]
+[[Category:Season 13 Debuts]]
+[[Category:PUZZLEVISION]]
+[[Category:Original Characters]]
+[[Category:Greater Scope Antagonists]]
+[[Category:Major Characters]]
+[[Category:Entities]]
+[[Category:Monsters]]
+[[Category:Murderers]]
+[[Category:Non-Nintendo]]
+[[Category:Mario's Enemies]]
+[[Category:Glitch Productions Characters]]
+[[Category:Males]]
+[[fr:Mr. Puzzles]]
+[[Category:Cyborgs]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Insane Characters]]
+[[Category:Robots]]
+[[Category:Main Characters]]
+[[Category:Redeemed Antagonists]]
+[[Category:Heroes]]
+[[Category:Calling All Villains Characters]]
+[[Category:Post-Finale]]
+[[Category:Redesigned Characters]]
