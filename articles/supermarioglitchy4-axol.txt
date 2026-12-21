@@ -1,0 +1,316 @@
+{{Not to be confused with|or may be looking for [[Axol Jr.]]}}
+{{Controversial|character|reason=Divisive/controversial death among the series|Controversy citation=<ref name="Cube">[https://www.reddit.com/r/SMG4/comments/pv0kj2/regarding_some_controversary_involving_axol_and/ Cube on Reddit]</ref>}}{{Featured article}}
+{{Character Tab 2|Axol|appearances = yes|relationships = yes|background=-webkit-linear-gradient(yellow, #7d93b5)|History=yes}}
+<choose uncached=""><option>{{Quote
+|text = {{Color|I'll be right here waiting for you [[Melony]], and bring me another drawing next time!|#7d93b5}}
+|saidby = Axol promising to wait for Melony on the other side after she decides to go back to [[SMG4's Gang|her friends]]
+|reference = [[SMG4 Movie: REVELATIONS|REVELATIONS]] (2022)
+}}</option><option>{{Quote
+|text = {{Color|Melony... Thank you for the adventure.|#7d93b5}}
+|saidby = Axol
+|source = [[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]]}}</option></choose>
+{{Character Infobox
+|imageBG = Axol
+|name = [[File:Axol_logo.png|75px]]<br>[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]]
+|T1 = Normal
+|1st Tab = <gallery>
+AxolSMG4Wiki2024.png|Blender
+Axol Render1 SFM.png|GMOD
+</gallery>
+|T2 = Scarred
+|2nd Tab = <gallery>
+Axol Paraguana Render.png|Blender
+Axol Internet Graveyard Render.png|GMOD
+</gallery>
+|T3 = Simulation
+|3rd Tab = <gallery>
+Image 2023-07-09 154402789.png
+</gallery>
+|T4 = Plushie
+|4th Tab = <gallery>
+Plush Axol Render (Normal).png
+</gallery>
+|T5 = Eldritch Ax0l (Niles) Phase 1
+|T6 = Eldritch Ax0l (Niles) Phase 2
+|T7 = Eldritch Ax0l (Niles) Phase 3
+|5th Tab =<gallery>
+Ax0l Phase 1 Blender Render.png|Blender
+Ax0l Phase 1 Render.png|GMOD
+</gallery> 
+|first= ''[[SMG4: The Japan Trip]]''
+|last=''[[SMG4: THE END]]'' {{Note|Final appearance, in alternative timeline, and end picture}}
+|voice= *[[Kevin Lerdwichagul]]
+*[[MATTHEWGU4]] <small>(singing voice as Eldritch Ax0l in WOTFI 2021)</small>
+*Phil Mendoza <small>(singing voice as Eldritch Ax0l in WOTFI 2025)</small>
+|inspiration= *The axolotl meme
+*Axolotls
+*Eiji Niizuma
+*Rohan Kishibe
+*[[Kevin Lerdwichagul|Kevin]]’s Weeb Side
+|alias= Eldritch Ax0l <small>(assimilated by [[Niles]])</small>
+|nationality={{INK}} [[Inkopolis|Inkopolitan]]<br>{{JP}} [[Japan|Japanese]]
+|family=<s>[[Melony Melone]]</s> <small>(girlfriend)</small><ref group="Note">In ''[[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]]'', as Axol shows his drawing to Melony, the latter confesses her love for him by saying "I like you too!" and kissing him, thus confirming a couple relationship, lasting a total of 18 seconds. The couple ends then abruplty after Melony slashes Axol by his demand to defeat Zero.</ref>
+|status= '''Deceased'''
+|occupation= *Mangaka
+*Anime Creator
+*Member of [[SMG4's Gang]]
+|alliance= 
+|goal= * Lift the [[Mushroom Kingdom]]'s anime ban <small>(succeeded)</small>
+* Escape from [[Francis]] and get off [[Anime Island]] <small>(succeeded)</small>
+* Regain title of best Manga artist <small>(succeeded)</small>
+* Regain control of his mind from [[Niles]] <small>(failed; sacrificed himself to stop Niles)</small>
+* Convince Melony to go save her friends from [[Niles]] <small>(succeeded)</small>
+|home= *<s>[[New Donk City]]</s>
+*<s>[[Internet Graveyard]]</s> <small>(temporarily)</small>
+*<s>[[Akihabara]], [[Japan]]</s>
+*<s>[[Inkopolis]]</s> <small>(birthplace)</small>
+*Purgatory
+|pets= [[Snorlax]]
+|friends= * [[Melony Melone]] <small>(lover)</small>
+* [[Mario]]
+* [[Luigi]]
+* [[SMG4]]
+* [[Meggy Spletzer]]
+* [[Desti]] '''†'''
+* [[Saiko Bichitaru]]
+* [[Fishy Boopkins]]
+* [[Bob Bobowski]]
+* [[Tari]]
+* [[Swagmaster6969696969]]
+* [[Chris Gordman|Chris]]
+* [[Shaggy Rogers]] <small>(creation)</small>
+* [[Bowser]]
+* [[Peach Toadstool]]
+* [[Toad]]
+|minions=Any character created from [[Inkweaver]]
+|enemies=* [[Francis]] '''†''' <small>(archenemy)</small>
+* [[Ronald McDonald]]
+* [[Heavy Weapons Guy]]
+* [[Teletubby Shaman]]
+* [[Niles]] '''†''' <small>(indirect killer)</small>
+* <s>Desti</s>
+* <s>The [[A.S.S.]]</s>
+|likes= * Manga/Anime
+* Helping people who need it most
+* Candy
+* His friends
+* [[Melony]] <small>(love interest)</small>
+|dislikes= * Not getting help
+* The [[Internet Graveyard]]
+* Inkweaver being broken
+* His friends in danger
+* Getting bullied by Inklings
+* [[Niles]]
+* <s>The [[A.S.S.]]</s>
+* Being Neglected or forgotten about by his friends
+|powers= * Create living anime characters <small>(via Inkweaver)</small>
+* Turn himself and anyone else into a Lil' Chonk
+* Combat Skills (as of the YouTube Arc)
+|weapons= [[Inkweaver]]
+|quote= *“I AM AXOL!”
+*"You guys are in for a treat."
+*"Thank you for the adventure."
+|death=[[SMG4: War Of The Fat Italians 2021|September 18th, 2021]]
+|alignment=Good
+|fate=''Asked [[Melony]] to kill him in order to stop [[Niles]] from destroying their universe''
+|hobbies=Making Anime and Manga
+|signature=[[File:Axol Emblem.png|100px]]
+|affiliation=[[SMG4's Gang]] (formerly)
+|nicknames=*Senpai <small>(by [[Fishy Boopkins]])</small>
+*Mr. Axol <small>(by [[Luigi]])</small>
+*Paisano and Simp <small>(by [[Mario]])</small>
+*Anime Dude and Weeb <small>(by [[Desti]])</small>
+*Shrimp Guy <small>(by [[SMG3]])</small>
+*Fish Boyfriend <small>(by [[Niles]])</small>|height=Shorter than [[SMG0]] and [[Niles]], but taller than [[Melony]]|age=|gender=Male|birthday=|6th Tab=<gallery>
+Ax0l Phase 2 Blender Render.png|Blender
+Ax0l Phase 2 Render.png|GMOD
+</gallery>|7th Tab=<gallery>
+Ax0l Phase 3 Blender Render.png|Blender
+Ax0l Phase 3 Render.png|GMOD
+</gallery>
+}}'''Axol''' was a major character in the modern era of the [[SMG4 (series)|'''''SMG4''''' series]].
+
+He was a humanoid axolotl-creature who was the world's greatest manga artist, born in [[Inkopolis]] where he was bullied for his passion for anime, so he moved into Japan where he then rose to fame. He was armed with a magic pen called the [[Inkweaver]], that he used to bring drawings to life for a temporary amount of time. He eventually met SMG4 and [[SMG4's Gang|his friends]], and joined them to convince [[Peach Toadstool]] to lift the anime ban and later defeat [[Francis]] on [[Anime Island]]. 
+
+He then moved to [[New Donk City]] in the [[Mushroom Kingdom]] where he joined his friends in multiple adventures.
+
+Axol played a major role in ''[[SMG4 Movie: Meggy's Destiny]]'', where Meggy’s pride is making her difficult to compete, and he was demoted to a recurring character in late Season 10 and [[Season 11]] before again making major reappearances once more from late season 11 and [[Genesis Arc|The Genesis Arc]] until his death.
+
+From ''[[SMG4: Deleted.]]'' to [[SMG4: A Totally Normal S̷͍͖͉̙͚͎̑̃̿͑̆̇̚͠M̸͇͇̦̮̌̿Ğ̴̫̗̖͎͔̳4̶̞͇̰̎̀́̚ Episode|S''MG4: A Totally Normal S̷͍͖͉̙͚͎̑̃̿͑̆̇̚͠M̸͇͇̦̮̌̿Ğ̴̫̗̖͎͔̳4̶̞͇̰̎̀́̚ Episode'']], [[Toad]], [[Bowser]], [[Shroomy]] and himself were the remaining surviving members of [[SMG4's Gang]], as others (apart from Mario) were sent to the [[Internet Graveyard]] until they were rescued by Mario. As of ''[[SMG4: The Internet Graveyard]]'', the lack of a proper time perspective in the Internet Graveyard, the length of time spent in it, and his Inkweaver being broken has caused him to become insane. Not only that, but he had also got himself a scar. However, since [[SMG4: Food Wars]], he has recovered from his insanity, but was still unable to use the broken pen and became a washed-up artist, having lost the power of the Inkweaver as well as the quality of his anime until he fixed it with [[Mario]]'s help in ''[[SMG4: If Mario Was In... Anime]]''.
+
+During the events of [[SMG4: The Day HE Arrived.|''SMG4: The Day HE Arrived'']], Axol was accidentally captured by [[Niles]], the consciousness of '''Eldritch SMG0''', when he was attempting to capture [[Mario]] in order to convert him into his own [[avatar]]. Despite getting the wrong person, Niles instead used the opportunity to do to Axol what he did to [[SMG0]]: assimilate into him as a means of getting to Mario without suspiscion. This resulted in Axol slowly falling under Niles' control until the latter fully assimilated him and became '''Eldritch Ax0l''', resulting in Axol unwillingly becoming the main antagonist of the [[Genesis Arc]].
+
+Despite the best efforts of SMG4's Gang to save Axol from whom they believed was "SMG0", they were unsuccessful in freeing him from Niles' control and leaving Melony with no choice but to slay him in the climax of ''[[SMG4: War Of The Fat Italians 2021]]'', which ultimately saved their universe and, unknowingly, caused Niles to not only fail in his plans but also freed '''the real SMG0''' from the former's possession and was sent off along with [[Imperfect Mage|the incomplete universe]] into the depths of the [[God Box]].
+
+Regardless, the demise of Axol left a huge impact on SMG4's Gang, especially Melony, which lead to her journey of moving on with her life and enrolling in [[Omnia Academy]] to master her deity powers to prevent another incident from happening ever again. He serves as one of the three posthumous greater-scope protagonists (alongside [[Spudnick]] and [[Fred]]) of the [[Revelations Arc]].
+
+He would return one final time in ''[[SMG4 Movie: REVELATIONS]]'', speaking to [[Melony]] in purgatory in order to encourage her to continue living and to save the rest of the gang from Niles. 
+
+During the events of ''[[SMG4 Movie: WESTERN SPAGHETTI]]'', Axol's image along with that of Desti, appear in the simulation as the hotel owner and bartender, created by [[Mr. Puzzles|a mysterious entity]] for [[Oneshot Wren]]. 
+
+He temporarily returns in [[SMG4: War Of The Fat Italians 2025]] in his possessed Eldritch Ax0l form, still under Niles' control. He unwillingly teams up with the other villains before being sent back to their own timeline.  
+
+In [[SMG4: THE END]], he appears in an [[THE END Universe|alternate timeline]] and the end picture.
+
+==Biography==
+He first appeared in [[SMG4: The Japan Trip]]. He was a famous manga artist living in Japan. He wielded a magic pen called [[Inkweaver]] which can animate the things he draws to life. He used it to amuse fans and stated he will use it to defeat the [[A.S.S.|Anime Secret Service]] in the end of [[SMG4: The Japan Trip]].
+
+It is revealed on [[SMG4: The Mario Showdown]] that he had some relationships to the [[Inkling]]s due to how he looked at Meggy and his mention to his place of birth which is Inkopolis.
+
+In [[SMG4: The Splatfest Incident]], Axol was accused of abducting numerous Inklings so that he could continue bringing his anime characters to life, but in [[SMG4: The Inkling Disappearances]], he was revealed to be innocent and also kidnapped.
+
+It is revealed that Francis had stolen the Inkweaver and was having his followers torment Axol, who tried to explain that Francis was using them. Presumably, Francis had gone mad with power, though he still expressed the desire to have waifus, more specifically an entire island of them.
+
+After the events of the Anime Arc, he has become part of the main cast, since he would fill the gap since [[Desti]]'s death in [[SMG4: World War Mario]] and was featured on the new channel banner on the channel.
+
+
+==Appearance ([[SMG4: The Japan Trip|6 April 2019]] - [[SMG4: Mario and The Backrooms|28 August 2021]], then [[SMG4 Movie: REVELATIONS|2 April 2022]])==
+Axol appeared to be an anthropomorphic axolotl, an aquatic salamander. He wore a purple long-sleeved hoodie and cargo jeans, that went ragged, torn and turned navy following [[SMG4: The Internet Graveyard|his trip to the Internet Graveyard]], a belt that carried ink grenades and big black boots. His weapon of choice was an [[Inkweaver]], a large pen with a red claw on top. During his time in the Internet Graveyard, he became more disheveled as he gained a large red scar over his right eye, remaining in this state until his assimilation by Eldritch SMG0.
+
+===Eldritch Ax0l (first stage) [[SMG4: Mario and The Backrooms|28 August]] - [[SMG4: The Final Piece|11 September 2021]]===
+The left half of his face was covered with purple spots and his right eye became larger than the left, and his mouth became significantly wider and had more twisted and pointed teeth. In addition, he had intercepting horns that resembled the number 0 to show his possession, he no longer had the scar in his right eye, his skin color becomes more orangish, and he no longer his belt and ink grenades. 
+
+===Eldritch Ax0l (second stage) [[SMG4: The Final Piece|11 September]]===
+At the climax of the Genesis Arc, Niles mutates Axol into a far more horrific and twisted form. The right side of his head became blue like his shirt, with the right part of his face missing textures around his left eye, where the schlera had become red with a white 0-shaped iris, resembling Eldritch Zero's eye. In addition, his lower torso begun to disintegrate and consisted of exposed ribs and missing textures, and bones can be seen poking from his flesh to further resemble Eldritch Zero, and cracking has become visible on his skin, making it look much paler than before. In addition, the Inkweaver has been fused to his right arm, but further resembles Eldritch Zero's iconic arm.
+
+===Eldritch Ax0l (third stage) [[SMG4: The Final Piece|11]] - [[SMG4: War Of The Fat Italians 2021|18 September]]===
+The final possessed form of Axol was much larger than his second possessed form, while more closely resembling the true form of Eldritch Zero. First, his lower torso had disintegrated completely, to the point where he no longer has legs and instead levitates above the ground. Moreover, spokes had appeared in the space surrounded by his ring-shaped horn, resembling a 0.
+
+With the release of his 3 possessed molds it turned out that the third mold was only that big because of the ragdoll resizer. In reality, the Third Form is just as big as Axol's actual upper body.
+
+==Personality==
+Axol was a famous manga artist. Despite being popular, he was not highly prideful, but he was very friendly and helpful towards others, including [[SMG4]] and friends, whom he helped in making anime and manga legalized again in [[the Mushroom Kingdom]].
+
+When being kidnapped by [[Francis]], he became very "remorseful" for what he did, by saying that he was responsible for Francis stealing his magic pen.
+
+Axol really loved to share with everyone, as he shared his food with [[Mario]] in [[SMG4: Mario Works at Mcdonalds]], However, he was rather insecure, as shown in [[SMG4: Treasure Hunt With The Bois]].
+
+[[SMG4: Mario Works at Mcdonalds]] shows that he hated being interrupted when he is eating, being annoyed at [[Ronald McDonald]] attacking Mario causing him to create a [[False Anime Replicas|replica]] of [[Colonel Sanders]] to fight Ronald off.
+
+After going insane in [[SMG4: The Internet Graveyard]], he became obsessed with his new show "Two Piece" which apparently nobody aside from [[Luigi]] (he was forced to) and [[Melony]] (was also forced to but liked it later on) watched because it was so bad.
+
+He became attracted to Melony in her human form. This obsession had been proved to be unhealthy, as shown in [[SMG4: The Intruder...]], where he was willing to risk going back into the room with a bee in it to save Melony from the "danger". However, after "saving" her, it's revealed that Melony had taken the bee with her when she woke up, much to Axol and [[Bob Bobowski|Bob's]] horror.
+
+His obsession for Melony went too far in [[SMG4: The Melony Felony]] when he thought that Melony liked his character (Watermelon-Kun) more than him, causing him to create a fake episode where Watermelon-Kun got ran over by a truck and died, hoping that Melony would pay more attention to him. Obviously, this ended up doing the opposite, with Melony deciding that Axol wouldn't be her friend anymore.
+
+When Melony decided that she would be friends with [[Bob Bobowski|Bob]] instead, Axol showed visible concern for Melony's innocence, knowing that Bob would try to pull Melony into drugs and profanity. In the end, he swallowed his pride and convinced Melony to be his friend again, telling her that her favorite character would be fine.
+
+In general, Axol had currently become more desperate as opposed to his initial eccentric yet confident personality, however he was still loyal to his friends.
+
+==Criminal Record==
+Being the most generous member of the SMG4 Gang, Axol has done the least amount of crimes in the series with only one crime he ever committed himself.
+
+===As himself===
+*''' Murder''': In [[SMG4: The Melony Felony]], he killed a [[Goomba]] with a sniper rifle to protect Melony from harm but got caught by [[Hal Monitor]] only a few seconds later.
+
+===Possessed by [[Niles]]===
+*'''Kidnapping''': While possessed by Niles, he kidnapped SMG4, SMG3, and Mario in the Backrooms, and eventually trapped them in [[SMG3's Guardian Pod]] in [[SMG4: Mario and The Backrooms]]. He eventually used Mario to try and make a new universe in [[SMG4: The Final Piece]].
+*'''Attempted murder''': In the climax of the [[Genesis Arc]], Axol (under Niles's complete control as a form known as Ax0l) attempted to kill Mario to serve Niles and create his new universe. This is thwarted when Axol sacrificed his life with Melony's help to destroy his outer beast.
+*'''Attempted omnicide''': Since Mario is the Mushroom Kingdom's avatar, his death would have resulted in the absolute and total destruction of the Mushroom Kingdom, taking all life with it.
+
+==Powers and Abilities==
+*'''[https://powerlisting.fandom.com/wiki/Drawing_Creation Inkweaver Mastery]:''' He created [[Inkweaver]] for the sole purpose of bringing anime characters to life. Thus, he is highly skilled with it and was the only one to create [[Shaggy Rogers|Ultra Instinct Shaggy]]. However, after Inkweaver broke from falling into the [[Internet Graveyard]] with Axol, he lost his sanity and lost most of his skill with drawing anime. He was unable to repair Inkweaver until Mario located the missing piece in the Internet Graveyard. He was then able to repair Inkweaver and use its powers again.
+*'''[https://powerlisting.fandom.com/wiki/Dollification#Also_Called Chonku no Jiutsu]:''' At some point in time, he acquired the ability to transform anyone into a Lil' Chonk with this technique. He first used it on Melony to carry her around with ease in the [[Dark Web]] and later on himself in order to snap Melony out of her trauma from seeing a disturbing Teletubby.
+*'''[https://powerlisting.fandom.com/wiki/Staff_Proficiency Staff combat]''': Without its full powers, Axol is still able to wield Inkweaver as a blunt weapon.
+
+==Trivia==
+*Axol is the first original character introduced in 2019. The second is [[Greg The Alien]] and the third is [[Melony]].
+*It was revealed by SMG4 that Axol was supposed to be the main villain of the Anime Arc, that he was supposed to unban anime to finally take over the world with his anime army, but with Axol having no motives to do this, Luke and Kevin decided that [[Francis]] would be the main villain instead of Axol.
+**Axol would later become an antagonist in the Genesis Arc, although it was against his will since Niles possessed him and used his body as this could possibly explain why he was so underutilized and killed off the they could’ve had no idea what to do with him or just didn’t really want him around.
+*After his death in [[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]], his icon was inderectly removed from SMG4's background and replaced with mushrooms. Although it did occasionally accidentally reappear.
+*Axol is the second new original character introduced during an arc ([[The Anime Arc]]), the first being [[Tari]] in [[The Waluigi Arc]].
+*Axol is the second character to be given a permanent appearance change, after [[Meggy Spletzer]].
+*Like Meggy, he originated from [[Inkopolis]]. 
+**Despite not being an Inkling himself, it actually makes sense because Inkopolis does not only have Inkling residents. It also has other aquatic creatures such as jellyfish and crustaceans, who appear there considering axolotls are aquatic creatures.
+*As Axol used to live in Japan, he is implied to be capable of speaking Japanese, thus making him one of the few characters, living or dead to be bilingual, as with [[Mario]] and [[Luigi]] (as they can speak Italian).
+*Axol's name comes from the axolotl, a species of an aquatic salamander native to Mexico, known for their regenerative abilities (they are capable of regrowing multiple body parts throughout their lives, even parts like the brain). It could also be a pun on the name "Axel".
+*Axol is not a vegetarian, as he is seen eating a hamburger at McDonalds. This does make sense because in real life, axolotls can be omnivores.
+*Axol makes a cameo appearance as a virtual mirror avatar in the first episode of ''[[Meta Runner]]'', [[META RUNNER - Season 1 Episode 1: Wrong Warp]]
+*He has a knack for nicknames. When he first met the crew, he referred to Meggy and Desti as "Fish Girls" (Beanie Human Girl after Meggy transformed into a human), Mario as "Red Tomato", Luigi as "Pickle", Tari as "Duck Nerd", Bob as "Trash Bag-san", and Fishy Boopkins as "Green Frog".
+**This is most likely because Axol just met them, and didn't get to know their real names yet.
+**This is supported by the fact that he mostly dropped the nicknames when he got to know the gang more.
+*As of [[SMG4: Mario School Club]], he developed a fear of [[Shroomy]] due to the latter's hunting habits.
+*If you listen closely, Axol speaks with an Australian accent, despite living in Japan for ages. This is due to him being voiced by [[Kevin Lerdwichagul]], who is of Australian decent.
+*In [[Season 10]], he appears much less than he did the prior season, with only seven speaking roles.
+*His memory flashbacks showed that he wore eyeglasses as a child.
+*Since [[SMG4: The Internet Graveyard]], inside the mouth on his model is light blue in his current design.
+*Axol's scarred eye looks visually similar to that of the scarred eyes of [[Kratos]] from the ''[[wikipedia:God of War|God of War]]'' franchise and [https://rwby.fandom.com/wiki/Weiss_Schnee Weiss Schnee] from the American webseries, [https://rwby.fandom.com/wiki/RWBY RWBY].
+*Although this is not confirmed, he could be SMG4's interpretation of Rohan Kishibe from JoJo's Bizarre Adventure Part 4: Diamond is Unbreakable.
+**In one of their Q&As however, it was revealed that Axol was inspired by Eiji Niizuma, from the anime Bakuman.<ref>https://www.reddit.com/r/SMG4/comments/hdgjvp/hey_guys_its_luke_and_kevin_ask_us_anything_we/fvl222e/?utm_source=reddit&utm_medium=web2x&context=3</ref>
+*In [[SMG4: Mario's Mask Of Madness]], Axol seemingly has an attraction to [[Melony]]'s human form, which explains him staring at Melony with the heart effects around her. This is later confirmed when he wants Melony to be his valentine in [[SMG4: The Melony Felony]], and [[SMG4: The Day HE Arrived.|later]] during the [[Genesis Arc]], he admits to wanting to ask her out. This all culminates during the penultimate episode of the Genesis Arc, where he confesses his feelings to her by having her read a manga, he drew of them both where he confesses to her, before having his consciousness completely taken over by [[Niles]], then she finally accepted his feelings before she had to kill him.
+*Currently, there is no known ragdoll model of Axol's scarred eye and washed up appearance. While his original appearance is still released, it is unknown if Glitch Production's staff will be releasing the model of said appearance. However, his post-internet Graveyard texture exists in the Genesis Arc Model Pack.
+**There is a fanmade version of Axol's post-Internet Graveyard appearance, including the official texture, which can be founded here: https://steamcommunity.com/sharedfiles/filedetails/?id=2415618482
+*Axol is the seventh member to join the modern version of [[SMG4's Gang]], after [[Fishy Boopkins]], [[Bob Bobowski]], [[Meggy Spletzer]], [[Shroomy]], [[Saiko Bichitaru]], & [[Tari]].
+* Axol is the second character to sport a facial scar, preceded by [[Chris Gordman|Chris]].
+* Axol's Lil' Chonk variant curiously lacks his eye scar.
+*Axol's Corrupted possessed form in its first stage is reminiscent of an EXE. Horror figure. It has also since become a meme.
+*The third stage of Axol's possession by Niles is the largest model ever created for SMG4, at least until we see Eldritch Zero's full body completely which is likely larger.
+*Axol's Eldritch Form is now officially on Steam. [https://steamcommunity.com/sharedfiles/filedetails/?id=2603170815&searchtext=smg4 <nowiki>[LINK]</nowiki>]
+**The description officially says "Ax0l", which means "Ax0l" is no longer a fan name but an official name now.
+**Under the assumption that Niles is unlikely to possess Axol twice, this makes this the only instance where a "one time model" is released to the public, alongside [[Spudnick]] if his death is permanent.
+*Axol is the seventh character whose death was taken seriously, after [[Clone Mario]], [[Desti]], [[Francis]], [[Greg The Alien]], [[Spudnick]] and [[Auri Bori]].
+*He is the fourth character to die in an arc, after [[Desti]], [[Francis]], and [[Greg The Alien]].
+*Axol is the first member of the main cast to permanently die, having been killed by Melony in [[SMG4: War Of The Fat Italians 2021]], as well as the only character introduced in a story arc to die in another one.
+*Axol is the first character for whom a ragdoll was published and later died. This created a metaphoric gap in the Steam workshop.
+**Due to a few fans begging to have Axol back, FM (FightingMario54321) confirmed on Twitter, Reddit and Discord that Axol will NOT be brought back in any form, his death is permanent, and that no petitions, campaigning or begging on the internet will change that.
+**Ironically, Axol was used later in the movie Western Spaghetti. Even thought it was a simulation of Axol.
+*After [[SMG4: Absolute Betrayal]], many fans were upset due to the fact Niles came back to life and believed that Axol's death was pointless, But however, FM Did also mention in his statement moments after his death that the death was NOT in vain.<ref name="Cube"/>
+**This is actually accurate to a degree, since his death caused Zero to dispel and prevented him from trying to recapture Mario and continue with the universe's destruction, as well as enabling Melony the time she needed to grow strong enough to help fight him upon his return.
+*On January 26, 2023, YouTuber Vannamelon reacted to [[Melony]] after discovering her and wanting to find out who she is. Throughout the videos, she watched some of the Melony clips out of context while seeming very confused. In a clip from [[SMG4: Into the Dark Web|Into The Dark Web]], she discovers Axol and nicknames him, "Talking Toothless" (Toothless from How To Really Train Your Dragon), apparently not knowing that he's actually an Axolotl.
+*Ironically, Axol serves as the ultimate foil of Niles despite being his victim. During WOTFI 2021, he gives Melony the resolve to kill him, stopping Niles from reseting the universe using Mario. In REVELATIONS, he motivates Melony to defeat Niles while knowing that he won't be able to live with Melony. This double sacrifice leads to Niles' ultimate defeat.
+
+==GMODELS==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1768225885 Normal]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2641665298 Internet Graveyard]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2603170815 Eldritch Ax0l]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3009104805 Plushie]
+
+==Posthumous appearances==
+In [[SMG4 Movie: REVELATIONS|SMG4 Movie: Revelations]], after Melony is swallowed by Eldritch Zero, she encounters Axol standing on a bridge within the afterlife. Axol takes one of Melony’s drawings and compliments her, remarking that she has “gotten so good,” confirming to Melony that it is truly him. Overcome with emotion, Melony runs to Axol and embraces him. Axol then explains that she is free to choose between staying with him in the afterlife or returning to the living world to save her friends which Melony ultimately chooses the latter, bidding Axol a final farewell before departing.
+
+In [[SMG4 Movie: WESTERN SPAGHETTI|Western Spaghetti]], Axol appears as part of One Shot Wren’s simulation, though Meggy is oblivious that he or Desti are not truly alive nor real. After rushing into the dining area to check on Tari, Meggy is relieved upon seeing everyone seemingly unharmed. When she heads downstairs, she encounters Desti and requests a glass of warm milk. Desti casually remarks that Meggy will eventually save them from One Shot Wren, prompting Meggy to respond that she never asked to be put in this situation. Desti questions why Meggy was not simply made the town sheriff and produces a revolver, boasting about her sharpshooting skills. Axol intervenes, reminding Desti that revolvers are not allowed in the house, explaining that such behavior would make the guests “rowdy,” something they don't need. Desti complains that she had not even fired the gun, but shortly shifts her attention back to Meggy, challenging her to a duel which the latter declines.
+
+In [[SMG4: War Of The Fat Italians 2025|War Of The Fat Italians 2025]], he makes an appearance on one of the memories specifically recalling the moment just before his death as SMG4 reflects on the events and creations that shaped his channel over the years. Additionally, Axol appears once more in his Eldritch Ax0l form when Mr. Puzzles accidentally summons various past arc villains using the YouTube Remote. In this incident, Eldritch Ax0l joins the conflict against the SMG4 crew before ultimately being defeated and returned to his original point in time, preserving the established timeline.
+
+==Notes & References==
+===Notes===
+<references group="Note" />
+
+===References===
+{{Reflist}}
+
+==Navigation==
+{{Character Navbox}}
+
+[[Category:Characters]]
+[[Category:Males]]
+[[Category:Original Characters]]
+[[Category:Season 9 Debuts]]
+[[Category:A to Z]]
+[[Category:Heroes]]
+[[Category:Major Characters]]
+[[Category:Non-Nintendo]]
+[[Category:Anime Lovers]]
+[[Category:Weeaboos]]
+[[Category:Writers]]
+[[Category:Creatures]]
+[[Category:The Anime Arc]]
+[[Category:Ssenmodnar characters]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Insane Characters]]
+[[Category:The YouTube Arc]]
+[[Category:Modern Characters]]
+[[Category:SMG4 Main Cast]]
+[[Category:Protagonists]]
+[[Category:Possessed/Brainwashed]]
+[[Category:Deceased Characters]]
+[[Category:Retired characters]]
+[[Category:Powerlevel: B]]
+[[Category:Genesis Arc]]
+[[Category:Character voiced by Kevin Lerdwichagul]]
+[[Category:Redesigned Characters]]
+[[Category:False Antagonists]]
+[[Category:Greater Scope Protagonists]]
+[[Category:Glitch Productions Characters]]
+[[Category:Characters without a last name]]
+[[Category:Animals]]
