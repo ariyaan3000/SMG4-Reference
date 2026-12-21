@@ -1,0 +1,623 @@
+{{DISPLAYTITLE:<span style="background:#FF9000;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Meggy Spletzer</span>}}
+{{Controversial|character|reason=Many split opinions in the community have resided over her characterization and appearances during and after [[The Anime Arc]]|Controversy citation=<ref>[https://www.reddit.com/r/SMG4/comments/lfgvgv/why_meggy_is_so_controversial_the_problems_of_a/ on r/SMG4]</ref>}} 
+{{Featured article}}
+{{Quote3
+|bgcolor = #FF9000
+|text = You just got REKT by the upcoming star, Meggy!
+|saidby = Meggy right after shooting [[Mario]]
+|source = SMG4: If Mario Was In... Splatoon
+|origin = If Mario Was In... Splatoon (2017)
+}}
+{{Quote3
+|bgcolor = #FF9000
+|text = Thank you. I'm... I'm so proud of you. I can't believe how much you’ve grown.
+|saidby = Meggy breaking down crying after [[Tari]] created the entrance to the digital ether and thanking her as she finally sees the bravery and confidence within her friend
+|source = SMG4 Movie: WESTERN SPAGHETTI
+|origin = WESTERN SPAGHETTI (2023)
+}}
+{{Quote3
+|bgcolor = #FF9000
+|text = [[Mario|Red]], promise me, whatever happens next, we'll ALWAYS be best friends.
+|saidby = Meggy's final words to Mario in the [[SMG4 (series)|series]]
+|source = SMG4: One Last Splatfest
+|origin = One Last Splatfest (2025)
+}}
+{{Character Tab 2|Meggy|costumes=yes|relationships=yes|appearances=yes|background=darkorange|History=yes}}
+{{Character Infobox
+|imageBG = Meggy
+|name = [[File:Meggy new logo by Gaby Star Studios.png|200px]]
+[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]] [[File:SplatoonSymbol.png|link=wikipedia:Splatoon|Some of this character's main traits are elements originating from the Splatoon franchise|25px]]
+|T1 = Human - 2023-Present
+|1st Tab = <gallery>
+File:MeggySMG4Wiki2024.png|Blender
+File:HumanMeggyGMOD.png|GMOD
+File:CowboyMeggy.png|Simulation
+File:Meggy (CAV).webp|CAV
+</gallery>
+|T2 = Human - 2019-2023
+|2nd Tab = <gallery>
+MeggyHumanOldSMG4Wiki2024.png|Blender
+MeggyOldGMOD.png|GMOD
+</gallery>
+|T3 = Inkling - Debut
+|3rd Tab = <gallery>
+InklingMeggyGMOD.png|Main
+Inkling Meggy Debut Render.png|Debut
+</gallery>
+|first = *''[[SMG4: If Mario Was In... Splatoon]]''{{note|Debut}}
+*''[[SMG4: Final Hours]]'' {{note|Human (first design)}}
+*[[........Announcement??????]] {{Note|Human (second and current design)}}
+|last = [[Calling All Villains: PILOT]] {{note|cameo as a drawing}}
+|voice = *[[Elsie Lovelock]] (human; 2022-2025)
+*Lizzie Freeman (human; 2020-2022)
+*Yuki Tsuji (Inkling and human before War of the Fat Italians 2020)
+*[[Ellyn Barclay]] (Inkling; singing voice)
+|international_voice = Denisse Leguizamo <small>(Latin Spanish dub as an human)</small>
+Sayaka Senbongi <small>(Japanese)</small>
+|inspiration = [[w:c:splatoon:Inklings|''Splatoon'' Inkling Girl]] / "[https://splatoonwiki.org/wiki/Kaori Kaori]"{{cite}}
+|fullname = Meggy Spletzer<ref>''[[SMG4: The Inkling Disappearances|The Inkling Disappearances]], 0:04 (2019)''</ref>
+|alignment = Good
+|occupation = 
+*Member of [[SMG4's Gang]]
+*Coach<ref>''[[SMG4: Grand Theft Mario|Grand Theft Mario]] (2023)''</ref>
+*Lawyer<ref>''[[SMG4: Goodbye, SMG4|Goodbye, SMG4]] (2022)''</ref>
+*Kindergarten caretaker volunteer <ref>''[[SMG4: The Lil' Fellas|The Lil' Fellas]] (2025)''</ref>
+*<s>Mascot for [[III's Coffee N' Bombs]]</s><ref>''[[SMG4: SMG3's New Mascot|SMG3's New Mascot]] (2025)''</ref>
+*<s>Water slide tester</s>
+*<s>Leader of [[Splat Squad]]</s>
+*<s>RMKP officer</s><ref>''[[SMG4: Officer Meggy|Officer Meggy]] (2020)''</ref>
+*<s>Babysitter</s><ref>''[[SMG4: Meggy's Part-Time Job|Meggy's Part-Time Job]] (2020)''</ref>
+*<s>Sheriff</s> <small>(simulation only)</small><ref>''[[SMG4 Movie: WESTERN SPAGHETTI|WESTERN SPAGHETTI]] (2023)''</ref>
+|birthday = July 16, 2002<ref name=":0">[[:File:5412CC08-5D8B-41A6-B2F0-CB4BC005F925.png|Meggy's ID Card]], ''[[SMG4: Welcome To Mario Mart™|Welcome To Mario Mart™]] (2022)''</ref><br>{{INK}} [[Inkopolis]], Inkopolis
+|age = 23 <small>(end of series)</small>
+24 <small>(post-series)</small>
+|height = 5'2" (157.4 cm)<ref>''[[SMG4: The Totally Legit Learning Show With SMG4|The Totally Legit Learning Show With SMG4]], 6:32 (2020)''</ref><ref group="Note">Height might have changed since 2023 redesign.</ref>
+|gender = Female
+|goal = <!--might retire that-->
+{{Scroll|
+*To become a great athlete <small>(succeeded)</small>
+*To win [[Splatfest]] <small>(succeeded)</small>
+*Escape from Anime Island <small>(succeeded)</small>
+*<s>Fight crime</s>
+*Find a new purpose in life <small>(succeeded)</small>
+*Become a sports coach <small>(succeeded)</small>
+*Graduate from college <small>(succeeded)</small>
+*Prove [[SMG4]] innocent of copyright <small>(succeeded)</small>
+*<s>Find Oneshot Wren again</s> <small>(succeeded, but with unfavorable results)</small>
+*Escape from Oneshot Wren’s simulation <small>(succeeded, but lives to remember the trauma for the rest of her life.)</small>
+*Save Mr. Puzzles from the Death Cube
+*Fulfil Leggy's promise.
+*See the good in Mr. Puzzles despite everything he has done to her <small>(all failed)</small>}}
+|home = 
+*[[Meggy's House|Her own House]] in [[Belmont]], [[Mushroom City]]<ref>''[[SMG4: Meggy Moves In|Meggy Moves In]] (2020)''</ref>
+*<s>A bucket inside [[Peach's Castle]]</s>
+*<s>Aloysius Bori's house, [[Port Aurora]]</s>
+*<s>[[Inkopolis]]</s> <small>(birthplace)</small>
+|family = <!--Don't add Professor E. Gadd, starteas confirmed that he wasn't actually Meggy's grandpa.(https://supermarioglitchy4.fandom.com/wiki/File:E._Gadd_is_not_Meggy%27s_grandpa.png)-->
+*[[Mr. and Mrs. Spletzer]] <small>(parents)</small>
+*Unnamed cousin<ref>[[Let’s chat... and maybe sing 🔴 (LIVE)]]</ref>
+|friends = *[[Mario]] <small>(best/closest friend, brother figure, and client)</small>
+*[[SMG4]]
+*[[Luigi]]
+*[[Fishy Boopkins]]
+*[[Bob Bobowski]]
+*[[Saiko Bichitaru]] <small>(best friend)</small>
+*[[Tari]] <small>(best friend)</small>
+*[[Melony Melone]]
+*[[SMG3]]
+*[[Axol]] '''†''' <small>(close friend)</small>
+*[[Chris Gordman]]
+*[[Swagmaster6969696969]]
+*[[JubJub Boopkins]]
+*[[Rob the Scarecrow]]
+*[[Whimpu]]
+*[[Belle Fontiere (SMG4)|Belle Fontiere]]
+*[[Shroomy]]
+*[[Auri Bori]] <small>(close friend and partner)</small>
+*[[Toad]]
+*[[Bowser]]
+*[[Jeeves]]
+*[[Steve]]
+*[[Yoshi]]
+*[[Desti]] '''†''' <small>(close friend and former rival)</small>
+*[[Hal Monitor]] <small>(former partner)</small>
+*[[Toadsworth]]
+*[[Toadette]]
+*[[Spider-Man]]
+*[[Child Inkling]] (student)
+*[[Clench]] (Rival)
+*[[Peach Toadstool]] <small>(prior to her [[SMG4: Let's Go Visit Peach!|mutant transformation]])</small>
+*[[Mr. Puzzles]]
+*[[Toomp]]
+*[[Mr. WPNZ]]
+<nowiki>}}</nowiki>
+|enemies = *<s>[[Mr. Puzzles]] <small>(former arch-nemesis)</small></s>(Highly complicated)
+*[[Francis]] '''†''' <small>(arch-nemesis)</small>
+*[[Niles]] '''†'''
+*<s>[[Mr. WPNZ]]</s> (formerly)
+*<s>[[Toomp]]</s> (formerly)
+*[[Team Killer Ink Leader]]
+*[[Shadow Meggy]]
+*[[Sir Benedict Cumbersnatch]] '''†'''
+*The [[Spud Buds]]
+*[[Whisk]]
+*The [[Funky Fource]]
+*[[Goonies]]
+*[[Wario]]
+*[[Waluigi]] (occassionally)
+*[[Heavy Weapons Guy|Heavy]]
+*[[Donkey Kong]]
+*[[Fishy Boopkins]] <small>(whenever anime is involved)</small>
+*[[T-Pose Zombies]]
+*[[The Ink Brigade]]
+*[[Jeeves]]
+*[[A.S.S.]]
+*[[Goose]]
+*[[Box Club Leader]] '''†'''
+*[[Funky Kong]] (Ocassionally)
+*[[Demonic Goop]]
+*[[Mario]] (sometimes)
+*[[Susan Wojcicki]]
+*<s>[[Bob Bobowski]]</s>
+*<s>[[SMG3]]</s>
+*<s>[[Desti]]</s>
+*<s>[[Oneshot Wren]]</s> '''†'''
+*<s>[[Anti-Cast]]</s>
+|likes = *Turf Wars
+*Target practice
+*Competition
+*Law
+*[[Desti]]
+*Aiming stuff at pingases
+*[[Beeg SMG4]]
+*Instant Noodles
+*Eating Squid?
+*Ice Cream
+*<s>[[Oneshot Wren]]</s> <small>(childhood idol)</small>
+*Her friends (especially [[Mario]] and [[Tari]])
+*Axol's action manga
+*Country music; namely ''Country Roads'' by John Denver
+*Her Beanie
+*Explosives
+*Candy canes (or candy/sweet in general)
+|dislikes = {{Scroll|
+*<small>[[Mr. Puzzles]] (somewhat, in her Leggy form's case)</small>
+*[[Francis]] <small>(immensely)</small>
+*[[Desti]]
+*Losing
+*Anime (especially tentacle hentai)
+*Ink-swimming
+*Anyone, including herself, being mean to [[Mario]]
+*Mario being mean to environment
+*Desti's death
+*<s>Being human</s>
+*Maid cafés
+*Being called short
+*[[Cube the Penguin|Cube]]’s Vegetable Ramen
+*Melony going into a destructive rage
+*Feeling depressed
+*[[Shadow Meggy]]
+*[[Niles]]
+*Losing her beanie
+*<s>Hearing people say One Shot Wren fell off</s>
+*<s>[[Oneshot Wren]]</s>
+*Being Stuck inside Oneshot Wren’s [[Western Spaghetti (Town)|simulation]]
+}}
+|powers = 
+*Athletic abilities
+*Martial arts skills
+*Accuracy enhancement
+*Excellent marksmanship
+*Inhuman endurance
+*High intelligence
+*Vocals
+*Coaching Skills
+*Superhuman strength
+*Transforming into [[Leggy]]
+|weapons = *Splattershot <small>(main weapon)</small>
+*AKM
+*Various ''Splatoon'' and real weapons
+|quote = *Woomy! (Inkling, and human form)
+*That's very illegal! (human)
+*Don't make me kick your ass! (human)
+*Excuse me?! (human)
+*I'm sorry (human)
+*I didn't mean to (human)
+*Not cool! (human)
+*Please don't hate me (human)
+*Can I have some memes? (human)
+*Let's do this (human)
+*Ohhh! (human)
+*Ohh, jeez! (human)
+*WATCH OUT! (human)
+*What the? (human)
+<nowiki>}}</nowiki>
+|pets=[[Loaf]]
+|affiliation= *[[SMG4's Gang]]
+*<s>[[Splat Squad]]</s>
+*<s>Auri Bori’s law enforcement group</s>
+|alliance=*<s>Splat Squad</s>
+*<s>R***** Guards</s> <!--might retire that-->
+|signature= Her splattershot and beanie
+|hobbies=*Exercise
+*Texting
+*Singing country music
+*Sports training
+|fate=Turned back to normal following WOTFI 2024.
+Lost all her faith in Mr. Puzzles, and was heartbroken of failing Leggy's promise.<br>
+Got killed by oneshot wren multiple times in a simulation, and lives on to remember it to this day.
+|death=Various dates (Revived)
+|resurrected=Various dates
+|nationality={{INK}} [[Inkopolis|Inkopolitan]]<br>{{MUK}} [[Mushroom Kingdom|Mushroom Kingdomite]] <small>(possibly)</small><ref group="Note">In ''[[SMG4: SMG4 Gets Sued|SMG4 Gets Sued]] (2022)'', at [https://youtu.be/J6bqzY5oIV0?feature=shared&t=490 8:10], she is seen holding the Mushroom Kingdom flag in sign of freedom, despite not originating from there, implying that she could had gained the nationality since she [[SMG4: Meggy Moves In|moved in Mushroom City 2 years prior]] (plus calling the "Mushroom Kingdom Travel Agency" to change her ID in ''[[SMG4: Welcome To Mario Mart™|Welcome To Mario Mart™]] (2022)'').</ref>
+|victims=[[Oneshot Wren]] <small>(indirectly through his simulation)<small>
+|font_speech=Main: <span style="background:#ff9000;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Orange (255, 140, 0/#FF9000)</span><br>Border: <span style="background:black;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Black</span><br>Font: Project Paintball}}
+'''Meggy Spletzer''' is one of the three deuteragonists (alongside [[Luigi]] and [[SMG3]]) of the [[SMG4 (series)|'''''SMG4''''' series]], and the main protagonist of her own spin-off series, ''[[Sunset Paradise]]'' 
+
+She is a highly competitive athlete in [[SMG4's Gang]] and [[Splatfest]] champion who protects herself and her friends from danger. Originally a citizen of [[Inkopolis]], Meggy was obsessed with winning Splatfest, the top [[Inkling]] sports competition. Although she started on poor terms with [[Mario]], when she escaped from a paint can she was trapped in, they quickly became good friends when he participated in Splatfest with her. As of [[SMG4: Meggy Moves In|2020]], she has moved into the [[Mushroom Kingdom]], now residing in [[Belmont]], [[Mushroom City]], joining [[SMG4's Gang|the SMG4 Crew]] as one of its most competent and level-headed members.
+
+Meggy also played a central role in [[the Anime Arc]]. The arc ended with her being transformed into a human by [[The Ink Zuccer 2000]], affecting her appearance in all subsequent episodes. For the next few episodes after her forced transformation to a human, Meggy practiced for the final Splatfest to honor [[Desti]], while finding it difficult being human in ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]] (2020)''. Eventually, she and her [[Splat Squad]] successfully defeated [[Team Killer Ink]], finally earning the trophy.
+
+Mid-[[SMG4: War Of The Fat Italians 2020|2020]], Meggy saw her Inkling voice changed, first being voiced by Lizzie Freeman (from 2020 to the mid-2022) and later [[Elsie Lovelock]] (as of [[SMG4: DO NOT ENTER|mid-2022]]), affecting her voice in all subsequent episodes. In [[Season 10]], while still a major character, her roles and appearances slightly decreased due to the presence of new characters, like [[Hal Monitor]] and [[JubJub Boopkins]], and older returning characters, like [[SMG3]] and [[Steve]], but her appearances have increased since November. In [[My New Adventure.|2021]], Meggy temporarily left the gang to a vacation in [[Port Aurora]] to figure out what to do next in her life.
+
+This makes Meggy the first character in the SMG4 series to receive a proper spin-off series, the second two were [[Mr. Puzzles]] and [[Mr. WPNZ]] in [[Calling All Villains]] as [[Tari]] was initially created as a teaser for ''[[Meta Runner]]'' before its release, but both are separate characters from different universes. She later returned to the gang [[SMG4: She's Back!|after her vacation]], and had decided on becoming a Phys Ed teacher. 
+
+In [[SMG4: Mario Goes To College|Late 2021]], Meggy and Melony both enrolled themselves into [[Omnia Academy]], while she played an assisting role with the SMG4 Crew in the [[The SMG4 Cosmology Lore|Cosmology Lore saga]]. Afterwards, she and SMG4 starred as the main protagonists in [[The Lawsuit Arc]], involving Nintendo taking legal action against SMG4's content and channel with Meggy as SMG4's lawyer.
+
+[[SMG4: Grand Theft Mario|On June 17, 2023]], she officially became a sport coach after graduating from [[Omnia Academy]]. [[Tari]], hoping to become braver, became her first student. She was later given enduring PTSD from a horrible incident caused by her idol with the help of [[Mr. Puzzles|a mysterious man]].
+
+In [[Season 14|2024]], she would serve an antagonistic role against the SMG4 cast, when she was crushed into a Goomba-esque creature known as "[[Leggy]]", by [[Mr. Puzzles]], against her own will. She then reached out to him by experiencing friendship for the first time, in hopes that he’ll become a better person.
+
+In [[Season 15|2025]], When Mr. Puzzles was sentenced to death, Meggy offered her legal support to save him from execution. However, after his [[SMG4 Movie: Guns N' Puzzles|scheme to present himself as a hero]] got exposed and thwarted, she lost all trust and faith in both him and his ability to change and abandons him to his penalty. After Mr. Puzzles' sacrifice, Meggy mourns his tragic fate, while Mario reflects on the profound loneliness that plagued him.
+
+Meggy yearns for [[SMG4: One Last Splatfest|one final Splatfest]] match against SMG4 and Mario, After the competition, Meggy and Mario reminisce about their treasured moments together, culminating in her poignant gift of her old beanie from Oneshot Wren, a symbol of Mario's own victory as a Splatfest champion. In this touching exchange, they promise each other that their bond as best friends will remain unbreakable no matter what will happen between them in the future, with her finally free from her traumatic history and finally found peace in her life.
+
+==Roles==
+She serves as the deuteragonist of the modern era. She is the tritagonist of Seasons [[Season 7|7]] & [[Season 8|8]], a major character in [[The Waluigi Arc]] and [[The Rapper Bob Arc]], the main protagonist of [[Season 9]] and the second half of [[The Anime Arc]], the titular main protagonist of [[SMG4 Movie: Meggy's Destiny|SMG4 Movie: Meggy's Destiny: An SMG4 Movie]], a major character in [[Season 10]], [[The YouTube Arc]] and [[Season 11]], a cameo character in [[SMG4 Movie: 10 Year Anniversary Special|SMG4 Movie: 10th Anniversary Special]] and a major character in [[Genesis Arc|The Genesis Arc]], the tritagonist of [[Season 12]], a major character in [[Revelations Arc|The Revelations Arc]], the tritagonist of [[The Lawsuit Arc]], the deuteragonist of [[Season 13]], one of the two tritagonists (alongside [[Mario]]) of [[SMG4 Movie: IT'S GOTTA BE PERFECT]], one of the two main protagonists (alongside [[Tari]]) of [[SMG4 Movie: WESTERN SPAGHETTI]], the tritagonist in [[Season 14]], one of the two main protagonists (alongside [[SMG4]]) of [[PUZZLEVISION]] and [[Season 15]], the tritagonist of [[SMG4: War Of The Fat Italians 2024|WOTFI 2024]], one of the two main protagonists (alongside [[Mr. Puzzles]]) of the break out mini arc, the overarching protagonist of [[SMG4 Movie: Guns N' Puzzles]], and one of the three tritagonists (alongside [[Toomp]] and [[SMG3]]) of [[SMG4: War Of The Fat Italians 2025]]
+
+==Biography==
+{{Main|Meggy Spletzer/History}}
+Meggy is a female human, formerly an Inkling, who originates from [[Inkopolis]]. She is an active competitor in local Turf War battles, and dreams of becoming a successful athlete. As such, she refers to herself as an "upcoming star." For that, she tries too hard and gets into lots of fiascoes when trying to be too competitive.
+
+Many years before [[SMG4: If Mario Was In... Splatoon|2017]] in Inkopolis, a Splatfest battle took place between a squad and the legendary [[Oneshot Wren|One Shot Wren]], who splatted them. Watching from the grandstand, a toddler Meggy Spletzer rushed to meet him, only to be unknowingly saved when Wren kicked an Inkling who was about to splat him. Impressed by her bravery, he gave her his beanie, and telling her that she would be champion one day. This inspired the toddler Meggy to become just like him.<ref name="mayq">''[[Meggy Answers Your Questions...]] (2021)''</ref>
+
+One day, Meggy was jumping around in her Inkling form and mistakenly jumped inside a orange paint can that was taken away by the [[Mushroom Kingdom Paint transfer co.]] while completely unaware, and eventually freed by [[Mario]]. Later, she dragged him into [[Inkopolis]], where Mario joined her team, the [[Splat Squad]] to participate in the Turf War.
+
+From that day forward, Meggy has appeared in many episodes, often now residing in the Mushroom Kingdom and hanging out more with Mario, SMG4 and crew; and has thus become a recurring major protagonist. [[The Anime Arc|In 2019]], she was kidnapped by [[Francis]] and reconciled with her Octoling rival [[Desti]], who was later killed by [[False Sephiroth|Sephiroth]]. [[SMG4: Final Hours|On June 6, 2019]], Meggy was transformed from an Inkling into a human after getting all of her ink extracted by [[The Ink Zuccer 2000]].
+
+After she confronted all her trauma and grief, Meggy competed and won the last Splatfest to honor Desti, while learning  the difficulties in being human. [[SMG4: War Of The Fat Italians 2020|Mid-2020]], her Inkling vocals and accent changed by the [[YouTube Remote]], courtesy of [[SMG3]]. She later suffers a existential crisis and decided going on [[Sunset Paradise|a vacation]] to [[Port Aurora]]. She then returned back to the Mushroom Kingdom from vacation and has decided on becoming a PE teacher.
+
+Meggy and Melony later enrolled themselves to [[Omnia Academy]], where they could further their studies in their preferred skills. Melony had already graduated after she mastered her [[Fierce Deity]] powers, while Meggy stated she'll also later graduate shortly after.
+
+Afterwards, in [[The Lawsuit Arc|late 2022]], [[Funky Kong]] working on Nintendo's behalf as lawyer, issuing a copyright violation lawsuit against [[SMG4]] to re-obtain her friend Mario. Later, SMG4 then stands for trial, with Meggy being the defendant's lawyer-in-training; and the court deemed SMG4's verdict not guilty, and his channel is saved.
+
+On [[SMG4: Grand Theft Mario|June 17, 2023]], she graduates from her studies and Tari became Meggy’s first student as she finally found her purpose as a Coach.
+
+She later learns of her former [[Oneshot Wren|idol’s]] whereabouts, and insists traveling there, which led the group trapped inside the simulation known as [[Western Spaghetti (Town)|Western Spaghetti]], for a month, specifically torturing Meggy, until her and Tari succeeding in overcoming the simulation and escaped.
+
+In the following year, Meggy involuntarily went meme hunting with SMG4, during the trip, her body was then crushed so badly by a Godzilla fall guy that she's reduced to as a Goomba-esque creature known as "[[Leggy]]", for a brief period of time, which [[Mr. Puzzles]], a villainous individual finds a liking compassion with Leggy. Meggy befriended his inner child, letting go of his ambitions, but despite this, Mr. Puzzles was eventually arrested, though Meggy hopes he’ll improve one day. ([[SMG4 Movie: Guns N' Puzzles|Or so she thought.]])
+
+When [[Professor E. Gadd]]'s latest invention goes haywire accidentally splits her bold "Leggy" persona, Meggy and her friends set out to find her. Amid Leggy's chaotic, fear-driven outbursts, Meggy promises to help Mr. Puzzles gain his freedom through legal means. Her friends were shocked and questioned her sincerity after the chaos caused by Puzzles. Although Meggy felt uneasy about being honest, they quickly assumed she had deceived Leggy to gain her trust. Reluctantly, she accepted their conclusion.
+
+Meggy feels conflicted by her promise, leading her to investigate Mr. Puzzles' background. While examining his criminal record, she is taken aback to discover that his sentence [[The Death Cube|was far harsher than she had expected]].
+
+Believing in Mr. Puzzles and feeling that no one deserved harsh punishment, Meggy decided to offer her legal assistance, agreeing to represent him in one trial if he was honest. She asks him to meet her at the Showgrounds in a few days, hoping hoping he has improved. However, when [[Mr. WPNZ]] revealed Puzzles' deceit, Meggy felt betrayed and lost her trust in him permanently. Regretting her decision, she worried that her actions might have endangered her friends. SMG4 reassured her that their anger was directed at Mr. Puzzles for his lies and betrayal, not at her for wanting to help. Despite this though, Meggy remains distraught, and couldn't stop crying in tears, feeling utterly miserable over having broken her promise to Leggy.
+
+When Mr. Puzzles uses the YouTube Remote to fix his past errors, Meggy express her disapproval of his reckless time manipulation. Puzzles insists he had no choice, believing he must correct his mistakes to make things right. However, his actions created a growing temporal rift that threatened to consume everything. In a final act of selfless bravery, Mr. Puzzles sacrifices himself to close the rift from the inside along with Mr. WPNZ. He tells Meggy that they can never be friends because of all the pain he caused her, hoping his sacrifice means he did at least one good thing. After Mr. Puzzles' sacrifice, Meggy reflects on his actions, feeling a mix of confusion and uncertainty. Mario offers his view, suggesting that Mr. Puzzles was a complicated and lonely individual, a view that Meggy seems to resonate with.
+
+As SMG4 [[Thank You for Everything|announces his retirement]], she expresses a desire for [[SMG4: One Last Splatfest|one last Splatfest]] match against SMG4 and Mario, reuniting with her old [[Sam and Kenji|team]][[Heavy Squid|mates]] for this final showdown. Following the match, both Meggy and Mario reflect on their cherished memories and shared experiences, culminating in her heartfelt gesture of gifting Mario her old beanie, a token from Oneshot Wren's, symbolizing Mario's own triumph as a Splatfest champion. In this poignant moment, they forge a vital promise to each other: no matter what the future holds for them, their bond as best friends will remain unbreakable.
+
+==Physical appearance==
+===Inkling===
+[[File:562A57A4-3373-4F04-A39F-59E67254D802.png|thumb|120x120px|Meggy's debut appearance]]
+[[File: Inkling meggy render by superwarriorofficial de1vg0c.png |thumb|120px|Meggy's original appearance until [[SMG4: Final Hours]]]]
+As an Inkling girl, Meggy has long orange tentacles, orange ink color, light skin, and pink/purple eyes (in her [[SMG4: If Mario Was In... Splatoon|debut appearance]], her eyes were green). Unlike other Inklings, she usually wears three pieces of head equipment as opposed to only one. They are the [https://splatoonwiki.org/wiki/Studio_Headphones Studio Headphones], [https://splatoonwiki.org/wiki/Pilot_Goggles Pilot Goggles] and the [https://splatoonwiki.org/wiki/Short_Beanie Short Beanie].
+
+The rest of her gear set contains the [https://splatoonwiki.org/wiki/Zink_Layered_LS Zink Layered LS] and the [https://splatoonwiki.org/wiki/Octoling_Boots Octoling Boots]. The Studio Headphones is the only gear piece that appears to be retained throughout her other appearances where she wears different gear sets, although it has been removed once in ''[[SMG4: War Of The Fat Italians 2018|WOTFI 2018]]'' because of Mario. She also wears short black shorts with orange lines at the sides matching her color. She usually uses the [https://splatoonwiki.org/wiki/Splattershot Splattershot], specifically the design from the original ''Splatoon'', as her weapon of choice. However, she is shown using multiple main, sub and special ink weapons as well. The majority of which also comes from the original ''Splatoon''.
+
+===Human===
+[[File:0985A310-D337-4664-BD59-A2DB16237D46.png|thumb|120px|Meggy's 2nd appearance as well her first human design until[[........Announcement??????]]]]
+In ''[[SMG4: Final Hours|Final Hours]] (2019)'', Meggy's form changed, owing to the fact that an excessive amount of ink was extracted by [[The Ink Zuccer 2000]] (leaving less ink to compose her body), changing her from an Inkling into a human girl. She now has a fair complexion, freckles and red-brown eyes with thick eyelashes, her tentacle hair has become normal ginger (orange) hair with messy bangs, and her body is thinner and somewhat taller. However, Meggy retains her outfit and accessories, even her Inkling gear, though with noticeable differences. Her Pilot goggles have been modified to resemble the Bobster Eyewear Slimline Clear Mirrored Lens Riding Glasses Goggles. Her shirt now showcases a design depicting a girl with flowing hair and wearing headphones. The text on her shirt translate's to "Splat Squad.” Her compression shorts are dark grey and slightly longer, while her boots now resemble the DREAM PAIRS Georgia Camel Pu Fashion Zipper Knee High Riding Combat Boots 10. She is no longer vulnerable to water, but also can no longer turn into a squid.
+[[File:Meggy Redesign Blender.png|thumb|Meggy's current and second human design]]
+However, her design has been polished and updated as announced in [[........Announcement??????]] and has been used starting in ''[[SMG4 Movie: IT'S GOTTA BE PERFECT|IT'S GOTTA BE PERFECT]] (2023)''. Her overall design is now more saturated and vibrant. The overall design of the goggles has changed from resembling Bobster Slimline Goggles to taking on the appearance of J&P Cycles PACIFIC COAST SUNGLASSES Airfoil 8010 Comfort Flex Frame Goggle, Item # P39857. The goggles she wears no longer feature holes; instead, they are designed with evenly spaced squares. Her headphones now have a black headband. The design on her shirt appears somewhat distorted, and the text has been altered to feature fewer characters and is presented in a new font that translates to "Meggy."  Her long sleeves and compression shorts are now black, and her knee-high boots are a lighter shade of brown. Her hair, eyebrows, and skin are also slightly lighter and more detailed, her freckles are less visible, and her eyes have pink highlights instead of red. Her eyelashes are now black instead of grey.
+
+Her beanie and headphones have been worn by [[Mario]] in ''[[SMG4: Mario And The T-Pose Virus|Mario And The T-Pose Virus]] (2018)'', [[Bob Bobowski]] in ''[[SMG4: The Splatfest Incident|The Splatfest Incident]] (2019)'', [[Siren Head]] in ''[[SMG4: Mario VS Siren Head|Mario VS Siren Head]] (2020)'', and [[JubJub Boopkins]] in ''[[SMG4: Meggy's Part-Time Job|Meggy's Part-Time Job]] (2020)''.
+
+[[File:Meggy Spletzer Sunset Paradise full.png|thumb|190px|Meggy's default appearance in Sunset Paradise]]
+[[File:Sunset paradise meggy 14 by dipperbronypines98 delhcmb.png|thumb|212x212px|Meggy’s early appearance in Sunset Paradise]]
+Her appearance in Sunset Paradise is noticeably different, with her model having a more both cartoonish and anime looking than her SMG4 counterpart. She has a rather simplified hairdo, and also sports a vacation outfit that she acquires on Port Aurora, consisting of a white and orange t-shirt with the logo of Sunset Paradise on the front, as well as red sneakers with white socks. The irises in her eyes are now noticeably black instead of reddish brown. She wore her outfit from SMG4 in [[SUNSET PARADISE - EP 1: PILOT]] and in [[If Friday Night Funkin Was 3D - ANIMATION]]
+[[File:College Meggy 2022 OFFICIAL Wiki Render.png|alt=|thumb|409x409px|Meggy's appearance as a college student]]
+[[File:College Meggy 2023 OFFICIAL Wiki Render.png|thumb|Meggy's College Outift using the Remastered model (as seen in episodes such as [[SMG4: The Very Safe & Legal SMG4 Show]], Created by C_Art)]]
+
+In her college uniform, she wears a T-shirt with a squid logo and orange and white clothes similar to the T-shirt she wore in [[Port Aurora]] but completely different overall, a long sleeve black coat with two large buttons, a pair of black baggy shorts, white sneakers, and long black socks. Her hairstyle has been changed as well, with her bangs hanging more loosely over her eyes and her ponytail is tied near the bottom half of her head.
+
+[[File:Lawyer meggy render.png|thumb|212x212px|Meggy’s appearance as a lawyer]]
+As a lawyer, she dons her ponytail hairstyle, black glasses, and the female school uniform outfit from ''Splatoon''.
+
+After getting a new human voice by the [[YouTube Remote]], while voiced by both Lizzie Freeman and [[Elsie Lovelock]], she spoke with an American Accent.
+
+==Personality==
+Meggy is a jock who enjoys playing sports and going on adventures with [[Mario]] and the others. Her main sport of interest being a Turf War, in which her goal is to become the top athlete. She is very competitive as she is willing to take on any challenge that is thrown at her and also has a thirst for victory. An example is in ''[[The Mario Channel: MARIO'S CHALLENGE|MARIO'S CHALLENGE]] (2017)'' as she seems to care about winning than about the actual prize Mario is offering. She also wanted to win the Splatfest as she was focused on training for it hard and is determined on winning it as she finally gets to do in ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]] (2020)''. She also seems to really like winning challenges as she tries her hardest to try to win them. She also appears to have a strong sense of justice as she graduated as a lawyer in university and has a desire to fight crime after winning Splatfest.
+
+She is brave, independent, levelheaded, competitive, enthusiastic, determined, caring, friendly, spunky, energetic, confident, competent, and smart. 
+
+Meggy is typically smarter than most characters and is typically levelheaded. An example being ''[[SMG4: Mario University|Mario University]] (2017)'' where she is the only one who didn't go to university for money and instead thought of a job. Later, when she has to defend [[Mario]] because he is blamed for messing up the university, she suspected the flaws in Waluigi's tape, and managed to get the fact that the [[SMG4|shady person]] threw away the spaghetti and managed to find out SMG4 ate the food, and doesn't go after SMG4, unlike the others. Another example being ''[[SMG4: The Mario Mafia|The Mario Mafia]] (2018)'', where she is unimpressed at Mario revealing he sprayed "pingas" at Bowser's car, only asking him "Really, Mario? Pingas?". ''[[SMG4: Final Fantasy Mario|Final Fantasy Mario]] (2018)'' reveals her to be a quick thinker as well, as she uses SMG4 and Mario's powers to defeat Saiko. In ''[[SMG4: If Mario Was Smart|If Mario Was Smart]] (2019)'', she, along with Luigi and Tari, simply tried to talk to Mario instead of beating him up like SMG4, Bob, and everyone else in the crowd. Another example being ''[[SMG4: Little Penguin Lost|Little Penguin Lost]] (2019)'' where she chastises Mario for kicking the penguin, and tells Mario before going the hill, that it's too dangerous, but Mario refused to listen and did so anyway. 
+
+However, just like every character, she has a crazy side and can be trigger-happy, as shown in ''[[SMG4: Final Fantasy Mario|Final Fantasy Mario]]'' where she goes trigger-happy when she sees Bob with a target on his t-shirt, eventually losing her sanity and shot it a lot of times. This action eventually gets her, Mario, and SMG4 noticed. Another example is in ''[[SMG4: Mario and the Bob Mansion...|Mario and the Bob Mansion...]] (2018)'' where she goes trigger-happy again when Bowser says the word "paint", causing her to go crazy yet again and throw a lot of ink bombs and paint all over the kitchen trying to paint the turkey as Bowser instructed, while Bowser is looking at her annoyed, eventually sending the kitchen and later the entire mansion on fire (albeit accidentally). In ''[[SMG4: Studying for Exams...But you're friends with Mario|Studying for Exams...But you're friends with Mario]] (2021)'', this crazy side is also shown as she drank a bunch of energy drinks and learn through the night, thanks to her stressing out over the exam. If Meggy had been smarter, she would not have done that and taken more care of her sanity and slept.
+
+Meggy is also very determined as she never gives up on her dreams and goals. She never gave up on winning Splatfest and was persistent on winning one. Desti notes that this is why she picked Meggy as her rival. Whenever she gets knocked down, she will always get back up.
+
+However, she can go overboard over her Splatfest training, showing her to be over competitive. For example, in ''[[SMG4: If Mario Was In... Splatoon 2|If Mario Was In... Splatoon 2]] (2018)'' after she met Desti for the first time, she wanted to train extra harder. Mario was reluctant to do so, but she was persistent in doing so. After getting into a huge fight with him, she became sad and said that if Mario wouldn't take Splatfest seriously just like her, then he can go leave. Another example is in ''[[SMG4: Meggy's Bootcamp|Meggy's Bootcamp]] (2019)'' where this is taken to the extremes unlike last time. She had a harsh, strict, and bossy mentor-like personality in the first few minutes. She set up hard training obstacles and yelled at her friends for not trying. She does apologize for this behavior, however.
+
+Meggy can have a stubborn side to her too, most prominently in ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]] (2020)'' where she refuses the [[Ink Boi 3000]], [[Professor E. Gadd]] gave her as a way to compensate for her human form. Due to thinking she doesn't need it, this has almost caused her to lose the Splatfest. Throughout the movie, she refuses to accept the fact that she needed the Ink Boi, even when others like Mario tell her to do so. She even throws the Ink Boi in the trash just because she thinks she doesn't need it. However, she grew out of it after making peace with her Inkling self.  Another example being ''[[SMG4: Mario And... The Well|Mario And... The Well]] (2018)'', where Mario asks her about when she got the truck (she took it from [[Swagmaster6969696969]], in which Swagmaster stole the fire truck from the government). Meggy refused to answer, lying about herself always being a firefighter, until [[Saiko Bichitaru]] bluntly tells them they stole it, in response, Meggy stomped her foot on top of the firetruck, saying that they "borrowed" it.
+
+Meggy can also be helpful and loyal as she is willing to and tries to help her friends in any way, proving her to be a formidable opponent. She also tends to help Mario when he needs a lawyer or to get him out of trouble. This is shown in ''[[SMG4: Mario's Big Chungus Hunt|Mario's Big Chungus Hunt]] (2019)'' where she tries to get the Chungus Tribe to not eat Mario, it eventually succeeds, but Mario is not grateful and sticks the middle finger at her instead. 
+
+Meggy appears to be aware of her own abilities and seems to have knack of taunting anyone who believes she's cheating although she isn't, usually by making taunting gestures. An example is in ''[[The Mario Channel: MARIO'S CHALLENGE|MARIO'S CHALLENGE]]'' where she shoots the bullseye and succeeds, thus earning a pass. This annoys Heavy to the point of trying to shoot the target multiple times only to get disqualified shortly afterwards. She does seem to enjoy stupidity-based jokes as she finds Mario's stupidity to be hilarious.
+
+Despite usually enjoying his stupidity, she is usually more critical/acts aggressively when a situation is serious. As shown in ''[[SMG4: The Mario Mafia|The Mario Mafia]]'', where she was the only one to not laugh at Mario after he claimed he sprayed Bowser's car with the word "Pingas" on it, only saying "Seriously, Mario?! Pingas?" This is also shown in ''[[SMG4: Mario and The Diss Track|Mario and The Diss Track]] (2018)'', where she glares at Mario twice when he suggests to hit Bob with a baseball bat after dissing the gang. This is also shown in ''[[SMG4: Little Penguin Lost|Little Penguin Lost]]'', where she angrily yells at Mario after he ordered pizza instead of calling for help. This side of hers is more prominent in ''[[SMG4: Studying for Exams...But you're friends with Mario|Studying for Exams...But you're friends with Mario]]'', where throughout the entire episode, she rages at Mario whenever he interrupts her studying, and sees Mario as a distraction, constantly getting angry at everything he does. This is also shown through its sequel episode, ''[[SMG4: Mario Goes To College|Mario Goes To College]] (2021)'', where Mario annoys her and everyone else throughout the episode with the Box Club, and it is more prevalent where while her training someone, he knocks down the person, and tells her to join the Box Club, Meggy is shown to be angered by this, and throws him to a trash can outside. Also shown in ''[[SMG4: If Mario Was Spiderman|If Mario Was Spiderman]] (2021)'', where she rages in the background during one of the scenes where Mario acts like Spider-Man.
+
+Meggy also tends to feel sorry whenever she offends somebody/or is too strict to someone. An example being ''[[SMG4: If Mario Was In... Splatoon 2|If Mario Was In... Splatoon 2]]'' where she trains for Splatfest with Mario harshly, and after Mario said "F-fine. I didn’t want to do this stupid crap anyways." She likely got really emotional, and after finding Mario, she says "Mario! I've been looking everywhere for you!" meaning she tried to find Mario desperately afterwards. Then right after Mario leaves, Meggy is desperate to ask Mario if he was going to stay on her team, from which both walk away to get lunch, showing her to get really concerned about losing Mario as a friend. An example is in ''[[SMG4: Meggy's Bootcamp|Meggy's Bootcamp]]'' where she harshly yells at her friends for failing the training for Splatfest, only to feel remorse afterwards when she realizes that she was being too harsh on them. She heartly apologizes to them for being "mean" to them and that winning Splatfest won't be important to her when she loses her friends along the way. This causes her to train her teammates with easier courses and a more friendly and supportive attitude. ''[[SMG4: Officer Meggy|Officer Meggy]] (2020)'' shows a somewhat inverted variation. She does show a disgust for Hal Monitor's ways to punish criminals (torture for example) and thinking it would be too far. Later on however, she is easily convinced by Hal Monitor that there's nothing wrong with that because it's "for justice". Overall, she does seem to a bit more willing to dialogue with criminals and is less prone to physical violence than him. For example, when she confronts the Shy Guy Leader on why he stole a bunch of monitors before taking action to arrest him, instead of just immediately giving out a punishment without further ado. However, in [[Sunset Paradise]] it is shown that she is more than likely to resort to violence when someone ticks her off. Another example is in ''[[SMG4: Meggy's Part-Time Job|Meggy's Part-Time Job]]'' where she gets mad at [[JubJub Boopkins]] for being naughty and catching him in a cage, but then feels remorse for it due to her lack of babysitting experience.
+
+Meggy can have an aggressive side at times, an example being ''[[SMG4 Christmas 2017: The XMAS Discovery|THE XMAS Discovery]] (2017)'' where she becomes enraged at the realization that she had been scammed. Then [[Waluigi]] pops in front of her, and she uppercuts him to the roof. [[Wario]] gets scared and tries to run away, but she tries to catch him by using Christmas stars as shuriken in which he dodges. Later on, however Mario thought Wario was Santa Claus and catches him, causing Meggy to tie him up under a tunnel (off-screen). Another example being in ''[[SMG4: Food Wars|Food Wars]]'' where she tries to attack Mario by using a chainsaw because he knocked the candy off the ground. Another example being ''[[SMG4 Christmas Special 2020]]'' where she becomes extremely angry at [[Fishy Boopkins]] and tries to burn his anime collection replacing it with normal Christmas decorations instead, Boopkins tries to fight back with using anime instead, in which they have a fight over which decoration is better, with both realizing they went too far and deciding to use both instead. this side is further shown in the [[Revelations Arc]], when she becomes agitated by Mario's antics and subsequently attacks him.
+
+Meggy seems to have an insecure and sensitive side to her,  as she hates losing and loses her confidence whenever her best efforts fail or prove to not be good enough, however she seems to gain back her confidence fairly quickly thanks to Mario's confusing but well-intentioned advice.
+
+Her sensitive side shows more in [[The Anime Arc]] where in ''[[SMG4: Meggy's Bootcamp|Meggy's Bootcamp]]'' where she cries and calls herself a failure and a disappointment and claims to be "losing sight of who she is" before bursting into tears. Like with the first instance above, Mario comforts her. In ''[[SMG4: Final Hours|Final Hours]]'' where she cries again where she believes that [[Desti]] died because of her and if she had been a little faster or a little better then she wouldn't have died. She then proceeds to cry afterwards, and her friends comfort her. 
+[[File:Meggy (Lawyer figurine).png|thumb|Meggy as her lawyer figurine (2022)]]
+She became even more insecure to the point of having a self-loathing for herself, due to events such as [[Desti]]'s death, her becoming a human, and her not being able to find a job she's good at, to the point where it created [[Shadow Meggy]]. 
+
+It is more visible after [[The Anime Arc]]. In ''[[SMG4: There's Something Up With Meggy...|There's Something Up With Meggy...]] (2019)'', she goes crazy after Desti's death and proceeds to cry silently and says that she has no motivation to train. In ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]]'' she seems to be really insecure about Splatfest and cries heavily whenever she believed she lost Splatfest. Axol then proceeds to comfort her and says that it's okay and to have fun. Later on, when the Squid Sisters notify her that the other team was cheating, she gains her confidence back. 
+
+It returned a year later in ''[[SMG4: Mario VS Youtubers|Mario VS YouTubers]] (2021)'' where Mario refuses to let her be her boxing coach, she becomes disheartened about it, and spends the entire episode trying to get him to accept her training. In the very next episode, ''[[SMG4: The Pursuit of Happiness|The Pursuit of Happiness]]'' where she becomes depressed even more after failing at all of her jobs. After receiving a ticket from SMG4 and crew, she gains back her confidence and takes a vacation, kickstarting [[Sunset Paradise]].
+
+==Roles in major episodes/series==
+===[[SMG4 Movie: Meggy's Destiny]]===
+Meggy serves as the titular main protagonist of the movie. The movie focuses on her difficulties to honor Desti's promise to win Splatfest, and also to accept her change in species, due to her refusal to use E. Gadd's '[[Ink Boi 3000|Ink Boi]],' designed to grant humans inkling abilities. Because of this, she struggles through each section of the Splatfest, often outmatched by both the other inklings and her friends due to their Ink Bois. However, she still manages to keep up with help from her friends, until they lose in one of the last rounds. Meggy becomes very sad about this, and begins to realize how racist Inkopolis is, as nearly every shop or fun attraction refuses to serve humans or let them use it, Axol then convinces her to try out the Ink Boi, and with her regained confidence she led the team to win the Splatfest after Mario finds the winning team cheated. Meggy then finally makes peace with Desti and her inkling self, accepting the fact that she's a human, and insists fulfilling Desti's promise. Now since she finished Splatfest, she closed the book on that part of her life and started a new chapter with her friends.
+===[[Sunset Paradise]]===
+Meggy serves as the protagonist of the series, helping the local deputy [[Auri Bori]] stop the baddies of Port Aurora from their evil misdoings. She hunted down the [[Spud Buds]] and captured [[Whisk]] with help from Auri. However she and her partner got falsely blamed by the [[Funky Fource|Funky Force]] and the villains they captured were released by either [[Sir Benedict Cumbersnatch|Benedict]], their boss, or Whisk. Benedict killed her and Auri, or so they thought. Apparently they survived in the vacuum that trapped the Spud Buds because it was made of titanium. The two were ready to get back at the criminals. They captured the Spud Buds again, got through Whisk and saved [[Mayora Bora|the mayor.]] They stole the Funky Force's van to get to the lighthouse. The Funky Force were gonna fire their technique called the "Funky Flare", but the mayor took the hit instead. Meggy and Auri were the only ones who survived that when the mayor helped but he wasn’t so lucky. They climbed the lighthouse to finish Benedict once and for all. Once they reached the tower, Benedict stood in their way. The two got past Benedict and climbed to the top. Benedict then started shooting at Auri until Meggy arrived at the top. Benedict then charged a laser, preparing to kill Meggy. Auri then jumped into the laser, preventing it from reaching Meggy. Upon being shot, Auri falls to the ground, coughing, with Meggy crying while telling him that they're going to get through this. Auri then dies, giving Meggy even more motivation to kill Benedict. She leaps up into the air, only to be stopped by Whisk. The two girls then have a fight at the top of the lighthouse, resulting in a win for Meggy. The Phoenix Egg then hatched, reviving Auri. Meggy and Auri then make their way down the lighthouse. Meggy then spends some time with Auri at the beach and takes a picture with him with her before she goes home the next day.
+===[[SMG4 Movie: WESTERN SPAGHETTI]]===
+Meggy serves as the main protagonist of the movie, Meggy learned that her childhood idol, [[Oneshot Wren]], disappeared after falling off into disgrace, only to somehow resurface as the sheriff in the titular town of [[Western Spaghetti (Town)|Western Spaghetti]]. She quickly convinces Tari to come with her, claiming that meeting Wren will help with her training, and they, along with the rest of the crew, board a train to the Wild West. However, Meggy later discovers they're are trapped in a simulation, Wren confesses to having been the one who hired the Inklings steal Meggy's beanie to lure her and her friends into the simulation, having kidnapped everyone while they were still on the train. Enraged, she tries to shoot Wren, only for herself to be shot, as she never actually left the simulation. Wren then forces Meggy in a death loop where he hunts down and shoots her over a month. However, it all falls apart when Meggy, with help from Tari, eventually breaks free of the simulation for real, Wren brings the simulation to the real world to drag Meggy and Tari back in. As the machine breaks down, and everyone Wren had captured flees the collapsing lair, a somber Meggy states her wish in wanting to have been friends with him, and he responds at least she at least made "one hell of a rival" before quietly accepting his demise, Meggy eventually still has trauma from the event since then.
+
+==[[Meggy Livestreams]]==
+[[File:MeggyRTX2.png|thumb|220x220px|Meggy's appearance in Stream|alt=]]
+Sometimes in 2021, Meggy has done streams, but mainly with a different model as she uses the RTX model from ''[[SMG4: The Quest for RTX|The Quest for RTX]] (2021)''. She also has done a  [[Meggy Answers Your Questions...|Q&A]] and reveals that she has an addiction to noodles, and the age reveal that she was 19 years old (and also it was revealed that she was 15 at her debut). In [[Meggy's Debut Stream! 🔴|her first stream]], she answers some questions, and reacted to memes and fanart, and did a few lines of karaoke. In her [[Meggy Reacts To The SMG4 10 Year Anniversary Movie! 🔴|reaction to the 10 Year Anniversary Special, which is her second ever stream]], she is concerned about Mario and her friends, and expresses deep concern for him whenever he was corrupted by SMG0. However, she breathes a sigh or relief when it is revealed her friends are okay.
+
+==Powers and Abilities==
+=== Power Level: A-tier ===
+*'''[https://powerlisting.fandom.com/wiki/Transformation Transformation]''': Like all Inklings, Meggy had the ability to transform into a squid when she was over a large ink covered area of her same color. She appears to have lost this ability after her transformation into a human. Starting from ''[[SMG4: You Made Mario Do This|You Made Mario Do This]] (2023)'', Meggy can transform into a shorter torso-less version of herself known as [[Leggy]].
+*'''[https://powerlisting.fandom.com/wiki/Martial_Arts_Intuition?so=search Martial Arts/Hand-to-hand Skill]''': Meggy is shown to know some form of unarmed combat. In ''[[SMG4: Mario And The T-Pose Virus|Mario And The T-Pose Virus]]'', she used her martial arts skills to fight back against the T-Pose zombies. Unfortunately, it proved futile and ends up infected anyway, as she can't take the blame. In ''[[SMG4: Wild, Wild Mario|Wild Wild Mario]] (2017)'', she roundhouse/spin kicks a cowboy in a saloon who is threatening Shroomy. In ''[[SMG4 Christmas 2017: The XMAS Discovery|The XMAS Discovery]]'', using full effort in rage, she was able to perform an uppercut so strong it sent Waluigi into the roof. (Waluigi would later unintentionally return the favor by making her his minion later acquiring the power of a god in ''[[SMG4: The Mario Convention!|The Mario Conventin!]] (2018)''.) In ''[[SMG4: The Mario Mafia|The Mario Mafia]]'', she was able to channel her inner Johnny Lawrence and sweep Wendy’s leg before kicking her out a window. ''[[SMG4: Mario School Club|Mario School Club]] (2020)'' revealed that she knows Karate, as she ran a Karate club for her friends. In Sunset Paradise, she beat up a shark ''underwater'' without sustaining an injury. During ''[[Meggy's Debut Stream! 🔴]]'', she revealed that she has been practicing Taekwondo alongside [[Saiko Bichitaru]], and is currently at a yellow belt.
+*'''Disarming''': In ''[[SMG4: The Mario Mafia|The Mario Mafia]]'', she has no problem disarming Wendy's multiple weapons one after the other. (Even disarming 2 swords with 1 bullet)
+*'''Inhuman Accuracy''': Meggy is shown to practically hit any target at any range. In ''[[SMG4: Final Fantasy Mario|Final Fantasy Mario]];'' When Meggy received her Fire gun, she successfully hit multiple targets - most of which she did while looking at her phone. In ''[[SMG4: The Mario Carnival|The Mario Carnival]] (2018)'' she managed to hit large numbers of targets with extreme efficiency and accuracy, going on par with Tari before being bested by her on "power drive mode". In ''[[SMG4: Wild, Wild Mario|Wild, Wild Mario]],'' she hit a bucket across a small town and knocked it down to prevent DK from escaping. In ''[[SMG4: Stupid Mario Sports Mix|Stupid Mario Sports Mix]] (2018)'', she hit multiple bull-eyes in the archery competition. In ''[[The Mario Channel: MARIO'S CHALLENGE|MARIO'S CHALLENGE]];'' she aced Mario's bulls-eye challenge - a feat that was so amazing, Heavy attempted to prove she was cheating somehow, only to be disqualified when he used his Minigun in a fit of rage. In ''[[SMG4: New Year, New Mario|New Year, New Mario]] (2017)''; she managed to hit the ''stop'' button on a microwave from the other end of a large kitchen by accurately throwing a fork in a shuriken-fashion. The only ones who surpass her in sharpshooting are [[Tari]] and [[Shroomy]].
+*'''[https://powerlisting.fandom.com/wiki/Ranged_Weapon_Proficiency Weapon Mastery: Ranged]''': Meggy is shown to have an instant mastery of nearly any ranged weapon.
+*'''[https://powerlisting.fandom.com/wiki/Peak_Human_Endurance/Enhanced?so=search Enhanced Endurance]''': Meggy has shown to be able to withstand strenuous challenges with ease. In ''If Mario was in... Splatoon 2'', Meggy is more than able to pick up the difficulty, while Mario only wants to get some food. However, this is because Mario is one of the most unfit characters in the series. She is also capable enough to survive Francis’ Ink Zuccer 2000 long enough before it was destroyed, albeit with permanent results. She can also withstand a tank collision to a wall and survived a crushing of a giant bowl after the contents were eaten by [[Gourmet Guy]].
+*[https://powerlisting.fandom.com/wiki/Peak_Human_Intelligence '''Genius-Level Intellect''']: Meggy is not only athletic—she is shown to be quite smart as well. In ''SMG4: Mario University'', she is able to quickly deduce that the culprit who trashed the campus kitchen was SMG4 and not Mario because the culprit threw a plate of spaghetti away. She was also one of the only people who didn't go to university for money. She also is shown to be a quick thinker in ''Final Fantasy Mario'' where she used Mario and SMG4's powers in order to defeat Saiko. In ''[[SMG4: The Mario Showdown|The Mario Showdown]] (2019)'', where she and Desti go on a one-on-one duel, and where she tricks Desti by throwing her Splattershot at her and made her distracted, while she got her friends to get back her guns afterwards. (The following is only a hypothesis) However, it seems that hanging around the other idiots has had an effect on her intelligence, because she has started to increasingly have more silly moments and quote more memes and even going "derp-eyes" once (albeit due to Tari violently shaking her in excitement), though she is still significantly more intelligent than a lot of the others, even if her IQ has dropped a little since she first met Mario.
+*'''Vocals''': Meggy has shown off her vocal skills during the rap battles in WOTFIs [[SMG4: War of the Fat Italians 2017|2017]] and [[SMG4: War Of The Fat Italians 2018|2018]]. In [[SMG4: War Of The Fat Italians 2020|WOTFI 2020]], her voice was permanently changed during the rap after [[SMG3]] accidentally pressed the closed captions button when [[Mario]] kicked him, improving her voice in later videos. She would later show off her singing skills in [[Zero (Rap Battle)|subsequent]] [[Objection!|WOTFI]] [[Roll The Die|rap]] [[Puzzle Park (Rap Battle)|battles]]<ref group="Note">In [[SMG4: War Of The Fat Italians 2023|2023]], Meggy's voice actress sings the chorus in the rap ''[[Roll The Die]]'', despite not appearing at all in the episode. Meggy is still credited though.</ref>
+*'''Bilingualism:''' In ''[[SMG4 Shorts: Meggy Learns Japanese|Meggy Learns Japanese]] (2020)'', she was taught how to speak Italian by [[Mario]]. This is debatable, as [[Saiko Bichitaru]] said Mario was only speaking gibberish.
+*'''Swimming''': After turning human, she appears to be good at swimming.<ref>''[[SMG4: The Minecraft Plague|The Minecraft Plague]] (2019)''</ref>
+*'''Immortal''' <small>(temporarily)</small>: In ''[[SMG4: The Resurrection|The Resurrection]] (2021)'', in order to bring [[Greg The Alien]] back to life, his species turned Meggy and her teammates into Immortals.
+**'''Guns''': It's not really a power, but as an immortal, Meggy has access to a wide variety of guns.
+*'''Leggy power-down''': When Meggy panics or is squashed, she shrinks into her Leggy form. This form was later reproduced by SMG4 as workers for his Factory. However, this puts a strain on Meggy's body because she suddenly shrinks into a small body.
+
+<gallery widths="185" position="center">
+Meggy Transformation.gif|Transformation
+Gifit 1534882535463.gif|Tornado Kick
+Meggy Uppercut Waluigi.gif|Meggy Fully Enraged
+Meggy Sweep Wendy.gif|Meggy using her Sweep Tactic move on Wendy Koopa.
+Meggy Karate Skills.gif|Fending Off T-Pose Zombies
+Gifit 1534882292300.gif|Epic Accuracy
+Meggy Hit Button.gif|Accuracy with a Kitchen Fork
+Meggy Archery.gif|Multiple Bulls-eye
+Meggy Disarming.gif|Disarming
+Meggy Bucket Throwing.gif|Shooting a Bucket
+Gifit 1534882821362.gif|Giving Mario an unpleasant greeting
+Meggy Firegun.gif|Epic Shooting (w/ Firegun)
+Gifit 1534883093167.gif|Lawyer Skills
+</gallery>
+
+==Weaknesses==
+Though Meggy has many physical abilities and is extremely agile, she also has equally as many weaknesses:
+
+===Counter: 13===
+#'''Overconfidence''': She tends to overestimate what she is capable of, especially in combat situations. In Stupid Mario Sports Mix, she blindly jumped into the pool in the swimming section, only to drown and die (though she respawned). In ''[[SMG4: Mario And The T-Pose Virus|Mario And The T-Pose Virus]]'' she attempted to recklessly fight off a small group of [[T-Pose Zombies]] alone. It seemed to be going well for a few moments, but then she was completely overwhelmed and joined their ranks. In ''[[SMG4: Mario's Prison Escape|Mario's Prison Escape]] (2019)'', she attempted to kick [[Swagmaster6969696969]] in the face, only for him to then respond "ow that hurt you thot" "Time to teach you a lesson in ass-whooping" right before he swung at the gang's escape truck so hard he almost made it steer into a crash.
+#'''Anime''': She has a big fear of it, though this is implied to be more a result of her upbringing in Inkopolis than personal hatred, as Axol was heavily bullied throughout his childhood for liking anime. According to [[🔴 (LIVE) Meggy Plays Friday Night Funkin! (SMG4 Mods)]], her innate reasons for hating anime were the pointy chins and the huge eyes.
+#'''Poor Cooking''': Meggy is infamous for her cooking, which usually ends up catching up on fire, making an abomination or making disgusting soup. In episodes like ''[[SMG4: Mario and the Bob Mansion...|Mario and the Bob Mansion]]'' and ''[[SMG4: Mario has a BBQ but he's not invited|Mario has a BBQ but he’s not invited]] (2021)'', most of what Meggy cooks is often burnt or still on fire. In [[Mario Bakes a """"Cake""""]] (2023), The green soup [[Mario]] makes is described as “Meggy’s Cooking”. But sometimes, it has proven to be indirectly useful in cases such as in ''[[SMG4: All I Want For Christmas Is Mario To FREAKIN BEHAVE|All I want for Christmas is MARIO TO FREAKIN BEHAVE]] (2022)'', where her own cookies defeated the Snow Golem due to their toxicity.
+#'''Noodle Addiction:''' Meggy has eaten noodles her entire life which led to her poor cooking and the fact that [[Tari]] and [[Saiko Bichitaru|Saiko]] convinced her to quit noodles but then [[Axol]] cooked some noodles, Meggy relapsed, and [[SMG4's Gang]] had to help her with her addiction.<ref name="mayq"/>
+#'''Overdosing on Energy Drinks:''' Trying to study for exams had gotten her and [[Melony Melone|Melony]] tired with hours left to study so they both drank litter worth of energy drinks which boost their energy enough to study for the entire night. Unfortunately, this ends up backfiring as they both pass out from sheer tiredness and lack of energy drinks left. It also causes Meggy to go full sugar rush and ends up in a box with a pineapple and a tattoo and/or possibly urinary incontinence.
+#'''Mind Control:''' Meggy has been brainwashed before, which is clearly evident in episode [[SUNSET PARADISE - EP 6: Saturday Night Funkin'|Saturday Night Funkin']] of Sunset Paradise which her mind was altered by the Funky Fource into attacking Auri. She only broke out of this control after the jukebox was that aided in the brainwashing was destroyed indirectly.
+#'''Short stature:''' Although Meggy is very talented, one of her disadvantages is that she can't always be taken seriously because of her small stature. So Meggy was included in a song called "Short & Tall". What's more, she couldn't even knock Captain Falcon over. In addition, SMG4 didn't take her seriously for basketball because she is too small and was therefore not called up to his team.
+#'''Anger Issues:''' In several episodes like ''[[SMG4: DO NOT ENTER|DO NOT ENTER]]'' and ''[[SMG4: The Pawn Business|The Pawn Business]] (2022)'' Meggy is shown to have severe anger issues that cloud her mind of what is right and wrong and makes her irrational, Which in recent 2022 is more common, The possible in-universe explanation is that Meggy is severely stressed out.
+#'''Inability to play dumb:''' It's possible that Meggy is good at some roles, but when it comes to playing dumb, she fails miserably. When [[SMG4: POV: You're Mario|she took over the role of Mario for a day]], she tried things that Mario does. T-pose-air-twisting, over-stretching your mouth, eating spaghetti or even using memes properly. All of this didn't work properly as she wasn't quite ready to play the dumb one.
+#'''Knowledge gaps:''' Although Meggy studied sport, she lacked the basic knowledge of bowling, although she was able to catch up, it is still unknown what gaps she still has.
+#'''Limited morphology (Leggy morph)''': After Meggy's inner Leggy moved on, Meggy made it clear that being in Leggy's small body puts an uncomfortable strain on her body, probably because her bones have to go somewhere when she shrinks.
+
+===Overcome===
+*'''Water''': Due to her Inkling physiology, Meggy doesn't have the ability to swim in water and will dissolve on contact with it. Since Meggy is now a human, she is no longer affected by this weakness, since she can be seen swimming.
+*'''Depression:''' Ironically one of Meggy's greatest weaknesses is herself. She has a tendency to doubt herself and her own decisions ever since her transformation and the loss of Desti. This culminated in ''[[SMG4: The Pursuit of Happiness|The Pursuit of Happiness]]'', in which her anxiety and trauma manifested as [[Shadow Meggy]], kickstarting the events of [[Sunset Paradise]], the ending of which has Meggy making peace with her demons, and moving forward with her life.
+
+==Criminal Record==
+Although she has a good moral compass, she had committed some crimes during her appearances. 
+
+*'''Gangsterism''': In ''[[SMG4: The Mario Mafia|The Mario Mafia]]'', she participated in Mario's gang to fight Bowser's mafia.
+*'''Sedition''': In ''[[SMG4: Mario The Supreme Leader|Mario The Supreme Leader]] (2020)'', Meggy (along with everyone else) opposed Mario's rule and attempted to violently take him down before she was interrupted. As Peach was given back the crown, her charges were dropped.
+*'''Illegal espionage''': Meggy took part in [[SMG4: Mario Saves Anime|an infiltration mission to Peach's Castle]] to allow Axol and his friends to meet Princess Peach. Her charges were probably dropped when Peach lifted the anime ban.
+*'''Arson''': [[SMG4: The Pursuit of Happiness|She burned down the restaurant where Saiko was working at]] when she could not take in to the customers' rants. In a flashback in ''[[SMG4: Mario has a BBQ but he's not invited|Mario has a BBQ but he's not invited]]'', she apparently burned the castle down due to her bad cooking skills.
+*'''Rioting''': Happened twice. [[SMG4: The Mario Mafia|She participated in a shootout with Mario's mafia in Bowser's hotel]], and [[SMG4: Mario The Supreme Leader|she was seen fighting back the authorities with her friends against Mario's rule]].
+*'''Assisting jailbreaks''': Alongside Saiko and Tari in ''[[SMG4: Mario's Prison Escape|Mario's Prison Escape]]'', she assisted Mario, Luigi, Boopkins and Bob to escape from the [[Desert Prison]] and was pursued by the authorities.
+*'''Resisting arrest''': As she took part in breaking Mario and his friends from prison, [[SMG4: Mario's Prison Escape|she was pursued by the authorities and managed to hold them off]].
+*'''Shipping (framed)''': In ''[[SMG4: Mario Preschool|Mario Preschool]]'', [[Fishy Boopkins]] framed her for shipping himself with Hatsune Miku upon the arrival of the Shipping Police.
+*'''Trespassing''': In ''[[SMG4: Mario School Club|Mario School Club]]'', Meggy trespassed the school most of the episode is set in along with Mario, Luigi, SMG4, Tari, Fishy Boopkins, Bob Bobowski, Axol and Shroomy, and is eventually caught by Hal Monitor at the end of the episode.
+*'''Vandalism''': During Detention She and SMG4 Competed to see who can write Swag is best to leave and afterwards they wrote swag is best everywhere on the walls of the gym which can be considered Vandalism.
+*'''Attempted Murder:''' In ''[[SMG4: DO NOT ENTER|DO NOT ENTER]]'', she and [[Saiko Bichitaru|Saiko]] nearly burned [[Mario]] to death for repeatedly trying to see what was behind Saiko's mysterious door.<!-- not to sure of that one-->
+*'''Murder:''' In [[Mario Joins Discord]] (2022), Meggy breaks into Google headquarters, killing multiple people, so she could threaten Google into deleting the internet.
+*'''Holding hostages:''' In ''[[SMG4 Movie: WESTERN SPAGHETTI|WESTERN SPAGHETTI]]'', she held [[SMG4]] hostage with a gunpoint in his head after 1 month of endless deaths by [[Oneshot Wren]]. However she wasn't charged because the offense was done in the [[Wild West Simulation]].
+*'''Grand Theft Auto:''' In ''[[SMG4: Mario And... The Well|Mario And... The Well]]'', Meggy and Saiko apparently "borrowed" a fire truck while saving Fishy Boopkins from the Well, later in the episode, it was revealed that [[Swagmaster6969696969]] stole the fire truck first and the two girls stole it from him.
+*'''Home Invasion and Assault''': In [[Mario Reacts To Nintendo Memes 11 ft. Meggy]] (2022), Mario and Meggy broke in an Octoling's House and assaulted the Octoling after Meggy sees the meme as a "sitting duck". Although, this video is non-canon.
+*'''Bank Robbery''': In ''[[I Put Mario In Danger For Views]] (2024)'', Meggy and the rest of the gang (except SMG4) robbed the Federal Bank of America as part of Bob's challenge.
+*'''Food Poisoning''': In ''[[SMG4: Super SMG4 Party|Super SMG4 Party]] (2025)'', Meggy bakes a cake for SMG4's birthday, towards the end of the episode, the gang got hospitalized after they ate Meggy's cake. 
+
+[[File:Meggy re-redesign official render.png|thumb|Meggy's Remastered Design]]
+
+==Trivia==
+Click on "Show Trivia" to see a list of Meggy Spletzer trivia.
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Show Trivia" data-collapsetext="Hide Trivia"> 
+*She's currently been an Inkling in 54 episodes and a human for the rest of the [[SMG4 (series)|series]].
+*She's the first female modern main original character.
+*Despite her human form, Meggy kept her Inkling voice until it was changed by the [[YouTube Remote]] in ''[[SMG4: War Of The Fat Italians 2020|War Of The Fat Italians 2020]]''. However, her voice reverted to her Inkling voice when she temporarily became an Inkling again in [[The Lawsuit Arc]].
+**Despite her voice change, Inkling voice clips were used for her again in ''[[SMG4: SMG4 🅴🆇🅿🅰🅽🅳🆂 His Brain|SMG4 🅴🆇🅿🅰🅽🅳🆂 His Brain]] (2020)'', though it was in a video game.
+*When she was voiced by Lizzie Freeman, Meggy usually used recycled voice clips similarly to Mario and Luigi rather than constantly recording new ones.
+**However, in some episodes, such as ''[[My New Adventure.|My New Adventure,]] [[SMG4: The Pursuit of Happiness|The Pursuit of Happiness]], [[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]], [[SMG4: To Become A God|To Become A God]] (2021), [[SMG4: Studying for Exams...But you're friends with Mario|Studying for Exams...But you're friends with Mario]]'', and ''[[SMG4: Mario Goes To College|Mario Goes To College]]'', she had full voice acting to match the text.
+**Since ''[[SMG4: DO NOT ENTER|DO NOT ENTER]]'', Meggy has had full voice acting in almost all of her appearances by [[Elsie Lovelock]].
+*Luke and Kevin made the character to celebrate Splatoon 2's release.
+*In ''If Mario Was In... Splatoon'', Meggy's eye color is inconsistent. In the thumbnail and the majority of the episode, it is green, but the pink/purple-ish color that would be used in her later appearances also appeared fairly frequently. Her eye color also briefly changed to various other colors in the episode. Later episodes consistently used the pink/purple-ish color, except for a fan-made scene in the ''[[2 MILLION FAN COLLABERATION SPECIAL! (SSENMODNAR)]]'' that used the green color from her first appearance.
+*Meggy was the only female member of her team until ''[[SMG4: Meggy's Bootcamp|Meggy's Bootcamp]]'' revealed that her old teammates left and new replacements were made, with Tari being one of them.
+*When Meggy was an Inkling, her shoes were sometimes shown as the [http://splatoonwiki.org/wiki/Punk_Cherries Punk Cherries] instead of the Octoling Boots in certain video thumbnails.
+*Despite Meggy's hatred of anime, in [[Meggy's Debut Stream! 🔴]], she admits that she enjoys playing as Toon Link, Chrom, and Ike in Super Smash Bros., who she refers to as "anime swordfighters". Additionally, she is ironically likened to an anime character herself by Mario in ''[[SMG4: Mario's Mask Of Madness|Mario's Mask Of Madness]] (2020)'' and SMG4 in [[🔴 (LIVE) Meggy tells SMG4 about her vacation]].
+*Meggy's voice as an Inkling primarily used Inkling voice clips from Splatoon, though it also used voice clips from Callie, Marie, and sometimes enemy Octolings. In ''Meggy's Bootcamp'', she started to also use Pearl's voice clips.
+*In [[Saiko (band)|Saiko]]'s song [[Darkest Hour]], Meggy plays guitar and can be heard singing some of the lines with Saiko. Like Saiko herself, Meggy's singing voice in the song is provided by [[Ellyn Barclay]], who also voiced her in the rap battles in WOTFIs [[SMG4: War of the Fat Italians 2017|2017]] and [[SMG4: War Of The Fat Italians 2018|2018]].
+*When Meggy was an Inkling, she was sometimes erroneously called an octopus by other characters.
+*Meggy has relatively sworn a few times throughout the series compared to other characters. She swears in ''Final Fantasy Mario'' during the fight scene against Saiko where she says "Oh Sh*t" in the heat of battle, ''[[SMG4: Mario waits for pizza|Mario waits for pizza]] (2018)'' after she fake sneezed one of Fishy Boopkins DVD players and he said he has like 100 more of them and Meggy said "Holy Sh#t!", and ''Mario And The T-Pose Virus'' where she says "F**k Off" as she kicks away [[SMG4|T-Pose Infected SMG4]], ''[[SMG4: There's Something Up With Meggy...|There's Something Up With Meggy...]]'' when she chases Mario and Luigi and screams "What's up, b*tches!", and '' Meggy's Part-Time Job'' where she says "Ah, sh*t, here we go again." when her second customer was a Demon Eye, in ''[[SMG4: The Resurrection|The Resurrection]]'', where she says "Ayy none of that sh*t" before attacking a monster, and in ''Studying for Exams...But you're friends with Mario'', where she says f*ck while drinking energy drinks. These instances are rare and more recent, perhaps due to her picking up habits unintentionally from Mario and the others since they swear multiple times in one episode.  
+** Upon seeing this in a [[Hobo Bros]] video, Luke and Kevin claimed that Meggy doesn't swear. This evidently proves to be false especially in [[SUNSET PARADISE - EP 2: The Silence of the Yams]], where Meggy almost swears twice, but was cut off mid-curse the first time and the scene switched perspectives the second time. This is further evidenced in [[SUNSET PARADISE - EP 9: All Fall Down]], in which she says "I'm warning you [[Whisk]], get out of my way before I kick your ass."
+*In ''[[Meggy Answers Your Questions...]]'', Meggy reveals her age to be 19 as of the video's release and states that she was 15 when she met Mario. This is consistent with the lore of Splatoon, in which the Inklings who compete in Turf Wars as generally around 14 years old as this is the age at which they gain full control over their squid and humanoid forms. Before Meggy's age was revealed, several allusions to it were made:  
+** In [[Can He Guess Our SMG4 Characters!? (Akinator)]], Luke and Kevin Lerdwichagul played Akinator and when the program asked if Meggy was above 18 years of age, the two paused and stated they didn't know.
+**The [[Hobo Theatre]] episode "SMG3 Prepares for WotFI 2020" implies she is under 18 years of age, as Luke threatened to call ''To Catch A Predator'' host Chris Hansen after Kevin touched Meggy inappropriately and stated that he will be incarcerated for it.
+**She has been referred to by terms suggesting that she is young, such as "loli" by [[Shroomy]] in ''[[SMG4: Mario School Club|Mario School Club]]'', a [[Toad]] in ''Mario The Supreme Leader'', and [[Rob the Scarecrow]] in ''[[SMG4: Food Wars|Food Wars]]'', and "kiddo" by [[Hal Monitor|Mr. Monitor]] in ''Officer Meggy''.
+**In a Hobo Bros. video in which Luke and Kevin read Meggy's wiki page, Kevin stated that her age is unknown and that it will be kept this way. At the end of the video, Luke almost announces her age, but the video is cut off.
+*Meggy did not know what Christmas was until ''The XMAS Discovery'' due to not celebrating it in [[Inkopolis]]. In the Splatoon series, Inklings celebrate a spoof of Christmas known as "Squidmas".
+*Meggy has only been seen cooking successfully in WOTFI 2020, in which she uses a flamethrower to cook a chicken with [[Melony]]'s guidance. According to [[Meggy Answers Your Questions...|herself]], her bad cooking is a result of her only eating instant noodles for most of her life.
+*Unlike most of the people subjected to the T-pose virus, who seemed to lose consciousness as shown by Bowser saying "What happened?" and SMG4 asking "What's going on?" at the end of ''Mario And The T-Pose Virus'', showing that they had no recollection of the past several minutes when the virus was active, Meggy appeared to have some degree of consciousness, albeit perhaps very limited, while she was a T-pose zombie, as betrayed by the fact that her expression changed slightly and she shed a single tear when Tari hugged her and cried rather than attacking her mindlessly like the others would in ''[[SMG4: Mario and the Waluigi Apocalypse|Mario and the Waluigi Apocalypse]] (2018)'' and how at the end of the first T-pose plague she said "that was weird", perhaps suggesting that she was aware enough to realize that being a T-pose zombie was weird. This could perhaps be due to her having higher intelligence and being much less brain-dead under normal circumstances than the majority of the other characters.
+*Despite being on several of its video thumbnails, Meggy does not appear in any of the videos on [[TheAwesomeMario|The Awesome Mario]] channel.
+*As an Inkling, Meggy had an inability to swim due to dissolving in water (like Inklings do in Splatoon), as shown in ''[[SMG4: Stupid Mario Sports Mix|Stupid Mario Sports Mix]]''; however, this episode also shows her using an inner tube to float in the water, with her legs being unharmed despite being submerged. This is contradicted in ''[[SMG4: Super Challenge 64|Super Challenge 64]] (2019)'', in which Meggy's hand is acidified to bone (despite Inklings canonically having no bones in Splatoon) immediately after contact with water.
+*After the release of ''[[SMG4: The Splatfest Incident|The Splatfest Incident]]'', Meggy's face on SMG4's channel banner was burnt off, leaving a white void. She was removed from the banner entirely (along with Luigi and Bob) after the release of ''Final Hours'', and her human form made its first banner appearance in the version that was used upon the channel's rename to SMG4 // Glitch Productions (as well as briefly after the release of WOTFI 2020).
+
+[[File:Mural.jpg|right|thumb|450px|The channel banner during Part 2 of The Anime Arc, from ''The Splatfest Incident'' to ''Final Hours'']] 
+
+*SMG4's channel banner was temporarily changed to a picture of Meggy's bedroom in February 2020, alluding to ''Meggy's Destiny''. The calendar on her wall had the movie's release date marked on it, too.
+
+[[File:1500x500.jpg|right|thumb|300px|The channel banner prior to the release of ''Meggy's Destiny'']]
+
+*Meggy owns a small, squid-shaped kart, first seen in ''[[SMG4: Mario's Lemonade Stand|Mario's Lemonade Stand]] (2019)''. It is a [https://steamcommunity.com/sharedfiles/filedetails/?id=634928719 Gmod addon] by [https://steamcommunity.com/id/mr_benio%7C Benio] and [https://steamcommunity.com/id/BabyLuigiOnFire%7C Baby Luigi On Fire] called the "[[Inkart]]", and is a re-textured version of the [https://www.mariowiki.com/Super_Blooper_(kart)%7C Super Blooper] kart from [https://www.mariowiki.com/Mario_Kart_Wii%7C Mario Kart Wii].
+*According to [[SMG4: Mario Saves Anime]], Meggy hates swimming in ink to extract ink from herself, since it causes her to be nauseous. However, after becoming a human, she misses being able to swim through ink, as revealed in ''Meggy's Destiny'', ''[[Meggy Answers Your Questions...]]'', and ''[[SMG4: If Mario Was In... Splatoon 3|If Mario Was In... Splatoon 3]] (2022)''.
+*Meggy's surname, Spletzer, was first revealed in ''The Inkling Disappearances''.
+*Meggy was the first character in the [[SMG4 (series)|'''''SMG4''' series]] to undergo a permanent redesign, namely her transformation into a human in ''Final Hours''. However, she was the second character to undergo a major physical change lasting multiple episodes, the first being [[Shroomy]]'s temporary transformation into the Shroominator during [[The Rapper Bob Arc]].
+*The identity and whereabouts of Meggy's parents are unknown. In ''[[Meggy Answers Your Questions...]]'', she reveals that they are still alive, but that they are unaware she is no longer an Inkling, suggesting they have not seen her in a long time. It is later revealed that her father introduced her to Splatfests.
+*According to a Reddit Q&A, The reason why Luke changed her into human is because he’s moving on from Splatoon, but the real reason on why he actually moved on from Splatoon is unknown, presumably due to the Splatoon fandom’s toxicity.
+*Meggy was shown as a toddler in ''[[SMG4: Mario Babies|Mario Babies]] (2021)'', appearing to be a smaller version of her Inkling self, though in the Splatoon series, Inklings younger than 14 generally have a different, squid-like appearance as they do not yet have full control over switching to their humanoid form. However this can apply to special cases like the Squid Sisters who have been depicted as humanoids in youth.
+*In ''[[SMG4: The Totally Legit Learning Show With SMG4|The Totally Legit Learning Show With SMG4]] (2020)'', Meggy's height is confirmed to be 5 foot 2 inches (157.48&nbsp;cm).
+*According to [[Kevin Lerdwichagul]] on [[Hobo Bros]], Meggy was originally going to be a one-time character, but became a major character due to fan demand. As such, [[Luke Lerdwichagul|Luke]] considers her an "accident".<ref>"[https://www.youtube.com/watch?v=ChKtVcU-pUQ The SMG4 episode that changed our lives]"</ref>
+*Meggy was referenced in the ''[[Meta Runner]]'' episode "[[META RUNNER Season 2 - EP 4: Transfer Student|Transfer Student]]", in which [[Theo]] finds "Spletzer records" while looking through [[TAS Corp.]]'s server.
+*Her phone number is [[Tel:1-800-599-2729|1-800-599-2729]], as shown in ''Meggy's Part-Time Job''.
+*Prior to the release of its trailer, [[Sunset Paradise]] was teased through several tweets made by SMG4, including several screenshots of Meggy, though none of them revealed her face.
+*Meggy can be compared to Sam from Totally Spies as both have great agility, skilled in combat, smart, and have mature personalities, and a trio of friends. Both have orange hair as well.
+*Meggy can also be compared to Kim Possible from [[wikipedia:Kim Possible|the titular series]]. They are both action girls with a competitive, brave, and strong personality and a kind and caring heart, both are very smart and reasonably mature, both are athletic and good at sports, both are crime-fighters, both have an immature, idiotic male best friend (Ron Stoppable for Kim and [[Mario]] for Meggy), they both have a rival (Shego for Kim and [[Desti]] for Meggy), and they are both bad at cooking. Both Meggy and Kim have common appearance traits as well, such as orange hair.
+*According to [[SUNSET PARADISE - EP 1: PILOT]], Meggy loves ice cream, apparently as much as Tari loves ducks.<ref>"[https://www.reddit.com/r/GlitchProductions/comments/nq5u8p/sunset_paradise_ama/ Sunset Paradise AMA!!]"<sup><small>'''([https://web.archive.org/web/20211106020210/https://www.reddit.com/r/GlitchProductions/comments/nq5u8p/sunset_paradise_ama/ archive])'''</small></sup> on r/GlitchProductions</ref>
+*Meggy started appearing in the [[GLITCH]] intro with [[SUNSET PARADISE - EP 1: PILOT]], replacing [[Whisk]].
+*Meggy was first revealed to have a cat in ''[[SMG4: Mario's Bed and Breakfast|Mario's Bed and Breakfast]] (2021)'', and she revealed his name ([[Loaf]]) and appearance in [[Meggy Answers Your Questions...]]. He appeared in an episode for the first time in ''[[SMG4: She's Back!|She's Back!]] (2021)''.
+*She is implied to like eating squid in ''[[SMG4: Cooking with Mario & Bowser: World Tour|Wooking with Mario & Bowser: World Tour]] (2020)'', despite the fact that she used to be one. When questioned about this in ''[[Meggy Answers Your Questions...]]'', she pauses and realizes that she had never thought about it, seeming disturbed by the idea.  
+** This is similar to how [[Shroomy]] enjoys eating mushrooms despite being one himself.
+*On May 20, 2021, a user known as John10v10, who made the 3D model for [[Beeg SMG4]], released an [https://steamcommunity.com/sharedfiles/filedetails/?id=2406932516 enhanced and updated model of human Meggy], featuring an alternate hairstyle with a ponytail and various other improvements (including using a different color inside her mouth rather than skin color). The first appeared officially in the thumbnail for [[🔴 (LIVE) Meggy Plays Friday Night Funkin! (SMG4 Mods)]], and it started to be used in episodes in ''She's Back!'' until the introduction of her new model in [[........Announcement??????]].
+*Meggy sings "Sunset Paradise!!!", the intro song of [[Sunset Paradise]].
+*According to [[Let’s chat... and maybe sing 🔴 (LIVE)|Let’s chat... and maybe sing 🔴 [LIVE]]], she once played Doki Doki Literature Club with [[Fishy Boopkins]] and recorded him having a mental breakdown after Monika betrayed him.
+*Meggy was ranked by Luke & James as the 6th most powerful "A-Tier" character in the "SMG4 Character Power Levels" tier list (following Beeg SMG4, [[Long SMG4]], Hal Monitor, Saiko Bichitaru, and Shroomy) during the [[Streaming Until I Hit 5̶ ̶m̶i̶l̶l̶ 5,100,000 Subscribers|5,100,000 Subscriber Livestream]].
+*In [[Meggy and Wolfychu Answer The Web's Most Searched Questions]], it is revealed that Meggy previously had a love interest. She mentions that he used to be on the [[Splat Squad]], but he had to move and they ended up ceasing to contact each other.
+*Meggy is the first major character to have one permanent voice actor replaced by another (excluding singing voices). Her previous voice actor Lizzie Freeman stepped down on May 28, 2022, with [[Elsie Lovelock]] replacing her as the voice actor for Meggy.<ref>[https://twitter.com/LizzieRFreeman/status/1530595192117440512?s=20&t=vvJgGKGHYyU9_j2osvM3Tg]</ref><ref>[https://twitter.com/LizzieRFreeman/status/1530595193266663425?s=20&t=vvJgGKGHYyU9_j2osvM3Tg]</ref><ref>[https://twitter.com/ElsieLovelock/status/1530597258223403010?s=20&t=vvJgGKGHYyU9_j2osvM3Tg]</ref><ref>[https://twitter.com/LizzieRFreeman/status/1530598853862301697?s=20&t=vvJgGKGHYyU9_j2osvM3Tg]</ref>
+*Meggy's favorite Pokemon is Mimikyu, as stated in one of her livestreams.
+*In SMG4's stream [[It's Gotta Be Perfect...]], Meggy is one of the characters who can be heard knocking on the door trying to get SMG4 to leave his room, the others being [[Fishy Boopkins]] and [[SMG3]].
+*According to one of [[James Bailey]]'s [https://twitter.com/Not_Jame/status/1643139407116115968 tweets], Meggy's full name is "Megatron Entertainment Spletzer", though this is likely a joke.
+*Despite Meggy being voiced by Elsie Lovelock starting from ''[[SMG4: DO NOT ENTER|DO NOT ENTER]]'', Lizzie Freeman's voice clips are still reused in the series.
+*In SMG4: You Made Mario Do This and in SMG4: THE NEW CASTLE!!, Meggy's body transforms into just a head with legs when she is scared. Some fans have dubbed this form of Meggy as "[[Leggy]]".
+**In the video '''''"[[My SMG4 Easter Egg/Adlib Collection (also Channel Update)]]"''''' [[MediExcalibur2012]] announced that he wants to create a whole episode about [[Leggy]].
+*It's revealed in the episode [[SMG4: Mario waits for pizza|Mario waits for pizza]] that Meggy's favourite pizza topping is vegetarian.
+*Meggy is one of the three first characters (alongside [[Bob Bobowski|Bob]] and [[Toomp]]) to appear in [[Calling All Villains]] as a drawing in Mr Puzzles’ apartment.
+</div>
+
+==GMOD models==
+{{Removed Models}}
+*Inkling
+**{{GMOD|1915486228|Splatoon 2}}
+**{{GMOD|2866208077|Splatoon 3}} <sup>[https://drive.google.com/drive/folders/1p6ekdG_2UC0nbdC9MmrWnd-d5Ov7joX_?usp=sharing <nowiki>[download]</nowiki>]</sup>
+**{{GMOD|1230054124|Lawyer}}
+**{{GMOD|1924007858|Mafia}}
+**{{GMOD|2078206790|Child}}
+*Human
+**Old design
+***{{GMOD|1768228211|Normal}}
+***{{GMOD|2796721208|College}}
+***{{GMOD|2509257288|Officer}}
+***{{GMOD|2879656706|Lawyer}}
+***{{GMOD|2325637777|Winter Outfit}}
+***{{GMOD|3269343122|Deluxe}} {{Note|Reupload}}
+**New design
+***{{GMOD|2949491974|Normal}}
+***{{GMOD|2954575961|Refresh Outfits}} (College, Mario, Sunset Paradise)
+***Cowgirl
+****{{GMOD|3293693821|Official}}
+****{{GMOD|3257606933|Fanmade}}
+***{{GMOD|2999159365|Scout}}<ref>Used in ''[[SMG4: The Inspection|The Inspection]] (2023)''</ref>
+***{{GMOD|3063701566|Leggy & Landmine Meggy}}
+***{{GMOD|3059500875|Heist Outfit}}<ref>Used in ''[[I Put Mario In Danger For Views]] (2024)''</ref>
+***{{GMOD|3009104805|Plush}}<ref>Modified version used in ''[[SMG4 and the Meme Factory]] (2024)''</ref>
+
+==Notes & References==
+=== Notes ===
+<references group="Note" />
+
+=== References ===
+{{Reflist}}
+
+==Navigation==
+{{Character Navbox}}
+{{Sunset Paradise Characters}}
+{{Glitch Productions Characters}}
+[[Category:Characters]]
+[[Category:Major Characters]]
+[[Category:Revived Characters]]
+[[Category:Heroes]]
+[[Category:A to Z]]
+[[Category:Season 7 Debuts]]
+[[Category:Original Characters]]
+[[Category:T-Pose Zombies]]
+[[Category:Females]]
+[[Category:Nintendo]]
+[[Category:Protagonists]]
+[[Category:Humans]]
+[[Category:Inklings]]
+[[Category:Ssenmodnar characters]]
+[[Category:The Anime Arc]]
+[[Category:Squids]]
+[[Category:Adults]]
+[[Category:Police Officers]]
+[[Category:Splatoon Characters]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:The YouTube Arc]]
+[[Category:The Waluigi Arc]]
+[[Category:The Rapper Bob Arc]]
+[[Category:Modern Characters]]
+[[Category:SMG4 Main Cast]]
+[[Category:Sunset Paradise]]
+[[Category:Sunset Paradise Characters]]
+[[Category:Cooking with Bowser and Mario]]
+[[Category:Genesis Arc]]
+[[Category:Revelations Arc]]
+[[Category:Main Protagonists]]
+[[pl:Meggy Spletzer]]
+[[es:Meggy]]
+[[Category:The Lawsuit Arc]]
+[[Category:Possessed/Brainwashed]]
+[[Category:Redesigned Characters]]
+[[Category:Nintendo characters]]
+[[Category:Characters who break the 4th wall]]
+[[Category:Character voiced by Elsie Lovelock]]
+[[Category:Characters with more than one redesign]]
+[[Category:Splatoon]]
+[[hi:मेग्गी स्प्लेटज़र]]
+[[id:Meggy Spletzer]]
+[[fr:Meggy]]
+[[Category:Main Characters (SMG4)]]
+[[Category:Game Characters]]
+[[Category:Powerlevel: A]]
+[[Category:Character voiced by Lizzie Freeman]]
+[[Category:Cooking with Bowser and Mario Characters]]
+[[Category:Antagonists]]
+[[Category:Calling All Villains]]
+[[Category:PUZZLEVISION]]
+[[Category:Costumes]]
