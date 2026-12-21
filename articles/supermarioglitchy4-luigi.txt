@@ -1,0 +1,303 @@
+{{DISPLAYTITLE:<span style="background:green;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Luigi</span>}}
+''For other subjects on the wiki with Luigi or a paronym as its name, please see [[Luigi (disambiguation)]]''
+{{Featured article}}{{Character Tab 2|Luigi|costumes=yes|relationships=yes|appearances=yes|background=green|History=Yes}}
+<choose uncached="">
+<option><center>{{Quote|text={{Color|Oh hiya Mario I'm playing the 3DS its so cool!|green}}|origin=Luigi's first sentence|source=[[SM64, MK64, PM64 Bloopers: Quest for a Console|quest for a console]] (2011)}}</center></option>
+<option><center>{{Quote|text=<font color="green">I wonder if this is going to have any major consequences, and be the spark that ignites a series of huge events.</font><br><font color="red">Nah, it’s probably nothing.</font>|saidby=Luigi and [[Mario]] foreshadowing the Anime Arc and presumably rest of the upcoming events in the series|source=[[SMG4: Mario's Illegal Operation|Mario's Illegal Operation]] (2019)}}</center></option>
+<option><center>{{Quote|text=<font color="green">I got jealous of you being so good at everything. I thought things would be better if I was number 1 for a change, but all I did was just mess things up again.</font><br><font color="red">It's ok, Luigi! No matter what, you'll always be #1 at the most important thing- my #1 bro.</font>|saidby=Luigi and [[Mario]]|source=[[Luigi Doesn't Need Mario]] (2024)}}</center></option>
+</choose>
+{{Character Infobox
+|name = [[File: Luigi (Official logo).png|center|100px]][[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|This character originates from the Mario franchise|25px]]
+|T1 = Blender
+|1st Tab = LuigiSMG4Wiki2024.png
+|T2 = GMOD
+|2nd Tab = Luigi render by superwarriorofficial de2b9l9.png
+|T3 = N64
+|3rd Tab = <gallery>
+Luigi 64ify render.png|2016-Current (Luigi Model) 
+ClassicLuigi64ifyRender.png|2011-2016 Former (Second Mario Recolor) 
+Debut Luigi Fan Render.png|2011 Debut (First Mario Recolor) 
+</gallery>
+|first = *''[[Super Mario 64 Bloopers: Dreams]]'' {{Note|Mentioned}}
+*''[[Super Mario 64 Bloopers: Flashbacks]]'' {{Note|Physical debut, flashback}}
+*''[[SM64, MK64, PM64 Bloopers: Quest for a Console]]'' {{Note|Present physical}}
+|last = ''[[SMG4: THE END]]'' {{Note|Cameo, Final Appearance}}
+|voice = 
+*[[Electricstar|Douglas Drury / Electricstar]] (occasionally)
+*Charles Martinet <small>(voice clips; 1996-2022; 2023-2025)</small>
+*Kevin Afghani <small>(voice clips; 2023-2025)</small>
+*[[WhiteTongue897|AJ Dispirito]] <small>(voice clips)</small>
+*[[DatVoiceGuy]] <small>(occasionally; formerly)
+*[[Dshaynie]] <small>(occasionally; formerly)</small>
+*DonkeyDude <small>([[Luigi Wants to Build a Snowman.]] (2014))</small>
+*[[MATTHEWGU4]] <small>(voice clips)</small>
+*Jesse Pinnick/50nik101 <small>([[SM64: Meet the Luigi]] (2015) and [[SM64 Shorts: The Plumber Problem]] (2016))</small>
+*David Phillips <small>(Heisenberg persona; singing voice)</small>
+*[[Megaman765]] <small>([[We are number one but it's a Waluigi parody]] (Weegee noise) (2017))</small>
+*Danny Wells <small>(voice clips)</small>
+*Tony Rosato <small>(voice clips)</small>
+*Charlie Day <small>(voice clips; Illumination film series)</small>
+*Marc Graue <small>(voice clips)</small>
+*[[James Bailey]] <small>(SMG4: What If…)</small>
+|font_speech=Main: White<br>Border: <span style="background:#009100;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Green (0, 145, 0/#009100)</span><br>Font: Super Mario 286
+|fullname = Luigi Mario <small>(Nintendo canon)</small><br>Luigi Luigi <small>(according to [[SMG4: The Cursed Tapes]]) (possibly lying)</small>
+|alias = {{Scroll|Dead Weight (by [[Bob Bobowski]])<br>[[Trash Bag]]<br>Pickle (by [[Axol]])<br>[[Mr. L]]<br>Weegeepie (former [[YouTube]] name)<br>Hobo Looking Chap (in [[Super Mario 64 Bloopers: Mario at the Olympic Games]])<br>Mr. Green (by [[Bowser]])<br>Green Guy (by [[Goombs]])<br>Louise (by [[Bowser]])<br>Bob (by [[Bowser]])<br>Lesser Thicc Green Boi (by [[Swagmaster6969696969]])<br>A green inbred with a pear shaped head (by Anti-[[Shroomy]])<br>Green Pickle Guy (by Axol)<br>Luigi Luigi<br>Brat (by [[Mr. Puzzles]])<br>Simpleton (by Mr. Puzzles)<br>Green Mario (by Mr. Puzzles)<br>Loogi (by Mr. Puzzles)}}
+|status = '''Active'''
+|gender = Male
+|species = Human
+|age = *'''Real:''' 24 or younger<ref group="Note">As confirmed by [[MediExcalibur2012]] in his video "[[I've been helping edit SMG4 videos for over 4 years so lets talk about it]]" at around [https://youtu.be/nmUUgM8n_Wo?t=1334 22:14], SMG4's [[Mario]]'s age is canonically 24, meaning that his twin brother is of the same age or at least similar to. It should also be noted that he doesn't age unlike other characters like [[Meggy Spletzer|Meggy]], [[SMG4]], [[Melony]] or [[JubJub Boopkins|JubJub]].</ref>
+*'''False/Debatable:''' [[Super Mario 64 Bloopers: Account Loss|30/31]], [[Ssenmodnar|31/32]], [[Super Mario 64 Bloopers: President Toad Washington|32/33]] and [[The (TOTALLY ACCURATE) Documentary of Mario|{{age|1928|12|31}}/{{age|1928|1|1}}]]
+|affiliation=
+*[[Nintendo]]
+*[[SMG4's Gang]] <small>(2011-2025)</small>
+*[[Splat Squad]] <small>(2017-2020)</small>
+*[[Flummies]] <small>(2023)</small>
+|Gender = Male
+|Sexuality = Bisexual
+|occupation = {{Scroll|Plumber<br>
+Ghost Hunter<br>
+Member of [[SMG4's Gang]]<br>
+Member of [[Splat Squad]]<br>
+YouTuber<br>
+Bartender<br>
+[[Casino Royale]] employee<br>
+Meme Dealer<br>
+Owner of the Flower Shop<br>
+One of The [[Flummies]]<br>
+Prince (in the second official Puzzlevision episode)<br>
+At least 236 other unnamed jobs<br>
+Meat Mallet<br>
+Owner of Luigi's Restaurant}}
+|alignment = Good
+|goal = To be like [[Mario]] (as in his heroic side)<br>
+Run His Flower Shop
+|home = [[Mario's House]], [[Mushroom Kingdom]]
+|family = '''Brother:''' [[Mario]]<br />'''Parents:''' [[Mario's Father|Unnamed]] (Deceased)<ref name="Mario's Parents">Given [[SMG4 (series)|SMG4]]'s constant retcons, it is unknown the true status of Mario and Luigi's parentage/heritage, as of [[SMG4: SMG4's Origins]] it was revealed Mario and Luigi's had a normal childhood seemingly making the version of Mario and Luigi's father and mother seen in [[The (TOTALLY ACCURATE) Documentary of Mario]] non-canon, nonetheless Mario and Luigi are mentioned to still have parents multiple times within the series</ref> and [[Mario's mother|Unnamed]]<ref name="Mario's Parents" /> <br />'''Possible grandfather:''' [[Old Man Hobo]] <br />'''Ancestors:''' [[Luigar]]<br /> and [[Mariugh]]<br />'''Great-Great-Great-Great-Great-Grandnephew:''' [[New Super Duper Mario Plus Ultra]]<br />'''Co-Creation:''' [[Lui]]<br />'''Clones:''' [[Clone Luigi]] and [[No-Textures|No-Textures Luigi]]
+|friends = {{Scroll|[[Mario]] <small>(twin-brother & sidekick)</small><br>[[SMG4]]<br>[[Fishy Boopkins]]<br>[[Bob Bobowski]]<br>[[Meggy Spletzer]]<br>[[Saiko Bichitaru]]<br>[[Tari]]<br>[[Melony Melone]]<br>[[SMG3]]<br>[[Chris Gordman]]<br>[[Swagmaster6969696969]]<br>[[Karen Katphish]]<br>[[JubJub Boopkins]]<br>[[Rob the Scarecrow]]<br>[[Whimpu]]<br>[[Belle Fontiere (SMG4)|Belle Fontiere]]<br>[[Axol]] '''†''' <br>[[Princess Toadstool]] <small>(prior to her [[SMG4: Let's Go Visit Peach!|mutant transformation]])</small><br>[[Princess Daisy]]<br>[[Bowser]]<br>[[Toad]]<br>[[Shroomy]]<br>[[Nintendofan997]]<br>[[Steve]]<br>[[Clone Luigi]]<br>[[Bessie]]<br>[[Satan the Devil]]<br> [[GageDawg]]<br> [[AustinDawgyDawg]]<br>[[Starman3]]<br>[[Woody]]<br>[[Mario Cells]]<br>[[Luigi Dolls]]<br>[[Luigar]]<br>[[Mariugh]]<br>[[New Super Duper Mario Plus Ultra]]}}|enemies={{Scroll|[[Mario]] (sometimes)<br>[[Waluigi]]<br>[[Bowser]] (formerly)<br>[[Dr. Pootis]]<br>[[Wario]]<br>[[Toad]] (sometimes)<br>[[Heavy Weapons Guy]]<br>[[T-Pose Zombies]]<br>[[King Boo]]<br>[[Clone Mario]]<br>[[Francis]]<br>[[Mutated Toad Block]]<br>[[Defective Weegee]]<br>[[Papa John]]<br>[[Nintendofan996]]<br>[[Team Killer Ink]]<br>[[False Sephiroth]]<br>[[Faceless Guy]]<br>[[SMG0]]<br>[[Funky Kong]] (Formerly)<br>[[Demonic Goop]]<br>[[Mr. Puzzles]] (Victim)<br>[[Oneshot Wren]]<br>[[Marty]]}}
+|likes = Parties<br>Dolls<br>Doing absolutely nothing<br>Candy<br>Meditating<br>Flowers<br>Hot Guys<br>His Friends<br>His Brother (when he’s not being mean to him)<br>Being a meat mallet<br>Country Music
+|dislikes = Being called gay<br>Ghosts<br>Being mistreated<br>Being Hurt<br>Being chased by bulls<br>[[Clone Mario]] being as [[Mario]]'s new brother<br>[[Dr. Kawashima|Asian Floating Heads]]<br>Going to war (due to his pacifism)<br>Violence<br>Mario’s Destruction And Chaos<br>Being Shot At<br>Posting about Among Us<br>No more Meat Mallet Adventures 
+Scary things
+|weapons = [[Poltergust 3000]]|quote="Go Weegee!"<br>"[[Mario|Maaaario]]!"<br>"NO [[Mario|MARIO]]! GET OUT OF HERE! YOU'RE NAKED AND MY CHANNEL WILL BE BAN-!"<br>"Luigi, Luigi, oh yeah, oh yeah."
+|hobbies = Meditating<br>
+Gardening
+|signature = [[File:LuigiLogo.png|100px]]
+|inspiration = His Game Counterpart
+|powers = Ascension<br>Astral Projection<br>Making His Nose Grow
+|nicknames = Weegie
+|international_voice = Anderson Ruiz (Latin spanish)<br>
+Tasuku Hatanaka (Japanese)|birthday=Same as [[Mario]] Maybe October 11, 1990|fate=''Lives with Mario and does all of the housework because Mario is a good-for-nothing, unappreciative manchild''
+|nationality = {{MUK}} [[Mushroom Kingdom|Mushroom Kingdomite]]|pets=[[Loogi]]|height=Taller than Mario (Mario is 5,1 but Mario is taller than Meggy who is 5,2)}}
+'''Luigi Mario''' (also known as '''Luigi Luigi'''<ref>[[SMG4: The Cursed Tapes]]</ref> or '''Luigi''' for short) is one of the three deuteragonists (alongside [[Meggy Spletzer]] and [[SMG3]]) of the [[SMG4 (series)|''SMG4'' series]].
+
+He is a cowardly green-clad Italian plumber, [[Mario]]'s fraternal twin brother/sidekick, a kinder citizen of the [[Mushroom Kingdom]], and a loyal member of [[SMG4's Gang]]. He went on many adventures throughout the years and would often be there to handle Mario's shenanigans. Luigi is often a paranoid and easily scared man-child (mainly afraid of [[Boo]]s), who is often humiliated by his peers. He was commonly treated as a joke or bully victim, being called gay and someone who "nobody cares about".
+
+Despite the arguably cruel way he is normally treated, he is selfless and willing to commit for his friends. While he does have outstanding and courageous moments, they normally are very rare. The most notable one is in [[SMG4 Movie: PUZZLEVISION|PUZZLEVISION]], when [[Mr. Puzzles]] is about to retire the [[SMG4's Gang|crew]] for good, Luigi jumps in front of them, sacrificing himself for his friends. Fortunately, he was just temporarily transformed into a meat mallet. Nowadays, he has worked to become a florist and now manages his own flower shop.
+
+==Roles==
+He serves as the deuteragonist of the "Classic era", appearing as the tritagonist of [[Season 1]], the deuteragonist of Seasons [[Season 2|2]] to [[Season 6|6]], and the tritagonist of the "Modern era", appearing as a major character in Seasons [[Season 7|7]], [[Season 8|8]], and [[The Waluigi Arc]], a supporting character in [[The Rapper Bob Arc]], one of the two tritagonists (alongside [[SMG4]]) of [[Season 9]], a major character in [[The Anime Arc]], the tritagonist of [[Season 10]] and [[The YouTube Arc]], one of the two tritagonists (alongside [[Tari (SMG4)|Tari]]) of [[SMG4 Movie: Meggy's Destiny|SMG4 Movie: Meggy's Destiny: An SMG4 Movie]], a major character in [[Season 11]], [[SMG4 Movie: 10 Year Anniversary Special]], [[Genesis Arc|The Genesis Arc]],  [[Season 12]], and [[PUZZLEVISION]] and one of the main protagonists of the [[The Lawsuit Arc]].
+
+==Biography==
+===Origins===
+Luigi apparently debuted in the [[SMG4 (series)|''SMG4'' series]] in [[??? (video)|???]], where he and [[Mario]] were raised an orphanage as babies due to their parents abandoning them.
+
+As revealed in [[SMG4: Mario Babies]], Baby Luigi once got lost at a mall and upon venturing into an adults-only area of the mall, found the vacuum cleaner. He quickly took a liking to a vacuum and proceeded to suck up anything he saw, which led to him sucking up [[King Boo]]’s son. This angered the ghastly king and led to him hating Luigi ever since.
+
+As revealed in [[SMG4: SMG4's Origins]], Luigi had the same life and personality as his mainstream self, and that when [[SMG4]] crashed into the [[Mushroom Kingdom]] in [[SMG4's Guardian Pod|his Guardian Pod]], he was one of the many citizens of the Kingdom corrupted by the USB by accident, flanderizing him into a man-child with questionable sexuality and an even bigger coward than before.
+
+Throughout the years, different versions of Luigi's backstory had been told, each of them contradicting his real one as well as each other.
+
+According to [[Super Mario 64 Bloopers: How Mario was Born]], Mario apparently pooped Luigi out (due to some problem in Mario's genetic makeup), which would technically make him Luigi's birthparent (This was retconned and made non canon in the fictional video [[??? (video)|???]]) 
+
+However, according to [[The (TOTALLY ACCURATE) Documentary of Mario]], he apparently met Mario at an orphanage and thus, they are not exactly blood brothers. Nevertheless, despite their rivalry and Mario often mistreating him, the two had a powerful bond that lasted since childhood.
+
+In [[SM64: Meet the Luigi]], there were two conflicting reports of how Luigi became awkward and cowardly. According to [[Toad]], Luigi was playing with [[Luigi Dolls|a doll modeled around himself]], but accidentally kicked it into a toilet. When he went to retrieve it (getting stuck in the toilet seat in the process), [[Wario]] came around and, sitting on the toilet seat, proceeded to unknowingly poop on Luigi, scarring the green plumber for life. According to Mario, something bad must have happened to him in his childhood, and the scene cut to a flashback revealing a [[Klepto]] kidnapping young Luigi.
+
+==Appearance ==
+Luigi's new design is the same from his game's counterpart. His former [[Super Mario 64]] design is a green [[Mario Recolors|Mario Recolor]].
+
+He was turned into a Meat Mallet during [[SMG4 Movie: PUZZLEVISION]], and while the effect wore off, it became a running gag in the series.
+
+==Personality==
+Luigi is kinder and more understanding than almost all of the other characters in the [[SMG4 (series)|''SMG4'' series]]. He is often cheery, enthusiastic, fun, and ready to lend a helping hand. Compared to other characters, his personality is not drastically changed from his canon personality. He also relies on common sense, unlike [[Mario]], who usually tries to solve problems with violence. However, Luigi's kindness can be exploited, allowing evil characters to easily abuse or trick him. Bob Bobowski, through his so-called [[Ultimate Diss Track]], flat-out stated Luigi is “easy to manipulate”. Luigi is also very clumsy, often tripping when running and overall not being very careful of his surroundings. [[File:LuigiKoopaCrossing.png|thumb|Luigi's pacifism]]
+
+His true weakness is his cowardice (though he was fully willing to rescue [[Mario|his brother]] twice), in which he gets very nervous when doing something dangerous or immoral. In fact the Luigi of the SMG4 world is actually a bigger fearful fool than his mainstream self, freaking out and running away upon seeing hostile [[Goomba]]s and, as shown in ''SMG4: Lost in the Woods,'' knocking into a stranger's house. He also seems to be childish, being shown to play with [[Luigi Dolls|dolls]]. Like his mainstream self, Luigi suffers from an inferiority complex, constantly overshadowed by his older brother's popularity and basically being treated as a nobody.
+
+However, when pushed too far beyond the limits of his tolerance, he has been seen to get angry. In these rare instances, he is very unrelenting and mean, such as when he teamed up with [[Waluigi]], though Waluigi usually reverts to his normal personality when he calms down.
+
+A running gag in the ''SMG4'' series is that Luigi has a tendency to celebrate things too early, which often results in misfortune befalling him. For example, when some of [[SMG3]]'s forces attacked him, Luigi managed to hold them off. However, even though he was still in hostile territory, he began to celebrate, which resulted in [[Shrek]] sitting on him and capturing him.
+
+Luigi's selflessness and loyalty to others is so great, that he is shown offering to sacrifice himself to help his friends in serious moments as shown in [[SMG4: Mario SAW]], [[SMG4: The Minecraft Plague]], and most recently in the movie [[SMG4 Movie: PUZZLEVISION|PUZZLEVISION]].
+
+However, in [[The Lawsuit Arc]], after accidentally killing a [[Butt Ninja]], he develops a Heisenberg persona where he shares personality traits with Walter White - his calmness but also ruthlessness in his goals. 
+
+===Sexuality===
+<center>{{Quote2|text=Why are you gay?|saidby=[[Mario]] to Luigi in [[SMG4: Studying for Exams...But you're friends with Mario]]}}
+</center>
+<center>{{Quote2|text=What are you, [fricking] gay?|saidby=[[Mario]]'s recurring quote to Luigi}}
+</center>
+[[File:60C78AAD-EAB0-4759-8E8F-14CE1A849D82.png|thumb|left|Luigi reading a Playgirl magazine.]]
+Luigi has often been accused of being gay. While he usually denies this, he had shown homosexual behavior many times. In [[Super Mario 64 Bloopers: Operation G.A.Y]], he tried to kiss [[Nintendofan997]]. In [[Super Mario 64 Halloween Special 2011]], he was seen downloading "gay pictures". In [[Super Mario 64 Bloopers: 99% Idiot]], his therapy confirmed that he's homosexual. In [[The Mario Channel: MARIOBUSTERS]], he was "confirmed" gay. In [[SMG4: War Of The Fat Italians 2021]], he suggested a husbando for the conclusion of [[Two Piece]].
+
+In [[SM64 Bloopers: Smexy Soccer]], when [[Mario]] told [[SMG4]], [[Wario]], and [[Toadsworth]] that he was taking them to "a party with sexy girls", Luigi was the only one to be displeased. In [[SMG4: War Of The Fat Italians 2020]], he was shown to be sexually attractive to Watermelon-Kun (a character from Two Piece). He also does many weird sexual things to [[Luigi Dolls]], For example: in one of the bad ending in [[Mario Simulator Interactive! (500k Subscribers)]], he was seen making out with one.
+
+It is often speculated that in [[SMG4: SMG3's Browser History]] that he could be possibly gay, due to his mind not even getting erased after seeing SMG3's Browser History. He gets aroused by it and later goes to the bathroom to do some suspicious stuff with his vacuum.
+
+From the [[Season 2|''SMG4'' Season 2]] to [[Season 7|''SMG4'' Season 7]], he was attracted to [[Princess Daisy]], so he may be bisexual, albeit with a heavy bias towards males. This had been backed up by [[Luke Lerdwichagul|Luke]] and [[Kevin Lerdwichagul]] in a [[Hobo Bros]] video.
+
+It is confirmed in the episode [[SMG4 and SMG3 Shop For Cursed Items]] that Luigi is bisexual. However, that episode's canonicity is debatable.
+
+==Criminal Record==
+Luigi had committed various crimes in the [[SMG4 (series)|''SMG4'' series]], most of the time by accident. He also got framed of crimes by his own brother, [[Mario]].
+
+*'''Manslaughter, Assault, and making somebody cry at his ugliness''': In [[Super Mario 64 Bloopers: A Lost Luigi]], Luigi accidentally kicked a man into the sea, threw a ruby into a [[Toad (species)|Toad]] out of anger for lying to him, and when he said "hi" to a nearby man, he freaked out at how ugly Luigi apparently was and fled. This led [[the Police]] to try and arrest him.
+*'''Satanic Rituals''': In [[SMG4: Mario Preschool]], Luigi accidentally summoned [[Satan the Devil]] (who was a good friend of him) while teaching preschoolers about shapes. This led to him being arrested offscreen.
+*'''Mass Murder''': In [[Super Mario 64 Bloopers: Crime Time]], Luigi accidentally murdered a boat of passengers in [[Donkey Kong]]'s Jungle Parkway while making a bet with Mario. He did this again (though this time it was a deliberate attempt to prevent [[Tom Nook]] from closing down [[Meggy's House|Bob and Breakfast 2]]) in [[SMG4: Mario's Bed and Breakfast]], where he trapped a few [[Nostalgia Critic]]<nowiki/>s inside the hotel's spa room, then set the room's temperature to 999999999° Celsius, which possibly killed them.
+*'''Drinking and Driving''': In [[R64: We're going on a Luigi hunt]], a drunk Luigi mindlessly drove around in his kart and both accidentally crashed into Mario's [[spaghetti]] while the latter was having a lone picnic, and into a wall. This ended up being his undoing, as an angered Mario chased him around and demanded him money so he could buy new spaghetti.
+*'''Kidnapping''': In [[SMG4: Mario Goes To College]], Luigi overreacts when he sees Heavy's astral form turn into a ghost, causing him to use his [[Poltergust 3000]] to capture him. Later in the same episode, Luigi does this on purpose to Mario's astral form when the latter disrupted the former's ascension.
+*'''Various offenses (framed)''': Luigi has been framed by Mario many times. One such case was in [[R64: Mario for Hire.]] when Mario blamed Luigi for destroying Bowser's kart and touched [[Heavy Weapons Guy]]'s sandwich and gun. At the end of the blooper Luigi framed Mario back, because of how more of a joke he was.
+==Powers and Abilities==
+Despite his cowardice, Luigi has many abilities that he rarely uses on the field. Originally, he was ranked in the B-Tier in the SMG4 character tier list, being right in front of Mario during the 2021 tier list. Though, following the 2024 revision, he is positioned as a D-Tier.  
+
+*'''Green Missile Attack''': Luigi's iconic move from the Super Smash Bros''.'' series; Luigi charges the attack and upon finishing, propels himself like a missile at incredible speed, hitting a nearby opponent and send them crashing into another room. In [[SMG4: The Splatfest Incident]], Luigi used this ability to defend [[Tari]]. In [[R64: Stupid Smash Bros|SMG4: Stupid Smash Bros]] (where Luigi was brainwashed), and [[SMG4: Final Hours]], the Green Missile actually failed (in the former, [[Mario]] dodged the attack, and in the latter, during [[SMG4's Gang]]'s fight with False [[Goku]], who managed to catch said attack without flinching). He performed a "Bros. Attack" variation with [[Saiko Bichitaru]], who launched Luigi with her hammer, allowing him to use a stronger version of the attack which created a massive shockwave on impact. [[SMG4: The Super Mario Stupid Show]] marks the first time the Green Missile attack works properly, as when Luigi witnesses actors [[Lou Albano]] and [[Danny Wells]] beating up Mario in a two to one fight, he becomes enraged and uses the ability to propel himself in the direction of the Paisanos and free Mario from them. Finally, in [[SMG4: MARIO BALLIN?!?!]], Luigi used a green missile attack so strong that he was able to knock [[Melony]] into a crater ''while'' she was in her [[Fierce Deity|Fierce Deity form]].
+*'''[https://powerlisting.fandom.com/wiki/Luck Extreme Luck]''': In [[SM64 Bloopers: Casino, Cards and Chaos]], he said that he is cursed with winning every game in the casino, and he certainly does. He won literally every game and raised enough money for the Super [[Spaghetti]] Dispenser Machine. In [[SMG4: My Mario Academia]], his quirk was literally extreme luck, as he rolled 5 dies and they were all sixes.
+*'''[https://powerlisting.fandom.com/wiki/Spiritual_Meditation Meditation]''': In [[SMG4: To Become A God]] and [[SMG4: Studying for Exams...But you're friends with Mario]], Luigi displayed the ability to meditate very well, to the point where he could make himself and people he touch ascend, make portals, summon various objects and the spirits of others into his mind and the mind of people he touches.
+*'''[https://powerlisting.fandom.com/wiki/Peak_Human_Strength/Supernatural Superhuman Strength]''': Although not as strong as his brother Mario (who even [[SMG4: Mario's Train Trip|managed to lift a control panel of a train]]), Luigi has a great level of strength, which was best demonstrated in [[SMG4: High School Mario]], where he managed to lift Mario (who according to [[SMG4: New Year, New Mario]], weighs 12,988 pounds, which equals 6.5 tons), threw a milk carton at [[Bowser]] which was somehow enough to hit the Koopa King and send him flying, and even hitting him and making him crash into a truck. In [[SMG4: War Of The Fat Italians 2020]], he transformed to a macho state and managed to just barely lift a gigantic [[Beeg SMG4]], though it resulted in him being crushed. In [[Super Mario 64 Bloopers: The Babysitters]], he took out an eldritch beast, [[The Monster (character)|The Monster]], with a single punch, dealing 9999999 damage to him. It was recently confirmed SMG4 Luigi is a psychologically altered Canon Luigi. This means the SMG4-verse Luigi is very well capable of Nintendo Luigi's feats of strength. Game-wise, he can lift and punt entire castles that weigh at least 61 million tons (meaning that his foot alone is 231 times more powerful than the atomic bomb that dropped on Hiroshima), surviving a huge explosion that blew up a tennis field, survive/outswim a black hole (which he also similarly survived in [[SMG4: The Very Safe & Legal SMG4 Show|SMG4: The Very Safe And Legal SMG4 Show]], and defeat multiversal, godlike beings in his base form. Canon Luigi also has an ability called Thunder Hand, which has the power to kill everyone on Earth ''2.3 trillion times''. Super Smash Bros. is also confirmed to be canon in SMG4, which shows Luigi facing against a multitude of universal and multiversal entities, including [[Master Hand]]. Finally, in ''SMG4: MARIO BALLIN?!?!'', Luigi was able to ''body slam'' [[Melony]] in her [[Fierce Deity|Fierce Deity form]].
+*'''Superhuman Speed''': In [[SMG4: The Mario Channel - Mario's Jackass]]'','' Luigi outran an ENTIRE bull stampede. Since bulls usually run at 35 miles per hour, this makes Luigi slightly faster than a car moving at 40–50 miles per hour.
+*'''Death Stare''': Originating from the [[Memes|meme]] of the same name, Luigi gives a person a disapproving and menacing glare as he passes by, causing anyone caught in its wake to freeze and scream in fear. In [[SM64 Bloopers: Smexy Soccer]], a [[Boo]] was utterly horrified by the Death Stare (which is ironic given Luigi's phasmophobia, which means extreme fear of ghosts, and Boos are ghosts).
+*'''Superhuman Agility''': Due to his skinniness, Luigi is extremely agile, being able to jump a bit higher than Mario. More ridiculous is his ability to dodge, as shown in [[SMG4: Wild, Wild Mario]]'', ''where he managed to dodge several gunshots from [[Wario]] and [[Waluigi]] without getting tired. He was even able to dodge Melony's attacks in ''SMG4: MARIO BALLIN?!?!''.
+*'''Great Dancing''': Luigi is an expert dancer (having shown dancing so many times in [[SM64: Meet the Luigi]], much to [[Lakitu]]'s frustration), having practiced it many times while Mario was away.
+*'''Bilingual''': Due to his Italian heritage, Luigi knows both the Italian and English languages.
+*'''Negative Zone: '''Also inherited from the Super Smash Bros. series, Luigi initiates a strange dance which causes a green sphere to appear and anyone standing near it to feel dizzy and trip uncontrollably. In [[SMG4: Waluigi's Time]], Luigi slowed down time when he danced, according to Mario.
+*'''[https://powerlisting.fandom.com/wiki/Enhanced_Swordsmanship?so=search Swordsmanship]''': In'' [[SMG4: Stupid Luigi's Mansion]],'' while fighting [[King Boo]], Luigi used his [[Poltergust 3000]] as a sword to engage King Boo in a sword fight with King Boo wielding a mop.
+*'''Poltergust 3000''':  Luigi uses this vacuum cleaner to suck up any ghost he sees. As shown in [[SMG4: Mario Goes To College]], this also includes people's astral forms.
+*'''Backwards Long Jump''': In [[SMG4: Mario's Mask Of Madness]], when he got possessed by the [[Mario Mask]], Luigi can do one of Mario's abilities. He did this move in the bridge and in the first floor of [[Peach's Castle]]. It is unknown whether he can use this ability on his own.
+*'''[https://powerlisting.fandom.com/wiki/Singing_Intuition?so=search Singing]''': In [[SMG4: If Mario Was In.... Friday Night Funkin]], he was able to defeat [[Mommy Mearest]].
+*'''Transformation:''' In [[SMG4: Mario has a BBQ but he's not invited/Gallery|SMG4: Mario has a BBQ but he's not invited]], he was shown to be able to transform into a tank.
+*'''Super Nut''': It is only activates when Luigi sees something extremely arousing, where it is symbolized in Luigi's screaming and elongated nose. In [[SMG4 Movie: 10 Year Anniversary Special]], [[Fishy Boopkins]] weaponized Luigi's nose by pulling out a body pillow of [[Solid Snake]] without a shirt.
+*'''Transcendence:''' By meditating, Luigi can ascend to the astral plane. While in this state, anyone Luigi touches will be sent to the astral plane with him. He has been shown to transcend time and even reality in this state, as in [[SMG4: Mario Waits For The Bus]], he uses this ability to travel through time, as well as transcending reality and [[Fourth Wall|breaking the fourth wall]] by interacting with the YouTube playback button on the video they're all in. He can also open portals to other locations and grab people's spirits. Said spirits can be taken to the astral plane, as demonstrated in [[SMG4: Studying for Exams...But you're friends with Mario]]. As of [[SMG4: Mario Goes To College]], he can also force people's astral forms out of their bodies in a Doctor Strange esque manner and use his [[Poltergust 3000]] to suck them up.
+*'''Meat Mallet:''' In [[SMG4 Movie: PUZZLEVISION]], he was able to break [[Mr. Puzzles]] head (the one where he became meat mallet) and when [[SMG4]] was holding Luigi, [[SMG4]] broke it with the meat mallet.
+*'''Master Basketballer:''' In [[SMG4: MARIO BALLIN?!?!]], Luigi is revealed to be a legendary basketball player whose skills in dribbling and shooting is unstoppable when he gets serious. He could go toe to toe with Melony in her Fierce Deity form on the court and come up on top. 
+
+==Weaknesses== 
+
+*'''Cowardice''': Luigi's biggest flaw is his extreme cowardice, which he feels whenever doing something immoral or dangerous. In the [[SMG4 (series)|''SMG4 ''series]], this cowardice is so ridiculous, Luigi freaks out whenever he sees anything that looks scary to him (including [[Goomba]]s). He only shrugs off this weakness whenever his loved ones are in danger.
+*'''Pacifism:''' Luigi, especially in recent episodes tends to avoid conflict when necessary and is less likely to engage in violence which can leave him vulnerable to characters who are notable for committing in such acts.
+*'''Overconfidence and Recklessness''': Luigi sometimes can't help but celebrate when something good happens to him, which results in misfortune befalling him.
+
+==List of Jobs==
+Luigi has [[SMG4: Mario's Corn Trip|243 jobs]] and [[SMG4: Wild, Wild Mario|53 part-time jobs]]. Here's a list of some of them: 
+*[[Mario The Plumber|Plumber]]
+*[[SMG4: The Mario Hustle|Ice Cream Rock Salesman]]
+*[[SMG4: Detective Mario & Pikachu|Ice Cream Man]]
+*[[SMG4: Mario Goes to the Fridge to Get a Glass Of Milk|Milkman]] (formerly)
+*[[SMG4: Mario's Corn Trip|Casino Employee]]
+*[[SMG4: Wild, Wild Mario|Bartender]]
+*Florist
+
+==Trivia== 
+*His old [[Super Mario 64]] design is a green [[Mario Recolors|recolor]] of [[Mario]], similar to his original design from the first few games of the original Mario franchise. From [[SM64 Shorts: The Plumber Problem]] onwards, he has a new SM64 design created by Cjes.
+** On GMOD form, he now has a custom HD model created by [[Weegeepie]]. Due to the model having a different skeleton, Luigi now makes Mario's signature triangle mouth, opposed to his previous "U" mouth.
+*In [[Super Mario 64 Bloopers: Crystal Funhouse]], Luigi was called "Luigi Gaywalker", but it was likely that "Gaywalker" was referring to his role in Mario's Star Wars battle as opposed to being his actual surname. The line "No! I like being Gaywalker!" further supported this possibility.
+*Luigi owns a [[mariowiki:Nintendo 64|Nintendo 64]] (and a [[mariowiki:Nintendo 64DD|Nintendo 64DD]]).
+*He apparently has a Ph.D., as shown in [[R64: A Dose of Dr. Mario]].
+* Luigi is shown to wear women's clothing in multiple episodes.
+**In [[Super Mario 64 Bloopers: Operation G.A.Y]] and in [[R64: Stupid Mario Maker|multiple]] [[R64: A Theatre Mario.|other episodes]], he was seen in [[Princess Peach]]'s dress.
+*He had a superhero alter-ego called [[Trash Bag]], which was a due to a misunderstanding of his [[Batman]] cosplay for Halloween.
+
+* In [[Guards N' R*****s: Prisoners]], [[Super Mario 64 Bloopers: SwagQuest]], Luigi was driving a kart and making an angry face at the prisoners (in the former) and to Mario (in the latter). 
+** These were references to his "Death Stare" from Mario Kart 8'', ''which was very popular on the interwebs. The music playing while Luigi doing it is Ridin' from Chamillionaire.
+
+*In some episodes, the characters said that Luigi is a girl (though this might be a lie). In [[Super Mario 64 Bloopers: ṩṩἔᾗмὄḋᾗᾄʀ 5 (WAT O O edition)]], one of the facts about Mario said that Luigi is actually Mario's sister and in [[Super Mario 64 Bloopers: Bowser and the Nightmare Stone]], [[Bowser]] said to [[SMG3]] "I already zapped Mario and his sister (Luigi)".
+*He once tried desperately to gain swag, as shown in [[Super Mario 64 Bloopers: SwagQuest]].
+*Luigi won by doing nothing in the episodes [[DerpTV: Mushroom Kingdom's Got Talent]], [[R64: Stupid Mario Party]], [[The Mario Channel: MARIO'S CHALLENGE]] and [[SMG4: War Of The Fat Italians 2021]]. This was a reference to the popular "Luigi wins by doing absolutely nothing" [[Memes|meme]].
+*Luigi is a skilled dancer, as seen in the episodes [[Mario 64: Love for Luigi. (Valentine's Special)]], [[SM64: Meet the Luigi]], and in [[SMG4: Meggy's Bootcamp]]. As revealed in [[SM64 Bloopers: Casino, Cards and Chaos]], he's also a very professional gambler.
+**He also works in [[Casino Royale]] as one of his 243 jobs.
+* He is a fan of {{W|Adventure Time}}, which is likely why he chose to cosplay as Finn in [[SMG4: The Mario Convention!]].
+* As revealed in [[SMG4: Mario Preschool]], Luigi appears to be a good friend of [[Satan the Devil]].
+* Luigi seems to like playing Dark Souls 3.
+* In [[SMG4: Mario's Illegal Operation]], he breaks the 4th wall by saying that the banning of anime [[The Anime Arc|will]] [[The YouTube Arc|lead]] [[Genesis Arc|to]] [[Revelations Arc|a series]] [[The Lawsuit Arc|of huge]] [[PUZZLEVISION|events]], but Mario Debunks this.
+*Luigi has the third most appearances in the series, behind [[SMG4]], and [[Mario]].
+*In almost every season (not counting Mario), Luigi is the most frequent character in the [[SMG4 (series)|''SMG4'' series]]. In [[Season 9]], [[Meggy Spletzer]] appeared in more videos than him.
+**However, in [[Season 10]], he regained the most frequent character title.
+*Luigi works 243 jobs to be able to pay for the property damage Mario accidentally causes during his misadventures. 
+**In [[SMG4: Wild, Wild Mario]], Luigi also stated that he works 53 part-time jobs.
+* According to a [[Hobo Bros]] video, as [[Luke Lerdwichagul|Luke]] and [[Kevin Lerdwichagul|Kevin]] said in a reacting to Among us memes episode, Luigi likes to play Among Us.
+*In [[SMG4: Mario waits for pizza]], it was revealed that Luigi's favourite topping is meatlovers.
+* Luigi was the 9th character to be added to the Super Smash Bros series.
+*Luigi is Ambidextrous, as shown in [https://www.youtube.com/watch?v=EjRj9grCf3U SMG4: Studying for Exams...But you're friends with Mario]
+*Luigi is accused of being gay as a running gag, and was suggested to be actually gay in [[SMG4: Mario has a BBQ but he's not invited|the BBQ video]] where Mario told him "there's a big muscly man" and so on, Luigi showed his nose getting longer which means he is sexually attracted to it, but the confirmation of gayness is yet to be proven other than just a tiny suggestion from the infamous BBQ video.
+*Since his [[Mario|brother]]'s last name is "Mario", it would mean that his last name is also "Mario". But strangely, in [[SMG4: The Cursed Tapes]], he said that his last name is "Luigi".
+**The reason could be that he actually lied since he take a long pause before saying his last name.
+*In more recent episodes, Luigi uses his GMOD model a lot more consistently, likely because of better facial expressions.
+*He is one of the Top 10 [[Flummies]].
+*As stated in [[Mario Reacts to Bootleg Mario Toys ft. Luigi]], his birthday is February 8, but this might be false due to [[SMG4 CREW]] not being canon to the series.
+**According to that same video, Luigi may have a foot fetish, as he takes a Snapshot of the Feet of a [[Kirby]] bootleg.
+
+==GMOD Models==
+{{Removed Models}}
+*{{GMOD|105290081|<s>Normal</s>}}
+*{{GMOD|2374693880|<s>Enhanced</s>}}
+*{{GMOD|2377540356|HD Enhanced}}
+*{{GMOD|1770948068|<s>N64</s>}}
+*{{GMOD|289583637|<s>Baby</s>}}
+*{{GMOD|2980507339|<s>Heisenberg Persona</s>}}
+*{{GMOD|1737273621|<s>Casino Outfit</s>}} <sup>[https://drive.google.com/file/d/16phy53V91r5XIbwwsGFRp5iBiuXUK-4E/view?usp=sharing <nowiki>[download]</nowiki>]</sup>
+*{{GMOD|362001889|<s>Boo</s>}}
+*{{GMOD|2323474311|<s>Super Mario Bros Super Show</s>}}
+* <s>Skeleton</s>
+*{{GMOD|3266676458|Meat Mallet}}
+*{{GMOD|3054920865|AnEyeArtist's redesign}} ({{GMOD|3059500875|Heist Outfit}})<ref>Used in [[REMASTERED64: Stupid Mario Kart]]</ref>
+
+==References==
+<references />
+===Notes===
+<references group="Note" />
+{{Character Navbox}}
+[[Category:A to Z]]
+[[Category:LGBT Characters]]
+[[Category:Characters]]
+[[Category:Major Characters]]
+[[Category:Humans]]
+[[Category:Heroes]]
+[[Category:Game Characters]]
+[[Category:Movie characters]]
+[[Category:Plumbers]]
+[[Category:Season 1 Debuts]]
+[[Category:YouTubers]]
+[[Category:Redeemed Antagonists]]
+[[Category:Cooking with Bowser and Mario Characters]]
+[[Category:Mushrooms & Morons Characters]]
+[[Category:Luigi's Mansion Characters]]
+[[Category:Teachers]]
+[[Category:Adults]]
+[[Category:Males]]
+[[Category:LGBT Characters]]
+[[Category:Protagonists]]
+[[Category:The Wacky Wario Bros. Characters]]
+[[Category:Paper Mario Characters]]
+[[Category:Ssenmodnar characters]]
+[[Category:Smash Bros. characters]]
+[[Category:Superheroes]]
+[[Category:Nintendo]]
+[[Category:Super Mario 64 Characters]]
+[[Category:Super Mario 64 Bloopers Characters]]
+[[Category:Super Mario Odyssey Characters]]
+[[Category:Incarcerated]]
+[[Category:Classic Characters]]
+[[Category:Main Characters]]
+[[Category:SMG4 Main Cast]]
+[[Category:Rappers]]
+[[Category:LGBT Characters]]
+[[Category:The Waluigi Arc]]
+[[Category:Powerlevel: B]]
+[[Category:Main Protagonists]]
+[[Category:Character voiced by Kevin Lerdwichagul]]
+[[Category:Characters who break the 4th wall]]
+[[Category:Redesigned Characters]]
+[[Category:The Lawsuit Arc]]
+[[Category:Nintendo characters]]
+[[Category:Former Mario Recolors]]
+[[Category:Mario Family]]
+[[Category:Revived Characters]]
+[[Category:Flummies]]
+[[Category:Luigi]]
