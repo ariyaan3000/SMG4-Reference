@@ -1,0 +1,106 @@
+{{Controversial|character|group=False|reason=The character design looks a lot like blackface|Controversy citation=}}{{Not to be confused with|[[SMG1 and SMG2|SMG1]] from the [[Genesis Arc]] and the SM64 machinimist [[SNG1]]}}
+{{Stub}}
+{{Character Infobox
+|name=SMG1<br>[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]] [[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|Some of this character's main traits are elements originating from the Mario franchise|25px]]
+|image= <gallery>
+SMG1 render.png|N64
+SuperMegaGangsta1 render.png|GMOD
+SuperMegaGangsta1SFMRender.png|SFM
+</gallery>
+|imagecaption=
+|first=[[Super Mario 64 Bloopers: S.M.G Club]]
+|fullname=SuperMegaGangsta1
+|alias=??? (before he reveals himself)<br>SMGay1
+|birthday=Unknown
+|age=probably 18 or older, since he's hosting a rave
+|height=5"1
+|weight=probably about the same as all the N64 Characters (expect [[Mario]])
+|status=Legless, but alive
+|occupation=Club Owner
+|friends=[[SMG3]] (probably)
+|enemies=[[SMG4]]<br>[[Mario]]
+|likes=His [[Super Mega Gangsta Club|Club]]
+|dislikes=[[Justin Bieber]]
+|weapons=His Security Team
+}}
+{{Quote2
+|text=SMG1! is the name! doing...umm..bad stuff is my game..
+|saidby=SMG1
+}}
+'''SuperMegaGangsta1''' (also known as '''SMG1''') is the shadowy leader of the [[Super Mega Gangsta Club]], dressed exactly like [[SMG4]] and the other SuperMegaGangstas.
+
+== History ==
+His sole appearance was the [[Super Mario 64 Bloopers|blooper]] ''[[Super Mario 64 Bloopers: S.M.G Club]]'', where he ripped off SMG4's style to make his "evil" club more popular. In the end, [[Mario]] and SMG4 dismembered him after self-destroying the club, and renamed him '''SuperMarioGay1'''.
+
+== Personality ==
+Desperate for attention, he stole [[SMG4|SMG4's]] whole design just to make people go to his club because it looked cool, but overall he's pretty normal, besides him having a self-destruct button for his club.
+
+== Color Code ==
+SMG1 currently looks like [[SMG4]], but with black skin, shoes, and gloves.
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Show Code" data-collapsetext="Hide Code">
+=== Shadowy Figure ===
+<poem>
+8107EC40 0000 
+8107EC42 0000 
+8107EC38 0000 
+8107EC3A 0000 
+8107EC20 0000 
+8107EC22 0000 
+8107EC28 0000 
+8107EC2A 0000 
+8107EC50 0000 
+8107EC52 0000 
+8107EC58 0000 
+8107EC5A 0000 
+8107EC70 0000 
+8107EC72 0000 
+8107EC68 0000 
+8107EC6A 0000 
+8107EC80 0000 
+8107EC82 0000 
+8107EC88 0000 
+8107EC8A 0000 
+8107ECA0 0000 
+8107ECA2 0000 
+8107EC98 0000 
+8107EC9A 0000
+</poem>
+
+=== SMG4's Clothing ===
+<poem> 
+8107EC20 9CB0
+8107EC22 BB00
+8107EC28 9CB0
+8107EC2A BB00
+8107EC40 0000
+8107EC42 BB00
+8107EC38 0000
+8107EC3A BB00
+</poem>
+</div>
+
+== Gallery ==
+<gallery>
+File:GMOD SuperMegaGangsta1.png|Old GMOD
+File:SMG1's OG Appearence.png|SMG1's Original Appearence
+</gallery>
+
+== Trivia ==
+* The song [https://www.youtube.com/watch?v=hgkx0lUufxo%7C ''Blood Sugar'' by ''Pendulum''] appears to be his theme, and he appears to hate songs by [[Justin Bieber]].
+* Some questioned whether the [[SMG1 and SMG2|modern SMG1]] was the same person as this SMG1. However, judging from their personality and lore, they are obviously not related in any way, with the only relation being that they share the same initials.
+* His color code is actually a merge between a "Shadowmario2" CC (aka [[Crazy Toilet Dude|Crazy Toilet Dude's]]) and [[SMG4|SMG4's]].
+
+{{Character Navbox}}
+[[Category:Characters]]
+[[Category:Villains]]
+[[Category:Males]]
+[[Category:Humans]]
+[[Category:Forgotten characters]]
+[[Category:A to Z]]
+[[Category:One time characters]]
+[[Category:Recolored Marios]]
+[[Category:Stubs]]
+[[Category:Season 3 Debuts]]
+[[Category:Antagonists]]
+[[Category:Minor Characters]]
+[[Category:Minor Villains]]
