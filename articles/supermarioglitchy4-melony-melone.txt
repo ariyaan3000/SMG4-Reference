@@ -1,0 +1,395 @@
+{{DISPLAYTITLE:<span style="background:#64f72f;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Melony Melone</span>}}
+{{Controversial|character|reason=Divisive portrayal due to her being viewed as a "[[Axol|repeat]]" of Meggy's [[Desti|characterization]] during the [[The SMG4 Cosmology Lore|Cosmology Lore]] and her [[SMG4: To Become A God|training]] being abandoned after [[SMG4 Movie: REVELATIONS|graduation]], as she reverts back to how she was before her narrative}}
+{{Character Tab 2|Melony|appearances = yes|costumes = yes|relationships = yes|background=#64f72f|History=yes}}
+<choose uncached="">
+<option>{{Quote|text =<font color="green">...That no matter what life throws at you, never give up that fighting spirit. Keep on going, I'm rooting for you.|saidby = Melony|source=[[SMG4: THE 5,000,000 SUB SPECIAL|THE 5,000,000 SUB SPECIAL]] (2021)}}</option>
+<option>{{Quote|text =<font color="green">Sure, we've all made some mistakes, but we always pick ourselves up and continue on. With our dreams, or helping others, or just doing whatever makes us happy. And even when it seems it's the end, nothing is ever really gone. As long as we keep each other's spirits alive. ...No matter what happens or how far apart we are, we'll always have each other.|saidby = Melony's graduation speech|source=[[SMG4 Movie: REVELATIONS|REVELATIONS]] (2022)}}</option>
+<option>{{Quote|text =<font color="green">It took a bit of work... But, I think I made something that [[Axol|he]]... ''We'' would both be happy with! At least, I ...hope so...|saidby=Melony explaining to [[SMG4]] and [[Mario]] her intentions of giving [[Two Piece]] a remake following the original series' failure|source={{cite}}}}</option>
+</choose>
+{{Character Infobox
+|name = [[File:Melony Nameplate.png|175px]]<br>[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]] [[File:Triforce.svg|link=wikipedia:The Legend of Zelda|Some of this character's main traits are elements originating from The Legend of Zelda franchise|25px]]
+[[File:SplatoonSymbol.png|link=wikipedia:Splatoon|Some of this character's main traits are elements originating from the Splatoon franchise|25px]]
+|T1 = Human
+|1st Tab = <gallery>
+File:MelonySMG4Wiki2024.png|Normal
+File:CollageMelonySMG4Wiki2024.png|College Outfit 
+File:FierceMelonySMG4Wiki2024.png|Fierce Deity
+File:Has-anyone-else-noticed-that-melonys-eyes-are-still-red-here-v0-r0qaexlrezsd1.webp|Fierce Deity (weakened state)
+</gallery>
+|T2 = Debut
+|2nd Tab = <gallery> 
+File:Melony (SMG4).png 
+</gallery>
+|first = *''[[SMG4 Christmas 2019: Mario Alone]]''
+*''[[SMG4: Mario's Mask Of Madness]]'' {{note|human form}}
+|last = ''[[SMG4: THE END]]'' {{Note|Cameo and end picture, final appearance}}
+|voice = *[[Wolfychu]]
+*[https://www.youtube.com/c/octolinghacker/videos octolinghacker] <small>(singing voice in [[SMG4: War Of The Fat Italians 2021|2021]])</small>
+*[[WillFromAfar]] text to speech by AcapelaGroup/AcapelaBox<ref>''[[SMG4: WHAT IF...?|WHAT IF...?]] (2021)''</ref>
+*[[Michael Kovach]] <small>(overlapped with Wolfychu while [[Niles]] possessed her)</small>
+|international_voice = Cintia Gallardo <small>(Latin American Spanish)</small><br>
+Makiko Ohmoto <small>(Japanese)</small>
+|inspiration = *[[Meggy Spletzer]] (counterpart)
+*Watermelons
+*VTuber waifus
+|occupation = *Amateur mangaka<ref>''[[SMG4: Mario Goes on Death Row|Mario Goes on Death Row]] (2023)''</ref>
+*Professional hacker<ref>''[[SMG4: Mario VS Youtube|Mario VS Youtube]] (2020)''</ref>
+*Twitch streamer{{cite}}
+*Member of [[SMG4's Gang]]
+*<s>Researcher</s><ref name="mb">''[[SMG4: Mario Babies|Mario Babies]] (2021)''</ref>
+*<s>Soldier</s><ref name="mb"/>
+*<s>Astronaut</s><ref name="mb"/>
+*<s>RMKP officer</s>{{cite}}
+*<s>Member of the [[Anti-Cast]]</s>
+|home = *[[Mushroom City]]{{cite}}
+*<s>[[New Donk City]]</s>
+*<s>An unknown farm</s> <small>(birthplace)</small>
+|birthday=August 19, 2002<ref name=":0" />
+|age = 23 (end of series)<ref name=":0">''[[SMG4: The Watermelon Man|The Watermelon Man]] (2023)''</ref>
+24 (post-series)
+|gender = Female
+|friends = *[[Axol]] '''†''' <small>(lover)</small> <!-- might retire that-->
+*[[Hideo Kojima]] <small>(former co-worker)</small>
+*[[SMG3]]
+*[[JubJub Boopkins]]
+*[[Rob the Scarecrow]]
+*[[Luigi Doll]]
+*[[Belle Fontiere (SMG4)|Belle Fontiere]]
+*[[Whimpu]]
+*[[Hal Monitor]]
+*[[Meggy Spletzer]] <small>(best friend/anti-counterpart)</small>
+*[[SMG4]]
+*[[Mario]]
+*[[Luigi]]
+*[[Bob Bobowski]]
+*[[Fishy Boopkins]]
+*[[Saiko Bichitaru]]
+*[[Tari]]
+*[[Bowser]]
+*[[Shroomy]]
+*[[SMG1 and SMG2]]
+*[[Death]]
+*[[Satan the Devil|Satan]]
+*[[Barack Obama]]
+*[[SMG0]]
+*[[Mr. Puzzles]]
+*[[Toomp]]
+*[[Mr. WPNZ]]
+|family= *[[Watermelon Man]] and [[Watermelon Woman]] <small>(parents)</small><ref name=":0"/><ref>''[[Mario Gets Lost In A Shopping Mall]] (2025)''</ref>
+*<s>[[Axol]]</s> <small>(boyfriend)</small><ref group="Note">In ''[[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]]'', as Axol shows his drawing to Melony, the latter confesses her love for him by saying "I like you too!" and kissing him, thus confirming a couple relationship, lasting a total of 18 seconds. The couple ends then abruplty after Melony slashes Axol by his demand to defeat Zero.</ref>
+|enemies = *[[Niles]] '''†''' <small>(nemesis)</small> <!-- might retire that-->
+*[[Wario]]
+*[[Waluigi]]
+*<s>[[SMG3]]</s>
+*<s>[[SMG4's Gang]]</s> <small>(excluding [[Mario]])</small>
+*[[Nathaniel Bandy]] <small>(streaming rival)</small>
+*The [[Mario Mask]]
+*[[Box Club Leader]] '''†'''
+*[[Funky Kong]] (Ocassionally)
+*[[Happy Mask Salesman]]
+*[[Oneshot Wren]] '''†'''
+*<s>[[Mr. Puzzles]]</s>
+*<s>[[Mr. WPNZ]]</s>
+*<s>[[Toomp]]</s>
+|likes = *Hacking <!-- might retire that-->
+*Anime
+*Manga
+*''[[Two Piece]]''
+*Twitch Streaming
+*Sleeping <small>(as a human)</small>
+*Hooded tops
+*[[Axol]]
+*Sloths
+*Lil' Chonks
+|dislikes = *[[Niles]] <small>(immensely)</small> <!-- might retire that-->
+*Being woken up
+*Watermelon-kun's death
+*Axol's death
+*Eating fruits
+*Scary things online
+*Axol Jr. getting hurt
+*<s>The number "0"</s> <small>(formerly, when she mistook [[SMG0]] as responsible for Axol's death)</small>
+|powers = *Hacking
+*Telekinesis <small>(as a watermelon)</small>
+*Teleportation <small>(as a watermelon)</small>
+*Fierce Deity form
+*Turning back into a watermelon
+|weapons = Fierce Deity Sword <!-- might retire that-->
+|alignment=*Good
+*Bad <small>([[Anti-Cast]], her Fierce Deity form (at the beginning) and when possessed by [[Niles]])</small>
+|goal= <!-- might retire that--> *Save Axol from Niles <small>(failed, forced to kill him to stop Niles)</small>
+*Complete Two Piece for Axol <small>(ongoing)</small>
+*Improve as a fighter <small>(ongoing)</small>
+*Protect her friends <small>(ongoing)</small>
+*Graduate from college <small>(succeeded)</small>
+*To control her deity powers <small>(partially succeeded due to becoming weaker ever since her graduation)</small>
+*Prevent Niles from assimilating SMG0 again <small>(failed)</small>
+*Kill Niles in revenge for Axol's death <small>(succeeded)</small>
+|hobbies=*Hacking <!-- might retire that-->
+*Streaming
+*Sleeping (as a human)
+*Sword fighting <small>(rarely)</small>
+*Spending time with her friends
+*Watching anime
+*Making Manga
+*Obsessively trying to hang onto Axol's memory in a romantic way
+|affiliation=*[[SMG4's Gang]] <!-- might retire that-->
+*<s>RMKP</s>
+|alliance=*[[SMG4's Gang]] <!-- might retire that-->
+*<s>[[Anti-Cast]]</s>
+|signature=[[File:MelonyLogo.png|100px]]
+|fullname = Melony Melone<ref name="lastname">''[[SMG4: LETS MAKE A DEAL|LETS MAKE A DEAL]] (2025)''</ref>
+|death=September 24, 2022<ref>''[[SMG4: NINTENDO HAS CLAIMED THIS VIDEO|[NINTENDO HAS CLAIMED THIS VIDEO] ]](2022)'', when Lawyer Kong submitted the Super DMCA.</ref>
+|resurrected=October 1, 2022<ref>''[[SMG4: Goodbye, SMG4|Goodbye, SMG4]] (2022)'', when Mario submitted the parody contract.</ref>
+|height=Shorter than Saiko, Niles, Axol and SMG0}}
+'''Melony Melone''' (pronounced as "Melony Malone")<ref name="lastname" /> is one of the two tetartagonists (alongside [[Saiko Bichitaru]]) of the [[SMG4 (series)|'''''SMG4''' series'']].
+
+Melony was a minor character in [[Season 9]], a supporting character in [[Season 10]], one of the secondary antagonists of [[The YouTube Arc]], a major protagonist in [[Season 11]], the [[Genesis Arc]] and [[SMG4 Movie: 10 Year Anniversary Special|The SMG4 Movie: 10 Year Anniversary Special]], one of the three main protagonists of [[Season 12]] (alongside [[SMG4]] and [[Saiko Bichitaru]]), the main protagonist of the [[Revelations Arc]] and one of the two main protagonists (alongside [[SMG4]]) of [[SMG4 Movie: REVELATIONS]].
+
+During [[The YouTube Arc]], she joined the [[Anti-Cast]] as [[Meggy Spletzer]]'s doppelganger/counterpart. Melony and the rest of the Anti-Cast was motivated to turn against SMG3 by SMG4's Gang, and after his banishment to the [[Internet Graveyard]], she officially joined the gang before eventually being transformed into a human by the [https://zelda.fandom.com/wiki/Fierce_Deity_Mask Fierce Deity Mask], granting her sentience and unknowingly, the powers of a [[Fierce Deity|god]].
+
+Initially only using small wisps of the godly power inside, after the death of [[Axol]] in ''[[SMG4: War Of The Fat Italians 2021|WOTFI 2021]]'', she sought to become a manga artist like him to finish his series, [[Two Piece]], while also trying to train herself to unlock the power of the mask in order to "protect her friends" due to her being unable to free Axol from "[[Niles|Zero's possession]]" - leading her to attending [[Omnia Academy]] alongside [[Meggy Spletzer]], as she joins the Power Club.
+
+Having met a student named '''Niles''', who offered to train her due to the poor results from her classes, he eventually revealed himself to be the consciousness of '''Eldritch SMG0''' who had been using her to open the [[God Box]] so he could find and reunite with his vessel of power: [[SMG0]]. Despite failing to stop Niles from getting to Zero, she utilized his teachings to access the full power of the Fierce Deity in a battle against him inside of the God Box as it was self-destructing, with Niles' own actions proving his downfall as she used his techniques against him.
+
+After the destruction of the God Box, Melony graduated from Omnia Academy and promised to Axol that she would live to the fullest. She then continues her career as a manga artist and, after a year of completing her first book, transitioned into writing children's literature. Her book being "The Melon and The Axolotl".
+
+==Appearance==
+===Watermelon===
+{{Quote|text = Ugh... how can I not love a person with a good taste in headgear...|saidby = [[Meggy Spletzer]],[[S̶M̶G̶4̶: I Can't Believe It's Not SMG4!]].}}
+Originally, Melony was an inanimate watermelon in [[SMG4: The Melon and The Axolotl]]. It's only when [[Kamek]] came out in her class to animate her for good. It was at this time when she met young [[Axol]]. But the teacher took the young axolotl in his office. But one bully was in his class, young [[Niles]]. So, young Melony go to the adventure while walking in every worlds possible.
+Some years later, Melony's in her watermelon form is with the same [https://splatoonwiki.org/wiki/Studio_Headphones Studio Headphones], [https://splatoonwiki.org/wiki/Pilot_Goggles Pilot Goggles] and the [https://splatoonwiki.org/wiki/Short_Beanie Short Beanie] that [[Meggy Spletzer|Meggy]] wears on top of her head. In its debut appearance, the beanie is orange, but as of [[the YouTube Arc]], it is the same red color as [[Meggy Spletzer|Meggy]]'s. 
+
+Starting from [[SMG4: Mario Gets Into NFTs]], the episode introduces a new, updated melon form, this time swapping out the original headphones, goggles, and beanie with the top strands of her hair in its place. This was likely done to fit Melony's new human appearance. It would also be used in flashbacks for following episodes.  
+
+===Human===
+[[File:College Melony Render.png|thumb|120px|Melony's appearance as a college student.]]
+After the Fierce Deity Mask landed on her, Melony has turned into an anime girl: she wears a black and red watermelon-themed hoodie dress with a thin green zig zag line across the middle and a watermelon on the bottom left, black socks. And she has red eyes, shoulder-length green hair with two thick strands sticking up in the back along with watermelon hair clips on the bangs, and black marks on her cheeks that resemble both watermelon seeds and the red stripes seen on Fierce Deity [[Link]]'s face. She is also much taller, being around past Tari and Belle's height. Also, similar to Saiko and Belle, she also has a more buxom figure compared to Peach, Meggy, or Tari, with a particularly large bust and wide hips, as a testament to her innocent personality.
+
+Her college clothes consist of a black and burgundy-striped t-shirt with a similar hoodie, matching calf length black and burgundy-striped socks, lime green short overalls with a watermelon design on the top right chest, and black Velcro strap trainers.
+
+Also on [[Hobo Bros]], Luke and Kevin explained that Human Melony was supposed to be in [[SMG4: War of the Simps]] in the Waifu Maker Room, where Melony was to fall in the Cauldron that made the Melony we all know today, but it was too late because the model was still in the works. However, if Melony's human form had been made this way, she would not have the powers she currently has.
+
+===Fierce Deity Form===
+[[File:Fierce Deity Melony Render.png|thumb|120px|Melony's Fierce Deity form appearance.]]
+In ''[[SMG4: To Become A God]]'', when trying to unleash her true power, Melony's eyes and hair turn white, her eyebrows become brown, and her hair clips are antique. Her hoodie is turquoise, the torso is steeled like the armor and the design at the bottom left includes a crescent moon, she wears black tights and brown shoes. She also wears a black turtleneck underneath. However, when nearly entering this form, her resembles the Fierce Deity Mask; her eyes turn completely white (causing her to possess no visible pupils or sclera in the process) and her watermelon seed-like marks become the red stripes seen on the mask that she wears. After some training and help from Niles, Melony is finally able to control her [[Fierce Deity]] possessed state, causing her eyes to instead become black with large white pupils. She also retains her college clothes in this form.
+
+As of ''[[Welcome To Puzzle Park]]'', her eyes are shown to be red in her Fierce Deity state instead of white, which editor [[MediExcalibur2012|'''Paul Stylianou''']] confirmed that it was due to her lack of training between the Cosmology Lore and Puzzlevision sagas which lasted about two and a half years, meaning she is no longer able to summon her full power due to becoming physically weaker.
+
+Her eyes can only revert back to white temporarily in her current state due to traumatic rage, in [[Mario Gets Lost In A Shopping Mall]], such as Melony remembering her mother leaving her very early on and given that she has no memory of her actions likely proving this to not be her true power anymore.
+
+==Personality ==
+{{Quote|bgcolor = SMG3|text = She's a bit, uh... seedy, if you know what I mean!|saidby = [[SMG3]], [[SMG4: Mario VS Youtube]]}}
+
+Prior to becoming human, Melony was depicted as being rather vague and mysterious, due to being an motionless and inert watermelon. However, she could still show emotions to a degree, such as blushing when watching [[Two Piece]] with [[Luigi]], or shock after she and the [[Anti-Cast]] witnessed [[Frankie]]'s deletion. She is also vastly intelligent, as she bears a massive talent for hacking, which has helped a lot in the past. During her first scene in [[SMG4: Mario's Mask Of Madness]], [[Axol]] was assuring her that she could be best girl, implying that Melony dreams to be as popular as some of the female members of [[SMG4's Gang]].
+
+In her human form, Melony develops new characteristics; she is now childish and lazy as she is commonly shown sleeping most of the time, referencing her normal and inactive nature from her past life. She has a bad habit on sleeping on anything that she deems "comfortable", including bushes, other watermelons, and sometimes '''people'''. Like her melon form, she is also obedient, responding to any orders that are needed from others.
+
+However, Melony can also be defiant to those who attempt to use force on her; such as when the Happy Mask Salesman attempts to make her give the Fierce Deity Mask back to him, she responds by slapping his hand away while saying "no" to him multiple times. In addition, her massive habit of hacking still remains, as seen when she quickly calls an Uber Eats to help Mario create a massive plate of Spaghetti using the Beeg SMG4 mask to lure a Mario Mask-possessed Meggy.
+
+In [[SMG4: The Melony Felony]], she gets mad at Axol for killing off her favourite character in Axol's "Two Piece", so she briefly stopped being his friend and decided that [[Bob Bobowski|Bob]] would be her best friend instead. Unsurprisingly, she ends up picking a few bad habits from her new friend, such as listening to explicit music and learning swear words, until Axol later apologizes for what he did. In the same episode, she tries to flirt with an inanimate watermelon.
+
+As shown in [[SMG4: Mario has a BBQ but he's not invited/Gallery|SMG4: Mario has a BBQ, but he's not invited]], she gets angry whenever a single fruit is threatened, going as far as chopping Tari's mechanical arm off, which prompted Meggy to engage with her, she is okay with artificial fruit.  In the same episode, she kicked Fishy Boopkins into the fountain after Melony found out that he was going to chop the watermelon.  This may be because of the fact that she is a literal melon.
+
+In [[SMG4: Into the Dark Web]], she can get easily traumatized and freeze up for a period of time when she's scared. However, she can snap out of that frozen state if she sees something that she deems ''wholesome'', for example Axol's Lil' Chonk form.
+
+She has shown to deeply care for Axol in the [[Genesis Arc]].  When the [[SMG4: War Of The Fat Italians 2021|time]] came and she was forced to kill Axol, she accepted being his girlfriend to which then they shared their first and only kiss before Axol allowing himself to be sacrificed to save the universe from [[SMG0]] after Axol thanked her, leaving Melony extremely depressed, having lost her boyfriend and innocence. After Axol's death, Melony studied to become a manga artist and finish Axol's Two Piece series in his memory, knowing that Axol would want everyone to continue living their lives to their fullest.
+
+In addition, Melony is shown to be very protective of Axol, showing mercy to him even though he was still possessed, and can be shown in the 10-Year Anniversary protecting him, however this is before she was aware of Axol having a crush on her. Melony also gets angry after the robotic bed squashed Axol, infuriating her. At the end of Genesis Arc, Melony was forced to sacrifice Axol to remove an otherworldly monstrosity from the SMG4 Simulation,  which contributed to her depression in the process.
+
+She didn't really talk much until [[SMG4: The Final Piece]]. Beforehand, she normally communicated using voice grunting, occasionally including one or two lines of subtitles.
+
+During her first Fierce Deity metamorphosis, she was merciless and brutal, that was because she still couldn't process the death of Axol. She had an urge to destroy everything that has a "0" or the word "Zero".
+
+=== Psychological Development===
+At the beginning of her becoming human, Melony was still extremely lazy, hardly doing anything and rarely saying anything correctly. But over time she became more active and talkative. In addition, the powers of the mask that she wore awoke in her. In the beginning, she had a mental age of approximately five but by the end of the [[SMG4 Movie: REVELATIONS]], she has shown maturity of being her actual age at the time: 19.
+==Powers and Abilities==
+<big>'''Power Level:'''</big>
+* '''A-tier or lower'''<ref>https://www.youtube.com/watch?v=0Uq7btgBeiI</ref> <small>([[Welcome To Puzzle Park]] - [[SMG4: THE END]])</small>
+* '''<s>S-tier</s>''' <small>([[SMG4 Movie: REVELATIONS]]</small> <small>- [[Welcome To Puzzle Park]])</small>
+
+Despite her inherent and extreme laziness, not to mention childish demeanor, Melony is one of the most powerful characters in the [[SMG4 (series)|''SMG4'' series]] and might be the most powerful female character due to possessing the powers of the [[Fierce Deity]] through her mask (though she can be rivaled for this title by [[Peach Toadstool|Princess Peach]] due to Super Mario RPG and [[Super Smash Bros.]]' place in the [[SMG4 (series)|SMG4 series]]). Due to her godly power, she is the only character who can rival [[Niles]] when he becomes '''[[Axol|Eldritch Ax0l]]''' and '''[[SMG0|Eldritch SMG0]]'''.
+
+However, she still seems to be weaker than Niles in his eldritch forms as even she couldn't kill Niles while the [[God Box]] was being destroyed, with him still having enough power, depsite his weakened state, to drag her down to her death and he undoubtably would've succeeded in doing so if it hadn't been for SMG0 throwing himself in the way and forcing Niles to stand down long enough for her to escape.
+
+After [[SMG4 Movie: REVELATIONS|graduating]] from [[Omnia Academy]], Melony has [[MediExcalibur2012|been confirmed]] to have become much weaker due to abandoning her training and becoming lazier over the past three years, visibly signified by her eye color changing from godly white to her normal red.
+
+She no longer desires to become stronger and instead only cares about becoming a mangaka and spends much of her time sleeping at home, making her rusty and weak. This has been shown in multiple instances of her losing to less than physically demanding characters like [[Welcome To Puzzle Park|Mr. Puzzles]] who was able to overpower her god form and [[SMG4: War Of The Fat Italians 2024|brainwashed her into being a slave]].
+*'''[https://powerlisting.fandom.com/wiki/Hacking_Mastery Expert hacking skills]''': According to [[SMG3]] in [[SMG4: Mario VS Youtube]], Melony has expert hacking skills. She was seen hacking into [[YouTube]]'s database, but the camera cuts to her simply sitting on a chair due to being a fruit. After becoming human, she is capable of hacking multiple computers at once as she is able to successfully operate a VPN through the Dark Web.
+*'''[https://powerlisting.fandom.com/wiki/Oxygen_Independence Anaerobic functioning]''': As seen in [[SMG4: War Of The Fat Italians 2021]], Melony can actually breath in space without any sense of oxygen-requirement, as well as talk and eat normally.
+*'''[https://powerlisting.fandom.com/wiki/Transformation?so=search Transformation]''': She can transform into a normal watermelon and back to human form at will, the only drawback is that a part of her hair is still visible and can give away her position.
+*'''[https://powerlisting.fandom.com/wiki/God_Mode Power of the Fierce Deity]''': After intensive training, she managed to tap into the Fierce Deity's true power and causes her to change into a form similar to that of ''Fierce Deity Link'', amplifying her power to an entirely new level. The drawback is that this form requires far more concentration to hold and she can lose consciousness if unfocused or emotionally unstable. After months of extensive training, she has learned to maintain the form naturally and enter it at will. By the events of the '''[[SMG4 Movie: REVELATIONS]]''', Melony has mastered her full power and has complete control of the Fierce Deity. However, following her graduation from Omnia Academy and no longer training, her power has become much weaker than it was before due to her becoming extremely lazy again. Her powers in this form include:
+**'''Superhuman Strength''': As a god, she possesses physical abilities beyond most characters as she is able to destroy military tanks with just a punch and clash with Eldritch SMG0 in a fist fight on almost equal ground. However, due to her immense laziness following the end of the Revelations Arc, she has become much weaker to the point where she can't even escape from Mr. Puzzles' cartoon glove trap dragging her underground.
+** '''Superhuman Speed''': Capable of moving at blinding speeds, Melony can move so fast that she seemingly teleports in the eyes of normal people, as when she first tapped into her godly power. She moved too quickly for anyone to react, including [[Hal Monitor]], [[Chris Gordman]], and [[Swagmaster6969696969|Swagmaster]].
+**'''Superhuman Durability''': Melony is capable of taking continuous wave of physical punishment, as she was repeatedly smashed and thrown around by Eldritch SMG0 during their final confrontation inside the God Box, where she was thrown and smashed into the ground, able to withstand being hit full-on by his punches, able to survive being ingested by him for an extended period and continue to fight with no visible damage. Due to her three years of laziness, she has likely become much less durable and is less capable of taking punishment as she used to.
+**'''Sword Beams''': At full power, Melony can use her blade to make beams that go through the air to slash enemies, even in rapid succession.
+**'''Levitation''': She is able to float in mid-air to fight against Eldritch SMG0 inside of the God Box and also during a basketball game so the others can't reach her.
+**'''Power distribution'''<ref>''[[SMG4: War Of The Fat Italians 2025|War Of The Fat Italians 2025]]''</ref>: Melony has the ability to give extra power to her friends when needed. One example is in WOTFI 2025 where she gives the following to the crew, in addition to extra strength: [[File:War Of The Fat Italians 2025 - The gang powered.png|thumb|400px|The Crew powered]]
+***''Mario & Luigi'': Bros Attack
+***''SMG3'': Sword
+***''Meggy'': Levitation
+***''SMG4'': Lightening
+***''Tari & Boopkins'': Dodge Speed
+***''Bob'': Gold and Movement Speed
+***''Saiko'': Giantness
+
+== Weaknesses ==
+[[File:Melony is officially weaker.png|thumb|Three years of laziness and no training has weakened Melony to the point where even Mr. Puzzles can easily defeat her.]]Despite being a god, Melony has notable weaknesses and following the end of the [[The SMG4 Cosmology Lore|cosmology lore]], Melony has shown to have given up on her training entirely and no longer has the same skills that she did when battling [[Niles]] in his '''Eldritch SMG0''' form. Now focusing solely on her manga and sleeping even more than she used to, has caused Melony's skills to have rusted considerably and her power to decay, to the point where she can't summon the true power of the Fierce Deity anymore:
+*'''Low Endurance:''' Despite having godly physical power due to the Fierce Deity mask, Melony is shown to have low endurance due to being lazy and used to sleeping more than is considered normal. She tends to easily tire out and since her powers require energy to use, they tend to burn through her fast and leave her drained. Although she became used to being in her deity form after training with Niles to neutralize this weakness, she unfortunately suffers from it again due to her having not trained once in the three years following the demise of Niles. Due to this, she likely has even lower endurance than she had before she began training, as she is no longer able to summon the true power of the mask, with ''[[Mario Gets Lost In A Shopping Mall|notable]]'' [[Melony's Mom|exceptions]].
+*'''Lack of Training''': Due to having completely given up on her training three years ago, she has become much weaker and having fallen into a state of atrophy, meaning she can no longer summon the true power of the Fierce Deity that she used to possess back in the [[Revelations Arc]]. As shown in ''[[Welcome To Puzzle Park]]'', after transforming to escape from a cartoon glove, <u>her eyes are have changed from white to red</u> in order to signify her lack of training and extreme laziness has caused her to lose enough power for characters like [[Mr. Puzzles]] to be able to overpower her with no effort and kidnap her along with the rest of the [[SMG4's Gang|SMG4 crew]], where she appeared alongside them as a brainwashed slave once more. Despite her having white eyes in the form's most recent appearance, it was only a temporary power boost granted via traumatic rage of her mother leaving her.
+
+==Criminal Record==
+Nearly most of Melony's crimes were unwilling and/or interfered.
+
+*'''Demonic Rituals''': She committed this crime on two separate occasions, first in [[SMG4: The Bed.|SMG4: The Bed]], while [[Axol]] builds the base of Melony's bed, Melony uses some of the wood boards to forma Pentagram and summons [[Death]]. She then does this again in [[SMG4: War Of The Fat Italians 2021]] competing against Mario on making the strongest password.
+*'''Rampage''': In her Fierce Deity form, she blindly destroyed [[Fresh Spaghetti Tubbie|a Coca-Cola bottling plant]] and a tank without knowing what she was doing or who she was hurting in the process.
+*'''Attacking Authority Figures''': Done unintentionally when she went on an uncontrollable rampage and later intentionally when she knocked back [[Swagmaster6969696969|Swag]] with her powers, though this was somewhat justified due to [[Swagmaster6969696969|Swag]] attempting to attack her friends with a katana.
+*'''Destruction of Property''': Triggered by her past trauma of being abandoned by her mother as an infant, Melony unconsciously triggered her deity form and laid waste to the Costco she was visiting along with Mario, Bob and Meggy, destroying many of their beds, setting fires and causing parts of the ceiling to collapse.
+
+==Trivia==
+*In ''[[SMG4: The Watermelon Man]]'', Melony's birthday is revealed to be August 19, 2002 which makes her around a month younger than Meggy, whose birthday is July 16, 2002. It's fitting as Meggy debuted first.
+*Despite originating as part of the [[Anti-Cast]], Melony became the eighth member to be added to the modern version of [[SMG4's Gang]], following [[Fishy Boopkins]], [[Bob Bobowski]], [[Meggy Spletzer]], [[Shroomy]], [[Saiko Bichitaru]], [[Tari]], and [[Axol]].
+**She is also the fourth female member to be added to the gang, following Meggy, Saiko, and Tari.
+* Melony is the third original character introduced in 2019, after [[Axol]] and [[Greg The Alien]].
+**Ironically, Melony is the only character introduced in 2019 to have not died during an arc, with [[Greg The Alien]] dying in [[The YouTube Arc]], and [[Axol]] dying in The [[Genesis Arc]].
+*It is also the second food item to be made into a character, after [[Eduardo]].
+*Her name comes from "Melon" and the name "Melanie". Her surname comes from "Melon" and "Malone".
+*Before her official name was revealed in [[SMG4: Mario VS Youtube|SMG4: Mario VS YouTube]], she was nicknamed "Melly" by fans.
+**[[Luke Lerdwichagul]] did refer to her as "Melly" in a [[Hobo Theatre]] video.
+**"Melly" was possibly meant to parody to Meggy's name.
+***It's unknown if it remains her nickname after her real name reveal. 
+*In [[SMG4: Food Wars]], a watermelon is seen with the main cast and anti-cast at the food party. However, it is not the same watermelon as Melony due to it not having its signature gear and it's stripe patterns are slightly different from Melony.
+*In [[SMG4: War of the Simps]], Melony was found to be [[Nathaniel Bandy]]'s streaming rival. 
+**This possibly foreshadowed her human transformation, especially because of the plot being about anime girls, considering how she's very anime-like in her human form.
+**It also implies that her voice was from VTubers, primarily Inugami Korone.
+**She was also originally intended to have her human form debut in this episode, but was delayed to the next episode due to her model being incomplete at the time.
+*Despite being initially inanimate and seemingly genderless as a watermelon, Melony went by female pronouns in [[SMG4: War of the Simps]].
+*Initially, she was the first female character to not usually speak in subtitles until she started speaking more frequently as of [[SMG4: The Final Piece]].   
+**That was because Melony was mentally a child in the beginning, but over time she became more and more of an adult inside.
+* Melony is the third character to get a permanent appearance change, after [[Meggy Spletzer|Meggy]] and [[Axol]].
+**She is also the second character to have a human change, with the first being [[Meggy Spletzer|Meggy]].
+*As of [[SMG4: The Melony Felony]], her full voice lines are done by ''WolfyChu'', a popular Youtuber who coincidentally did Apple-Chan in Axol's "Two Piece".
+**Before Wolfychu became her voice actor, fans jokingly stated that she should be voiced by ''Vannamelon'', a popular YouTuber whose name and persona appearance (including color schemes) are reminiscent and reference to the watermelon fruit.
+***Not to mention they're very similar to each other. Aside from having watermelon-esque elements and color schemes to their designs, they have an overall anime-like appearance, and they also share a love for anime.
+***On May 13, 2021, Vannamelon posted two tweets on Twitter about Melony, officially discovering her. [https://twitter.com/Vannamelons/status/1392901202644398081 One] about her asking who Melony is (by referring to her as a "melon person"), and the [https://twitter.com/Vannamelons/status/1392919955255951361 other] of her demanding help on finding her, as she just "wants to talk". SMG4 surprisingly tweeted a [https://twitter.com/smg4official/status/1392984312367120385 reply] with a GIF of Melony raising both her eyebrows up and down in a smug manner.
+***The next day on May 14, Vannamelon retweeted SMG4's reply with a [https://twitter.com/Vannamelons/status/1393340330154496000 video] clip of her saying hi to Melony, showing off a picture she drew of a melon, and asking if they could talk about melons.
+***On January 25, 2023, Vannamelon [https://twitter.com/Vannamelons/status/1618051852154867712 quote retweeted] saying she “had enough of this” and saying that a new video is coming soon. The day after, she posted the [https://www.youtube.com/watch?v=v3U-OIWs--k video] where she learns more about who Melony is through looking at her page on the SMG4 wiki to reacting to clips of her moments on SMG4, having mixed emotions from getting surprised, very interested and a tad bit jealous about Melony. During near the start of the video, Vanna mistakenly thought SMG4 deleted the Melony gif on purpose to troll her (but the real reason was because it was actually deleted during the [[SMG4's Twitter & Discord Hacker Incident|SMG4 Twitter & Discord Hacking Incident]]). Throughout the videos, she watched some of the Melony clips out of context while seemed very confused, implying she possibly new to the series (calling [[Axol]] a “talking [https://www.dreamworks.com/how-to-train-your-dragon/explore/toothless Toothless]”) or hasn't watched it in a long time.
+***On January 27, 2023, a day later, SMG4 [https://twitter.com/smg4official/status/1618811340113727488?cxt=HHwWgMDS3ciVlvcsAAAA replied with a message from Melony].
+***On February 3, 2023, Vanna replied to the message through a [https://youtu.be/_C_NPJSR80o video], the letter/message she got from the reply was narrated by Melony's voice actor herself, [[Wolfychu]]. After seeing the reply from Melony, Vanna still thinks she's suspicious, saying she's “way too cute” and analyzing Melony's response.<gallery>
+File:LostMelonyGif.jpeg|Screenshot of what the now deleted Smug Melony GIF looked like.
+File:MelonyRespondsToVannamelon.png|Melony's response to Vanna's video.
+</gallery>
+***On May 10, 2025, Vanna posted a [https://x.com/Vannamelons/status/1921319643303584080 tweet] excitedly asking "Did I seriously show up in SMG4's newest video?". The video being "[[SMG4: LETS MAKE A DEAL|LET'S MAKE A DEAL]]". In it, she makes a cameo as an MLP (My little pony) humanoid styled model.
+***On May 13, 2025, she posted a [https://youtu.be/Of9VNx8hIjI?feature=shared video] of her reaction to the video, as well as a [https://x.com/Vannamelons/status/1922383079173222761 tweet] with a link to her reaction video. This was released 4 years after first discovering Melony.
+***On Oct. 4, 2025, she reacted to a fan made animated video of them meeting each other.
+***On Sept. 6, 2026, a new video was posted of them actually meeting each other by video chat face to face. They try to see who's the "melon queen".
+
+*During the [[CHOOSE WOTFI'S FATE! - THE MISSION PREP LIVESTREAM|WOTFI 2023 Mission Plan Livestream]], Melony was mentioned during the Mission 2 Voting Poll. SMG3 wanted to see if he and SMG4 had any contact with her and see if she can help them, then SMG4 went to check with her, but she couldn't because she was playing Uno with her pet axolotl, with SMG3 being annoyed and saying sarcastically why he would want to interrupt such important activities. (This happened with nearly an hour and 23 minutes left in the voting for Mission 2.)
+*When Melony was transformed into an anime-like human girl, [[Mario]] complains that she is another "anime thot", a reference to how there are already [[Meggy Spletzer|four]] [[Saiko Bichitaru|other]] [[Tari|original]] [[Belle Fontiere (SMG4)|characters]] that are all anime-esque females.
+*As a human, Melony serves as a foil to Meggy in many ways, just like [[Toad]]. Meggy is energetic and is extremely active, while Melony is lazy and into technology. While Meggy is virtually allergic to anime, Melony outright enjoys any form of anime (even if it's low quality like ''Two Piece'' by Axol). 
+**Their transformations also oppose each other as well. While Meggy's transformation was caused by a traumatic event, took around a year to get used to, and was treated as a big moment story-wise, Melony's transformation was caused by the usual SMG4 humor, with Melony herself not caring about the change at all and did nothing until the story comes to her and was treated casually story-wise. Also, it took Meggy around a year to fully heal after Desti's death, while it seems that Melony was able to bounce back after Axol died in a few days.
+*Melony is the youngest police officer in the Mushroom Kingdom, at only two years old.
+*According to the [[Hobo Bros]] video "Reacting To Melony Memes", Melony's human form was supposed to make its debut in [[SMG4: War of the Simps]] by being one of the girls created by the waifu making machine. However, the model wasn't yet finished so they had Melony appear in a cameo in the episode. If it was finished, she will be had a different origin of her human form.
+**This further evidences her transformation being permanent, since the Waifu machine would probably not turn her back to her watermelon form.
+*Much like [[Steve]], Melony did not speak in full sentences nor with subtitle lines until [[SMG4: The Melony Felony]].
+*Unlike most of the other recent original characters, Melony has a colored mouth (although it's less noticeable), while others like [[Meggy Spletzer]] and [[Whimpu]] have their mouths the same color as their skin.
+*Melony is one of the [[Anti-Cast]] members still seen hanging around with [[SMG4's Gang]], the other member being Whimpu. 
+**As of September 28, 2021, Melony has been confirmed to officially be a member of SMG4's Gang, according to the channel banner on SMG4's channel, making her the first member of the Anti-Cast to fully convert to a member of SMG4's Gang, the second being [[SMG3]].
+*A replica of her melon form appears as a cameo in [[SUNSET PARADISE - EP 2: The Silence of the Yams]].
+* In [[SMG4: Into the Dark Web]] her mental capacity is revealed to be that of a five-year-old, meaning that she is still pure and can be traumatized by anything in the [[Dark Web]].
+*She has the second most number of appearances out of the rest of the Anti-Cast at 24 appearances as of [[SMG4: Mario's Internet Safety]], just behind the [[Luigi Dolls]] she had more than surpassed that by now.
+*Speech bubbles are not often used in Melony, as Melony is mostly spoken of [[Wolfychu]]. 
+**However, in [[SMG4: The Final Piece]] shows speech bubbles for Melony more often than before, showing that she can speak full sentences.
+*Melony was ranked by Luke & James as the 6th place "S-tier" character in the "SMG4 Character Powerlevels" listing (behind [[Niles|Eldritch SMG0]], [[Joe Boopkins]], [[Sans]], [[Wizard Rock]], and [[Steve]]).
+* After the events of [[SMG4: War Of The Fat Italians 2021]], it was confirmed she had PTSD over losing Axol in [[SMG4: Mario has a BBQ but he's not invited]].
+*Since Melony is [[Meggy Spletzer|Meggy's]] doppelgänger/counterpart, it is ironic that she lost someone she loved as well.
+**[[Meggy Spletzer|Meggy]] lost [[Desti]] and Melony lost [[Axol]], her true love.
+*In [[SMG4: Mario has a BBQ but he's not invited]], she clearly showed that she is partly an anti-vegetarian due to being a sentient watermelon herself. This seems to just apply to fruit though.
+*After the release of [[SMG4: Mario has a BBQ but he's not invited]], a banner identical to the [[The YouTube Arc|YouTube Arc's]] channel banners was put up except with Melony added to it, cementing her as a "main cast" character.
+*In her normal human form, Melony only wears socks on her feet, but in her Fierce Deity form and her college outfit, she actually wears shoes.
+*[[I Put Mario In Danger For Views]] marks the only time she wears a fanmade outfit. 
+*She's one of the few characters who can transform, other ones include [[Serial Designation N|N]], [[Shroomy]] and [[Waluigi]]. Mario can also transform using meme energy.
+*She's the only member of the main cast (besides [[SMG4]]) to have canon magical powers. However, this may be debatable due to [[SMG1 and SMG2|SMG1]] saying that an [[avatar]] ('''Mario''') possesses extraordinary abilities.
+*Even after no longer being Meggy's opposite on the Anti-Cast, they share similarities in their character arcs:
+**They both turned into humans.
+**They both lost a close friend.
+**They both try to get over their losses by spreading chaos.
+**They both accept their losses in their own movies.
+***The difference is that, while Meggy's arc continued into a lack of purpose and [[Sunset Paradise]], Melony's arc concluded with the Revelations movie.
+*Despite being the main protagonist of Season 12, the role of main protagonist seems to have shifted back to Mario, likely due to:
+**A sudden drop in appearances, due to not being seen as important for any form of plot after the Revelations Arc.
+** The introduction of another anime-themed character, [[Kaizo Koorumaniru]].
+**The episodes having many controversies which led her appearances to decrease ([[SMG4: DO NOT ENTER]] and [[SMG4: All I Want For Christmas Is Mario To FREAKIN BEHAVE]]).
+**[[Peach Toadstool]], [[Meggy Spletzer]], [[Bowsette]] and [[Princess Daisy|other]] [[Yoshi|Nintendo]] [[Bowser|characters]] appearances increasing in this season through [[The Lawsuit Arc]], and with most only appearing in the [[Mario Does Things]] videos.
+**The episodes focusing more on Mario than the other characters.
+**So far, her appearances also decreased in Season 13 and 14, becoming a minor/supporting character and being replaced by other SMG4 characters.
+**Due to no other antagonists afterwards being as dangerous as Niles, there would be no need for her overpowered god form, thus making her obsolete to the narrative and would instead make Lawyer Kong, the Demonic Goop, Oneshot Wren, Marty and especially Mr. Puzzles completely irrelevant since she could easily deal with them in an instant, hints why her power started becoming more stale when confronting then as time went on.
+*In [[SMG4 Movie: REVELATIONS]], Melony believed she had no biological parents as she was sprouted as a plant on a farm.
+**However, this is later proven false in both [[SMG4: The Watermelon Man]], where her father debuts in time for her 21st birthday and in ''[[Mario Gets Lost In A Shopping Mall/Gallery]]'', where her mother is also revealed during a flashback where she was revealed to have left Melony and her father at a young age. This contradicts her statement in the Revelations movie, due to her clearly having always known who her parents were. This is likely a retcon.
+* It is unknown if she keep in touch with her mother. 
+** Her human green hair color also seems to come from her mother as well.
+* Her green hair could be possible reference to the character Saria from Zelda games. It could be a reference to Farore too.
+* ''[[SMG4: LETS MAKE A DEAL|LETS MAKE A DEAL]] (2025)'' marks the day where her surname is revealed. [[starteas]] gave her the last name "Melone" as he didn't know if she already had one. It is supposed to be pronounced "Malone", like "{{W|Post Malone}}".<ref>[[File:Melony's full name.png|500px]]</ref>
+* Melony was first in the YouTube arc as [[Meggy Spletzer|Meggy]]'s counterpart.
+* Melony is one of the only two members in SMG4's Gang to NOT have guest starred with Mario in an [[SMG4 CREW]] episode, the other being Saiko.
+
+==GMOD models==
+{{Removed Models}}
+*Melon
+**{{GMOD|2205900183|Pre-human transformation}}
+**{{GMOD|3098494183|Post-human transformation}}
+*Human
+**{{GMOD|2305156048|Original}}
+**{{GMOD|2352929751|Mr the Wizard's Updated Version}}<ref>Used from [[SMG4: DO NOT ENTER]] until [[Mario Does Pranks 2]]</ref>
+**{{GMOD|3009280543|AnEyeArtist's Updated Version}}<ref>Used from [[Mario Does Pranks 2]] through present, College outfit is also built in</ref>
+**{{GMOD|2796721208|College}}
+**{{GMOD|2774386093|Eldritch}}
+**{{GMOD|2966677651|Manga Outfit}}<ref>Used in [[SMG4 does a lil funny challenge]]</ref>
+**Fierce Deity
+***{{GMOD|2796721354|Body}}
+***{{GMOD|470332720|Sword}}
+
+== Notes & References ==
+=== Notes ===
+<references group="Note" />
+=== References ===
+{{Reflist}}
+==Navigation==
+{{Character Navbox}}
+{{Object Navigation}}
+[[Category:Inanimate Objects]]
+[[Category:Objects]]
+[[Category:Season 9 Debuts]]
+[[Category:SMG3's Forces]]
+[[Category:Food]]
+[[Category:Object characters]]
+[[Category:Redeemed Antagonists]]
+[[Category:Protagonists]]
+[[Category:Heroes]]
+[[Category:Police Officers]]
+[[Category:Modern Characters]]
+[[Category:Females]]
+[[Category:Anime Characters]]
+[[Category:Major Characters]]
+[[Category:SMG4 Main Cast]]
+[[Category:Cooking with Bowser and Mario]]
+[[Category:The YouTube Arc]]
+[[Category:Genesis Arc]]
+[[Category:Revelations Arc]]
+[[Category:Antagonists]]
+[[Category:Adults]]
+[[Category:Original Characters]]
+[[Category:Items]]
+[[Category:Main Protagonists]]
+[[Category:Possessed/Brainwashed]]
+[[Category:Humans]]
+[[Category:Redesigned Characters]]
+[[Category:Non-Nintendo]]
+[[Category:Revived Characters]]
+[[Category:Glitch Productions Characters]]
+[[Category:Gods]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Fruits]]
+[[Category:Objects with life]]
+[[Category:Melone Family]]
+[[Category:Ssenmodnar characters]]
