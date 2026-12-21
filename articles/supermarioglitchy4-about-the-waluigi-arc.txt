@@ -1,0 +1,23 @@
+{{Stub}}
+{{Blooper_Infobox
+|image=About The Waluigi Arc
+|airdate=November 18, 2020
+|series=[[Hobo Bros]]
+|viewers=40K+
+|director=unknown
+|overall=1418
+|previous=[[How Well does SMG4 know Nintendo?]]
+|next=[[The SMG4 episode that is most precious to us]]
+}}
+{{Video Page Intro/Side Series/Hobo Bros
+|season number = 
+|no = one thousand four hundred and eighteenth
+|new = no
+|air date = November 18, 2020
+|no2 = 
+|channel name = Hobo Bros
+}}
+{{Hobo Bros Nav}}
+[[Category:Reaction]]
+[[Category:Glitch Productions Extras]]
+[[Category:Hobo Bros Episodes]]
