@@ -1,0 +1,73 @@
+{{Unofficial Name}}{{Character Tab|background=-webkit-linear-gradient(#d4c9b2,black)|History=yes}}
+{{Character Infobox
+|name=Box Club Leader<br>[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]] [[File:Placeholder Icon.svg|link=wikipedia:Star Wars|Some of this character's main traits are elements originating from the Star Wars franchise|25px]]
+|image=Leader Paraguana Render.png
+|imagecaption=
+|first=[[SMG4: Mario Goes To College]]
+|last=[[SMG4 Movie: REVELATIONS]] {{Note|death}}<br>[[SMG4: Mario's Tunnel Of Doom]] {{Note|indirectly mentioned}}
+|voice= [[MediExcalibur2012|Paul Stylianou]]
+|inspiration=The Analyst from ''{{W|The Matrix Resurrections}}'' (role)
+|fullname=Unknown
+|alias=Leader<br>Idiot ([[Niles]] in Melony's body in [[SMG4 Movie: REVELATIONS]])
+|birthday=
+|death=April 2, 2022
+|nationality=
+|affiliation = 
+|status=Deceased
+|age= Unknown (Teen possibly)
+|occupation=Leader of Box Club
+|alignment= Neutral (intially)<br>Bad (currently)
+|alliance=
+|goal=Summon the God Box (succeed but failed to control it)
+|home=
+|family=
+|pets=
+|friends=[[Mario]] (formerly)<br>[[Box Club]]<br>[[Melony]] (vessel)<br>[[Fierce Deity]] (helping Leader)<br>[[Niles]] (acquaintance)
+|minions= [[Heavy Weapons Guy|Jerry]]<br>[[Koopa Troopa]]s<br>[[Goomba]]s<br>[[Boo]]s<br>[[Mario]] (formerly)<br>[[Meggy Spletzer]] (temporarily)<br>[[Melony]] (unwillingly)<br>[[Luigi]] (temporarily)<br>[[Bob Bobowski]] (temporarily)<br>[[Fishy Boopkins]] (temporarily)<br>[[Super Meme Guardians]] (unwillingly)
+|enemies=[[Mario]]<br>[[Meggy Spletzer]]<br>[[Luigi]]<br>[[Bob Bobowski]]<br>[[Fishy Boopkins]]<br>[[Saiko Bichitaru]]<br>[[Tari]]<br>[[Melony]]<br>[[SMG1 and SMG2]]<br>[[SMG3]]<br>[[SMG4]]<br>[[Hal Monitor]]
+|likes=Boxes<br>[[God Box|The God Box]]
+|dislikes=Club closure<br>Boxes being insulted
+|powers= 
+|weapons=
+|fate= Exploded after jumping into the God Box and overloading with power
+|quote=
+|signature= 
+|international_voice=Gerardo Reyero (Latin spanish)|gender=Male}}{{Quote|text=UNLIMITED POWERRRRR!!|saidby=The Box Club Leader's constant catchphrase on what his goal is}}
+
+The '''Box Club Leader''' was a recurring antagonist in the [[SMG4 (series)|SMG4 series]], serving as one of the two secondary antagonists (alongside [[Shigeru Miyamoto]]) of [[Season 12]] and the secondary antagonist of the [[Revelations Arc]]. He made his debut in [[SMG4: Mario Goes To College|Mario Goes To College]]. 
+
+The Box Club Leader was a mysterious man who wore black robes and a cardboard box on his head. He leads [[Box Club|the box club]] that worships the mysterious "[[God Box]]". He was killed in [[SMG4 Movie: REVELATIONS|REVELATIONS]] when the [[God Box]] gave him too much power, which blew him up.
+
+== Appearance==
+Box Club Leader sports a long black robe and a box with a smiley face scribbled onto it. His real face is never shown.
+==Criminal record == 
+*'''Kidnapping:''' He kidnapped most of the collage students with the help of [[Mario]] in [[SMG4: Mario and The God Box|SMG4: Mario and The God Bo]]<nowiki/>[[SMG4: Mario and The God Box|x]] and he kidnapped [[Melony]] in [[SMG4: Absolute Betrayal]].
+*'''Demonic Rituals:''' He did this crime when trying to summon the [[God Box]] in [[SMG4: Mario and The God Box]] and in [[SMG4: Absolute Betrayal]].
+==Trivia == 
+*Although his role was uncredited, the Box Club Leader is voiced by [[MediExcalibur2012]], who also voiced [[SMG1 and SMG2|SMG1]].
+*The boxes and the box faces are original models and textures.
+**Despite this, the model for the Box Club Leader is actually just Emperor Palpatine's Player Model from Star Wars.
+** Interestingly, in [[SMG4 Movie: REVELATIONS]], the Box Club Leader said "Unlimited Power!" before diving into the God Box, which is a quote made by Palpatine in [https://en.wikipedia.org/wiki/Star_Wars:_Episode_III_%E2%80%93_Revenge_of_the_Sith Star Wars: Episode III ''–'' Revenge of the Sith] while shocking Mace Windu to death.
+*Interestingly, the logo of the Box Club features an "o" in the center. It was widely theorized that they worshiped [[SMG0|Ze]][[Niles|ro]]. However, in [[SMG4: Mario and The God Box]], it is shown that the God Box is what the god they worship is called. He believes that the God Box will grant unlimited power, while [[SMG1 and SMG2|SMG1 & SMG2]] believe it to be dangerous. In the end, the God Box did grant him immense power, but his body could not handle the power and he died.
+*This is the second character to have Mario enemies in their group in their own uniforms to specify them out, the first being [[Francis]] and the [[Anime Cartel]]. However unlike Francis, the Box Club Leader ultimately achieved his goal, which ironically killed him.
+** He also is the second character to be introduced as a neutral-friendly character to the SMG4 Gang only to betray them later on for his own goals.
+*Box Club Leader's death seems to be based on Kai's death from the 2016 animated film Kung Fu Panda 3 after he exploded in the same way (Leader thanks to the power of the box god and Kai thanks to Po's chi)
+*He is the eighth character whose death was taken seriously, after [[Clone Mario]], [[Desti]], [[Francis]], [[Greg The Alien]], [[Spudnick]], [[Auri Bori]] and [[Axol]]. Despite this, his death was quickly and coldly dismissed by Niles.
+*The Box Club Leader and [[Francis]] are the only dead arc villains to not appear in THE END picture.
+** This could show that they are the most hated villains in the community.
+
+==GMOD models==
+https://steamcommunity.com/sharedfiles/filedetails/?id=2872688575<nowiki/>{{Character Navbox}}
+[[Category:Season 11 Debuts]]
+[[Category:Males]]
+[[Category:Unnamed Characters]]
+[[Category:Non-Nintendo]]
+[[Category:Original Characters]]
+[[Category:Recurring Characters]]
+[[Category:Villains]]
+[[Category:Antagonists]]
+[[Category:Traitors]]
+[[Category:Arc-based characters]]
+[[Category:Deceased Characters]]
+[[Category:Retired characters]]
+[[Category:Revelations Arc]]
