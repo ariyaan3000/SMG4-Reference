@@ -1,0 +1,354 @@
+{{Controversial|character|reason=His actions forced [[Melony]] to sacrifice [[Axol]]'s life in order to prevent [[Super Mario 64|their universe]] from being overriden by his [[Perfect Mage|new one]], as well as the one responsible for the deaths of many such as [[Fred]], [[Spudnick]] and [[Axol]]|Controversy citation=https://www.reddit.com/r/SMG4/comments/u9nulo/smg0_is_not_the_bad_guy/}}
+{{Character Tab 2|Niles|background=-webkit-linear-gradient(red, purple)|relationships=yes|History=yes}}
+<!-- "REVELATIONS" clearly shows Niles was created with his fake fringe form as his main form and not the form that he exposed himself to Melony as. It is likely that was intended to misguide viewers. -->
+
+{{Character_Infobox
+|name = [[File:Nilesfont.png|center|128px]][[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]]
+|T1 = True self
+|1st Tab = <gallery>
+File:Niles Blender Render.png|SFM
+File:NilesBaseForm.png|GMOD
+</gallery>
+|T2 = Virus
+|2nd Tab = <gallery>
+File:ZeroNiles.png
+</gallery>
+|T3 = Eldritch SMG0
+|3rd Tab = <gallery>
+File:SMG0-Niles Fusion.png|SFM
+File:Fake Zero.webp|GMOD
+</gallery>
+|T4 = Eldritch Ax0l
+|4th Tab = <gallery>
+File:Ax0l Phase 1 Blender Render.png|Phase 1
+File:Ax0l Phase 2 Blender Render.png|Phase 2
+File:Ax0l Phase 3 Blender Render.png|Phase 3
+</gallery>
+|T5 = Eldritch Mel0ny
+|5th Tab = <gallery>
+File:Eldritch Mel0ny.jpg
+</gallery>
+|T6=Eye of Zero
+|6th Tab=<gallery>
+Eye Of Zero Render.png
+</gallery>
+|T7=Hands of Zero
+|7th Tab=<gallery>
+SMG0Hand.png
+</gallery>
+|T8=Essence
+|8th Tab=<gallery>
+Zero Essence.webp
+</gallery>
+|first=*''[[SMG4 Movie: 10 Year Anniversary Special]]'' {{note|as Eldritch SMG0}}
+*''[[SMG4: Mario Suffers Infinite Detention]]'' {{note|true form; unnamed}}
+*''[[SMG4: Mario's Bus Trip]]'' {{note|name revealed}}
+|last=*''[[SMG4: War Of The Fat Italians 2025]]'' {{Note|Physical, as Ax0l}}
+*''[[SMG4: The Melon and The Axolotl]]'' {{note|Represented in book}}
+*[[SMG4: THE END]] {{note|End photo}}
+|voice=*[[Michael Kovach]]
+*[[Luke Lerdwichagul]] <small>(as Eldritch SMG0)''</small>
+*[[Kevin Lerdwichagul]] <small>(as Eldritch Ax0l; speaking voice)</small> 
+*Matthew Guerra <small>(as Eldritch Ax0l; singing voice, War of the Fat Italians 2021)</small>
+*[[Wolfychu]] <small>(possessing Melony)</small>
+*Phil Mendoza <small>(as Eldritch Ax0l; singing voice, War of the Fat Italians 2025)</small>
+|fullname=Niles
+|alias=*Guy <small>(before identified)</small>
+*Bully <small>(before identified)</small>
+*SMG0 <small>(falsely)</small>
+*Zero <small>(falsely)</small>
+*Eldritch SMG0 <small>(assimilating [[SMG0]])</small>
+*Eldritch Ax0l <small>(assimilating [[Axol]])</small>
+*Fake Zero
+*The Darkness
+|alignment=*Neutral <small>(original and upon defeat)</small>
+*Evil <small>(corrupted by the [[God Box]])</small>
+|alliance=
+|occupation=*Artificial Meme Guardian
+*Virus <small>(when assimilating [[SMG0]] and [[Axol]])</small>
+|friends=* [[SMG0]] <b>†</b> <small>(best friend)</small>
+* [[Fred]] <b>†</b>
+*[[Mr. WPNZ]]
+*[[Funky Kong]]
+*[[Waluigi]]
+*[[Francis]] <b>†</b>
+*[[Marty]]
+|enemies=* [[Melony]] <small>(nemesis and attempted victim)</small>
+* [[SMG1 and SMG2]] <small>(attempted victims and indirect killers)</small>
+* [[SMG3]] <small>(archenemy and attempted victim)</small>
+* [[SMG4]] <small>(attempted victim)</small>
+*[[Mario]]
+* [[SMG4's Gang]]
+*[[Mr. Puzzles]]
+*[[Karen Katphish]]
+|dislikes=*[[SMG1 and SMG2|SMG1]]
+*[[SMG1 and SMG2|SMG2]]
+*[[SMG3]]
+*[[SMG4]]
+*The [[Guardian Pods]]' antivirus
+*Failing to create [[Niles' Perfect Universe|the perfect universe]]
+*[[Melony]] <small>(especially)</small>
+|goal='''True form:'''
+*Trick Melony into becoming more powerful so he can use her and get inside the [[God Box]] <small>(succeeded)</small>
+*Reassimilate SMG0 <small>(succeeded)</small>
+*Create the "perfect universe" <small>(failed)</small>
+
+'''Eldritch forms:'''
+*Convert [[Spudnick]] into his new [[Avatar|avatar]] <small>(failed)</small>
+*Convert [[Mario]] into his new [[Avatar|avatar]] <small>(failed)</small>
+*Kill [[SMG1 and SMG2|SMG1]], [[SMG1 and SMG2|SMG2]], [[SMG3]] and [[SMG4]] <small>(failed)</small>
+*Kill Melony <small>(failed)</small>
+|quote= *"SUCKERRRRRRRS!!!"
+*"WITNESS"
+*"PATHETIC"
+|birthday=Sometime before 2006|age=Younger than [[SMG0]], but older than [[SMG1 and SMG2|1]], [[SMG1 and SMG2|2]], [[SMG3|3]] and [[SMG4|4]]|family=* [[God Box]] <small>(creator)</small>
+* [[SMG0]] <small>(positive counterpart)</small>
+* [[Fred]] <small>(avatar)</small>|minions=* SMG0 <small>(first host)</small>
+* Axol <small>(second host)</small>
+* Melony <small>(third host)</small>
+* [[Mari0]] <b>†</b>
+* [[Box Club Leader]] <b>†</b>
+|powers=
+*Anti-meme energy
+*Spell casting
+*Dimensional creation
+*Assimilation
+*Mind control
+|signature=[[File:Slashed Zero.jpg|100px]]|fate=''Chose to perish after being reasoned with by [[SMG0]]''|death=April 2nd, 2022|likes=* [[SMG0]]
+* [[Fred]]
+* Attempting to kill his successors
+* Creating the perfect universe
+|affiliation=*The [[God Box]]
+*<s>[[SMG0's Universe|Mage]]</s>|home=<s>[[SMG0's Universe|Mage]]</s>|pets=The Memes|height=Shorter than [[SMG0]] but taller than [[Melony]] and [[Axol]]|status=<b>Deceased</b>|nicknames=*Buddy <small>(by [[SMG0]])</small>
+*Virus <small>(by [[SMG1 and SMG2|SMG1]])</small>
+*The Apocalypse <small>(by [[SMG1 and SMG2|SMG2]])</small>|weapons=<s>[[SMG0's Guardian Pod]]</s>|hobbies=Hanging out with [[SMG0|SMG0]] and [[Fred|Fred]]
+Becoming an eldritch virus to create the “perfect” universe (Corrupted)|inspiration=Negative counterparts|victims=* [[Fred]] <small>(accidentally)</small>
+* [[Spudnick]] <small>(accidentally)</small>
+* [[Axol]] <small>(indirectly)</small>|nationality=Mage|caption=Test|international_voice='''Latin Spanish:'''
+*Alan Fernando Velásquez
+*Moises iván mora <small>(As Eldritch SMG0)</small>
+*Alejandro Orozco <small>(Eldritch Ax0l)</small>
+*Carla castañeda <small>(Possessing Melony)</small>
+|gender=Male}}
+{{Quote|text={{Color|I am not a FAILURE!!|purple}} {{Color-Link-Piped|SMG0|purple|WE}} {{color|are the REAL|purple}} {{Color-Link-Piped|Super Meme Guardians|purple| Meme Guardians}}{{color|! We are so close to creating the|purple}} {{Color-Link-Piped|Niles' Perfect Universe|purple|PERFECT universe!}} {{color|The power of the|purple}} {{Color-Link-Piped|God Box|purple|God Box...}} {{color|IS SUPPOSED TO BE OURS!|purple}}|saidby= Niles explaining to [[SMG0]] why he feels justified for commiting [[Fred|such]] [[Spudnick|inexcusable]] [[Axol|acts]]|audio=Niles_speech_to_smg0.mp3|source= [[SMG4 Movie: REVELATIONS]]}}
+'''Niles''', colloquially known as '''Eldritch SMG0'''/'''Ax0l'''/'''Mel0ny''' or mistaken as '''Zero''' when he stole [[SMG0]]'s name, is one of the two overarching antagonists (alongside the [[God Box]]) of the ''[[SMG4 (series)|'''SMG4''' series]]'', serving as the main antagonist of the [[The SMG4 Cosmology Lore|Cosmology Saga]] and was one of the most powerful and dangerous villains in the series due to being capable of destroying the multiverse.
+
+Niles was created many years ago by the [[God Box]] at the request of '''SMG0''' after praying for a way to save [[SMG0's Universe|his universe]], resulting in him and Niles working together to create both the [[Internet Graveyard]] and the [[Meme Life Cycle]] to restore peace to ''Mage''. Sadly, this wouldn't last as by design of the God Box's plan to destroy the multiverse, Niles' essence was infused with anti-meme energy from his very creation, resulting in a meme guardian with an unstable psyche and the power to warp reality. Inevitably, the darkness inside Niles consumes his ambitions, leading to him betraying SMG0 by accidentally killing their [[avatar]], '''[[Fred]]''', and assimilating him to become a god known as '''Eldritch SMG0'''.
+
+After failing to convert [[Spudnick]] into their new avatar, Niles set his sights on [[Mario]] and used [[Axol]] as a host, becoming '''Eldritch Ax0l''', to hide amongst the [[SMG4's Gang|SMG4 Crew]] and summon the [[Guardian Pods]] in order to safely convert Mario and override the Mushroom Kingdom with his new universe. However, this would be thwarted by Axol requesting [[Melony]] to kill him in order to stop "Zero", splitting Niles and SMG0 back into their true forms, depriving Niles of his godly power as he hid inside of Melony for the next six months.
+
+Upon revealing himself to her, Niles possessed Melony and used her [[Fierce Deity]] powers to force the God Box open in order to find and rejoin with SMG0 to become an eldritch, godly virus once more and continue his plans. Unfortunately, due to Melony landing a critical hit on him and the ultra-charged meme energy bomb created by One and Two causing the God Box to begin self-destructing, Niles made one last-ditch effort to drag Mario and the others down with him in their final moments, only to be stopped by the one person who could reach him: SMG0.
+
+Realizing the futility of his quest for perfection, Niles broke down into despair at their end, only for Zero to tell him that perfection was overrated and that by just being together, they already had everything they needed for a perfect life. With the hope that Fred would be waiting for them, the God Box's hold over Niles was shattered by SMG0 as he joined him in walking into the light together and hoping that they would reunite with their avatar, causing Eldritch SMG0 to give up on Mario and instead find peace in its final moments as the God Box was destroyed.
+
+His Ax0l form temporarily returned in [[SMG4: War Of The Fat Italians 2025|''SMG4: War Of The Fat Italians 2025'']] when Mr. Puzzles' overuse of the YouTube Remote created a temporal anomaly that allowed him to emerge in the present from four years ago during the time he was possessing Axol. He is ultimately defeated alongside the other past villains and returned back to his correct point in time.
+
+==Roles==
+He is one of the two unseen greater-scope antagonists (alongside the [[God Box]]) of the Classic era, the main antagonist of the Modern Era & [[The SMG4 Cosmology Lore|''Cosmology Lore'' ''Saga'']], and the posthumous greater-scope antagonist of the Showgrounds era and the rest of the series.
+
+In the ''Cosmology Lore'', he serves as the unseen overarching antagonist of [[Season 10]] and ''[[The YouTube Arc]]'', the main antagonist of [[Season 11]], ''[[SMG4 Movie: 10 Year Anniversary Special]]'', [[Genesis Arc|the ''Genesis Arc'']], [[Revelations Arc|the ''Revelations Arc'']] and ''[[SMG4 Movie: REVELATIONS]],'' one of the two main antagonists (alongside [[Funky Kong|Lawyer Kong]]) of [[Season 12]], the posthumous overarching antagonist of ''[[The Lawsuit Arc]]'' and ''[[PUZZLEVISION|The Puzzlevision Saga]] and one of the eight overarching antagonists (alongside [[Waluigi|WaluRambo]], [[Francis]], [[False Sephiroth]], [[SMG3|Past SMG3]], [[Axol]], [[Funky Kong|Lawyer Kong]] and [[Marty]]) of [[SMG4: War Of The Fat Italians 2025|WOTFI 2025]].''
+
+==Appearance==
+Even though Niles is a Super Meme Guardian, he doesn't look anything like Fred, instead having a much more detailed appearance to reference his role of being an artificially created SMG, unlike the rest of his kind. He has gray skin with black shoes and red laces. He wears black pants, a purple-gray hoodie with grey stripes, and a red beanie with a gray strip on the bottom. He has white hair that fades to lilac at the bottom, covering the right side of his face. He also appears to have bandages on his arms.
+
+In [[SMG4: Absolute Betrayal]], his true form is shown to be a cyclops, seeing that he has no left eye, thus explaining why it has always been covered up by his fringe. His true eye is also the same as his fused form, only that the pupil is much thinner. However, in the [[SMG4 Movie: REVELATIONS]], his appearance remains the same, albeit with his eye being positioned back to the right and his fringe once again covering his face's right side. In some shots, his eye turns into his '''Zer0''' eye. 
+
+==Personality==
+Niles appeared to be coolheaded and rebellious, given how he often ends up in detention and enjoys picking on others, especially [[Melony Melone|Melony]] due to her naivety and goody two-shoes personality, but is also sarcastic and obnoxious as he makes jokes about politics—making him an absolute anarchist—and has no problem giving openly rude opinions to others when he feels like it, such as when he tells [[Mario]] his speech in the cafeteria was terrible despite being the only one to cheer. 
+
+Despite this, he is also interested in teaching Melony about her powers due to her belief that her class isn't helping by attempting to get her mad and telling her to focus on her rage to help others, which is strangely in contrast with his usually disinterested and callous opinion of others. 
+
+However, it was later revealed that he was only helping Melony so she could properly control her powers enough to open a portal leading to the God Box and possessed her after revealing his true identity.
+
+It was later revealed in [[SMG4 Movie: REVELATIONS]] that he was created by the God Box to aid the real SMG0 in saving his universe. However he felt something wrong as the God Box's influence worked its way into his mind and when he went to the box to try and fix the problem, it further corrupted him with its power, making him willing to harm other universes just to save his and SMG0's own and in the process also made him become incredibly cataclysmic, heinous, serious and malevolent. He also shows signs of mental instability, as shown when he is heard laughing madly as he and SMG0 merge with each other via the God Box. He is manipulative yet intelligent, able to turn almost any situation into a plan to further his goals, such as when he got Axol instead of Mario, he decided to use the opportunity to get close to Mario without suspicion and wait until everyone's guard was down before executing his plan of dragging Mario, SMG4 and SMG3 into the Backrooms through the toilets and then trick them with a façade of Axol to get them into SMG3's Guardian Pod. He also displays multiple signs of sadism due to his hate for the other SMGs, seeing them as wannabees since he believes only himself and SMG0 are the true meme guardians. These are displayed with his attempts on [[SMG1 and SMG2|SMG1 and SMG2's]] lives for the trouble they have caused him and laughing when he attempted to crush them to death or when he claimed "perfect" in response to SMG4 saying that "Axol" was hurting him.
+
+When angered, Niles can prove extremely destructive as he enchained all of the SMGs and SMG4's Gang when trying to split him from Axol and turned the sky red from his rage. Another example is him summoning legions of corrupted memes and taking to killing SMG3 and SMG4 himself after they freed Mario from his grasp. His anger is more accurately defined when Niles manages to rejoin with SMG0 inside the God Box, claiming Melony's challenge to him "pathetic" and brutally assaulting her. He also goes to the extreme when forced to his breaking point in anger, such as throwing a broken universe piece at SMG4's spaceship in rage when they were escaping from his grasp, despite the fact that it could have killed Mario. When he realized that Melony, Mario, SMG3 and SMG4 would escape from the God Box, the true extent of Niles/Zero's psychopathy is revealed as he does everything in his power to drag them down with him if it meant he couldn't have his perfect universe. 
+
+When his plan proved futile, he lost all hope of having the new universe he wanted for himself and SMG0, but his partner assured him it wasn't hopeless if they were simply together, freeing Niles of the box's corruption and journeyed with SMG0 into the beyond to find Fred again in the next life.
+
+In the end, Niles was an individual with a good goal, but he went too far in trying to accomplish this. He truly did care about SMG0 and his universe, as shown in Revelations when he said he was building the "perfect universe just for them". Niles only cared about creating the perfect universe, not caring about the destruction of other universes in the process of creating it. SMG0 was able to show him that the only thing that mattered was that they were together.
+
+==Criminal Record==
+Being a highly destructive and dangerous being, Niles has committed countless, horrible crimes over his journey to create a new universe which resulted in destruction of a lot of universes whilst fused with [[SMG0]] and [[Axol]]. These irrevecable and remorseless crimes has given Niles a legacy as being the worst monster in the history of the ''SMG4'' universe:
+
+*'''Mass Omnicide''': Has destroyed and corrupted other universes in the past, likely resulting in the deaths of trillions.
+*'''Mass Brainwashing''': Forcefully turned the Mario Recolors into mindless zombies and turned Axol into his vessel in order to find and convert Mario, also brainwashed Melony to get the God Box and refuse with SMG0 again in the [[Revelations Arc]].
+*'''Psychological Torture''': Placed Mario, SMG4 and SMG3 within a mind torture simulation and tortured Melony with warped apparitions of her friends while possessing her.
+*'''Grand Theft Animarum''': Stole the souls of countless Mario recolors.
+*'''Kidnapping:''' He has done this on multiple occasions:
+**He kidnapped many Mario recolors, SMG3, SMG4, and even the real Mario.
+**He trapped Mario, SMG3 and SMG4 into The Backrooms, and immediately afterwards trapped them inside of [[SMG3's Guardian Pod]].
+**He captured the unconscious Mario and countless memes to create his [[SMG0's New Universe|new universe]].
+*'''Attempted Murder''': Despite his goal of finding a new avatar, Niles has attempted homicide on multiple occasions, especially on the Super Meme Guardians due to seeing them as "wannabe SMGs".
+**After failing to convert Spudnick, he made an attempt on SMG2's life twice.
+**He threatened to choke SMG3 and SMG4 to death if they didn't hand over Mario.
+**After mutating Axol further, he tried to crush SMG1 and SMG2 to death, only for SMG3 and SMG4 to intervene.
+**While possessing Melony, he attempted to kill SMG3 and SMG4 with her sword.
+
+==Powers and Abilities==
+
+=== Power Level ===
+
+* '''A-tier''' <small>(true form)</small>
+* '''S-tier''' <small>(Eldritch SMG0/Ax0l)</small>
+
+Niles' power depends on what form he takes on, due to the powers granted to him by the [[God Box]]. Even in his normal form, he is presumably as powerful as the other Super Meme Guardians but also is a virus that is capable of assimilating into others like a parasite in order to become an eldritch creature on the level of a god.
+
+=== True form ===
+In physical form, Niles displays great power regardless of not having SMG0's power combined with his own:
+
+* '''Meme Energy Manipulation:''' Despite being an artificial Super Meme Guardian created by the God Box, he still possesses the same powers as the other meme guardians and he was able to use SMG0's Guardian Pod to travel to the God Box alone, proving his status as a meme guardian.
+* '''Dimensional Creation''': With help from SMG0, Niles was able to create the Internet Graveyard and begin the meme life cycle.
+* '''Assimilation''': With the power of the God Box, he can possess others such as [[SMG0]] or [[Axol]] to become '''Eldritch SMG0/Ax0l''', an extremely powerful virus capable of destroying entire universes.
+* '''Singing Mastery''': In [[Zero (Rap Battle)|Zero]], Niles proved himself to be a skilled singer.
+** '''Rapping Mastery''': He also demonstrated master level rapping skills in both Zero and [[Worlds Collide]].
+
+=== Apparition ===
+Niles originally debuted in his true form as an apparition to Melony, after latching onto her following the destruction of Eldritch Ax0l. He claimed to have great power as he "dabbled in some power training", however this was proven false as he could only make Melony do things for him while inside her mind. Even as an apparition, he is still able to use certain abilities due to existing in Melony's mindscape:
+
+*'''[https://powerlisting.fandom.com/wiki/Possession?so=search Possession]:''' In [[SMG4: War Of The Fat Italians 2021|SMG4: War of the Fat Italians 2021]], after being separated from SMG0, he immediately latched onto Melony to plot his return. He posed as a college student to earn her trust and was manipulating her actions unconsciously, making fight Swag and Chris without realizing it and made her sleepwalk to the [[Box Club Leader]] to make him believe Melony is his "messiah". However, unlike Axol, she was not mutated by his possession - likely due to Niles having lost SMG0's power.
+*'''[https://powerlisting.fandom.com/wiki/Intangibility Intangibility]:''' When existing inside Melony's mind, he is capable of walking through physical obstructions such as iron cage bars.
+*'''[https://powerlisting.fandom.com/wiki/Invisibility?so=search Invisibility]:''' As an apparition, he is completely non-existent to everyone besides Melony, allowing him to freely taunt anyone without consequence and passing the blame onto Melony if he feels like it.
+*'''[https://powerlisting.fandom.com/wiki/Illusion_Manipulation Illusions]:''' While Niles isn't seen performing them, it is implied that he did so to Melony by making her think he was fighting against Swag and Chris in detention when he is possessing her body. This extends to his actions, speech, and interactions with her, making it look like Melony is reacting to nothing and doing things by herself to other people's point of view. His interactions with food, objects, and tools are implied to be created by him to keep his cover within Melony's sight or not.
+===Fused with SMG0===
+Niles, when merging his powers with SMG0, is the most powerful antagonist in the series. He is the most imposing of all the villains that [[SMG4's Gang]] has ever faced, far surpassing Waluigi and SMG3 who both gained superpowers during their own arcs while causing more destruction than the rest of the villains combined, still outclassing later antagonists like Lawyer Kong, Mr. Puzzles, Mr. WPNZ and Toomp is pure destructiveness. The result of Niles and SMG0 being fused together by the God Box is so immense that SMG3 and SMG4 both considered '''Eldritch SMG0''' to be a god due to his corruptive power:
+
+*'''[https://powerlisting.fandom.com/wiki/Zombification Zombification]:''' Even with just Eldritch SMG0's arm, Niles can turn the Mario Recolors into mindless zombified husks and control them.
+*'''[https://powerlisting.fandom.com/wiki/Retrocognition Retrocognition]:''' Unlike SMG4 and SMG3, Niles ''does'' remember his past and can even show Mario his backstory with SMG0 upon utterance of the word "'''W I T N E S S'''".
+*'''[https://powerlisting.fandom.com/wiki/Limb_Manipulation Independent limb control]:''' Niles is able to control the arm of his eldritch form even if it's been cut off from the main body and can still use all of his corruptive powers while inhabiting it.
+*'''Meme Corruption:''' Using the power of the God Box, Eldritch SMG0 can corrupt memes at will and force them to do his bidding.
+*'''Assimilation:''' With a simple touch, Niles is able to assimilate into anyone he touches akin to a parasite, which causes his virus power to inhabit the body of the one he assimilates, allowing Niles to take complete control of them as he did with Axol in [[SMG4: The Day HE Arrived.|SMG4: The Day HE Arrived]]. He is also capable of assimilating more than one person due to the real SMG0 also being trapped somewhere in the eldritch mindscape along with Axol.
+*'''[https://powerlisting.fandom.com/wiki/Teleportation?so=search Teleportation]:''' Niles was able to teleport Mario, SMG4 and SMG3 back to the Dark Web in [[SMG4: Mario and The Backrooms|''SMG4: Mario and The Backrooms'']], even though SMG3 was in an [[Internet Graveyard|entirely different dimension]].
+*'''Mind Torture Simulation:''' He can put people inside of simulation to psychologically torture them using a Guardian Pod.
+*'''[https://powerlisting.fandom.com/wiki/Telekinesis?so=search Telekinesis]:''' Niles is capable of controlling objects without physically touching them as well as choking people by lifting them into the air.
+*'''Avatar Conversion''': In his eldritch forms, Niles has the power to convert an [[avatar]] into the new avatar for himself and SMG0, but this requires the power of the [[Guardian Pods]] to ensure the avatar's safety as his raw power is too corruptive and can kill the avatar if not controlled properly, as shown when he accidentally killed [[Spudnick]] in ''[[SMG4: The Other Universe]]''.
+*'''Universal Creation''': Due to his eldritch power of being able to convert an avatar into his own, Niles can use this in order to create a new universe in his own image, as he intended to use Spudnick and later, Mario, to recreate ''Mage'' as a "perfect" version of itself for himself and SMG0. However, obtaining a new avatar isn't enough and also requires draining another universe of all its meme energy to constitute the new one.
+
+==Weaknesses==
+Despite being the most powerful antagonist in the series and being capable of destroying entire universes, Niles has shown to have a multitude of weaknesses:
+
+=== True form ===
+
+* '''The [[God Box]]''': Being a creation of the God Box, Niles is far more suseptible to its corruptive effect than the other Super Meme Guardians as the box shares a psychic link to Niles and is capable of asserting its influence over him even if he isn't in its presence. It did this by invading his mind and filling it with thoughts of needing to "perfect" his universe, which set him on his path of creating the perfect universe.
+
+=== Eldritch SMG0/Ax0l ===
+*'''[[Guardian Pods]]''': Due to the source of his corruptive virus powers coming from the God Box, Niles' eldritch forms are vulnerable to the power of the Guardian Pods since they each contain an anti-virus. Unfortunately, since the Guardian Pods all have a limited subscription, he will eventually break free but in a weakened state.
+*'''Host dependence''': If the host he's possessing is killed, he and SMG0 will separate back into their true forms, as shown when Melony killed Axol.
+*'''Meme Manipulation''': Although meme energy can't damage him in his eldritch forms, it can push him back.
+*'''Power of another God''': The Fierce Deity seems to be the only thing powerful enough to rival Niles in his eldritch forms. With it, Melony can oppose his corruptive power and is capable of causing actual damage to him, enough that it allowed SMG0 to break free from Niles' prison inside of his mindscape while she unable to do the same for Axol due to possessing only a fraction of her true power. Despite this, Niles is still more powerful than Melony even at her full potential seeing as she couldn't truly destroy him even with her strongest attack, and he would've dragged her down to her demise inside of the God Box had it not been for SMG0.
+
+==Trivia==
+*He is voiced by [[Michael Kovach]], known for voicing [[N|'''Serial Designation N''']] in [[Murder Drones|''Murder Drones'']] and '''[[Jax]]''' in ''The Amazing Digital Circus''.
+**This makes him the first voice actor from [[Murder Drones]] to voice act in SMG4, discounting archives from [[Nola Klop]] heard in [[SMG4: If Mario Was In... Poppy Playtime]]. Speaking which, he also voiced Doey the Doughman in Chapter 4: Safe Haven.
+**Coincidentally, his name starts with an "N." Michael also voices another character named "[[N]]".
+**He was also the voice of Dave in [[Calling All Villains]].
+*His body shape and size almost resemble that of [[Axol]], alongside outfits (save Niles' beanie). It's likely why he saw the latter as a suitable host.
+* Before his name was revealed, many assumed that he was originally [[Kaizo Koorumaniru]] but this was proven false by [https://supermarioglitchy4.fandom.com/wiki/User:TheRealFightingMario54321 FM/Cube].
+**In [[SMG4: Mario's Bus Trip]], his name was revealed to be Niles.
+*In [[SMG4: All Mario Wants Is Absolute 𝓟 𝓞 𝓦 𝓔 𝓡]] he said: "'''No vote for me! I have zero experience!'''", which could be interpreted as criticism towards politicians in general.
+** Some fans interpreted him saying '''''zero''''' in the sentence above as a reference to [[SMG0]], which later proved true despite the two of them being separate characters.
+* He's apparently fine with eating whatever comes out of the trash, as he's perfectly happy to eat an old boot that came into his tray. This makes him similar to SMG1 and SMG2 as they all have very poor standards for food as the latter two considered eating out of the dumpster as a "buffet".
+*Niles is easily the darkest villain in the series, due to the fact that unlike [[Francis]], he possesses very few comedic moments and also commits far more heinous crimes in multiple omnicides, a length which only [[Ztar]] managed to get even slightly close to and even then Ztar has comedic moments as well. He had his first comedic moment in [[SMG4: MARIOS OKAY|SMG4: MARIOS OKAY MARIOS OKAY MARIOS OKAY MARIOS OKAY MARIOS OKAY MARIOS OKAY MARIOS OKAY]], where he first shared the comedic moment while the main characters are mind-controlled, and that he was slowly corrupted into a power-hungry maniac.
+*At first, he's only consistently had direct interactions with Melony, as the other characters don't acknowledge his presence.
+**This has led some to theorize that he is only in Melony's imagination, as he has never been acknowledged as existing by other characters, and there is only one time so far (when Niles blames Melony to [[Swagmaster6969696969|Swagmaster]]) where someone other than Melony may have noticed his presence, although some people still think that it was actually just Melony throwing things at Swag absentmindedly. This theory along with Niles being related to "0" were both proven true in [[SMG4: Absolute Betrayal]] as it was revealed that Niles was in fact only visible to Melony, He also removed the hair on his face revealing him to only have one eye that became a red eye with a 0 shaped pupil.
+***However, in [[SMG4 Movie: REVELATIONS]] when he separated from Melony, he was visible to everyone else.
+*Strangely, Niles shares a few similarities with [[SMG0]] (leading to many fans theorizing that he is related to SMG0 in some way). Similarities and interesting trivia include:
+**His hands have three digits, similar to the hands of [[SMG0]].
+**The first part of "Niles" is "nil", which is a synonym for zero.
+**Only one eye is visible as his hair covers the area where his left eye should be.
+** Nothing was known about his backstory or motivations, and he had only interacted with Melony - the one who defeated Eldritch Ax0l.
+**He somehow knows much about Melony and her powers, despite her being a new student at [[Omnia Academy]]. 
+***He also knows about SMG3 and that he is an idiot, which seemingly makes little sense as he should not know about SMG3.
+*** He also knows about Axol and that he was Melony's boyfriend, which also makes little sense.
+****Given that he did encounter SMG4's gang, Melony and SMG3 a few times and did possess Axol whilst as Eldritch SMG0, it would make sense as to how he knew them.
+**It was revealed in [[SMG4 Movie: REVELATIONS]] that Niles is the God Box's creation and a negative counterpart to the real SMG0.
+*He is the third OC to have his name originally hidden and later revealed. The first two were [[SMG1 and SMG2]] as two hobos.
+*He is the second character to not appear in a thumbnail, the first was [[Francis]].
+**However, he technically does appear in the thumbnail of [[SMG4 Movie: REVELATIONS]] if his possessd form of [[SMG0]] counts.
+*He is inspired by {{W|Agent Smith}} from {{W|The Matrix (franchise)|''The Matrix'' franchise}}. He also appears to take inspiration of Volo from ''Pokémon Legends: Arceus'' and Cyrus from ''Pokémon Diamond'', ''Pokémon Pearl'', their Switch remakes, and ''Pokémon Platinum'', due to their desires to create a perfect and better universe.
+*In [[SMG4 Movie: REVELATIONS]], he's revealed to be an artificial [[Super Meme Guardians|Super Meme Guardian]] created by the [[God Box]] at the request of SMG0, making him the only SMG to not have a number in his name. Although his name is a pun on the term "''Nil"'' which a synonym for the number zero, representing how Niles is a negative counterpart to SMG0.
+*Niles is the sixteenth character who’s death was taken seriously, after [[King Bob-omb]], [[Bob-omb|his son]], [[Pete]], [[Clone Mario]], [[Desti]], [[Francis]], [[New Super Duper Mario Plus Ultra]], [[Greg The Alien]], [[Wario's Mother]], [[Spudnick]], [[Axol]], [[Box Club Leader]], [[Fred]], [[Terrance]] and [[SMG0]].
+* He is also the fourth major antagonist in the Glitch Productions brand to die at the end of the story, being preceded by Francis, [[Derek Lucks]], and [[Benedict Cumbersnatch]], and succeeded by [[James Sheridan]].
+*In his concept art, a note detailing his eye shifting towards the centre of his face reads "eye changing to SMG0," a nod to the false foreshadowing suggesting that he is SMG0.
+*His model was made public on April 19th, 2022.
+**The file name of his model, "fakezero_pm", is a reference to his role in tricking the audience into thinking he is SMG0, which of course garnered controversy.
+*It has been theorized that '''the story of Niles and the God Box and how they connect to SMG0 were last-minute additions''' to the Revelations Arc and that they didn't exist by the time that the Genesis Arc ended, as Niles' reasoning for wanting a new universe contradicts a lot of things that "he" did back in the Genesis Arc. This further implies that SMG0 was originally just a single character and that he was meant to have an entirely different reason for wanting to make a new universe for himself:
+**In the [[SMG4 Movie: 10 Year Anniversary Special|ten year anniversary incident]], one of the rooms with the Mario recolor zombies has the words "NEED LIFE" and "MUST LIVE" as Zero searches for the real Mario among the many recolors and during the vision that he shows Mario, it differs from the flashback in the [[SMG4 Movie: REVELATIONS|REVELATIONS movie]] with Niles being completely absent and SMG0 wandering around his destroyed universe and finding his avatar's corpse, instead of waking up to see it directly in front of him and being held in place by Niles for them to get struck by the corrupted energy.
+**During the memory playback in ''[[SMG4: The Other Universe]]'', SMG2 screams out at SMG0 after Spudnick's death that killing them wouldn't fix what happened to him, implying that both SMG1 and SMG2 knew what happened to SMG0 that turned him into a virus, but that later being retconned as neither of them knew of Niles' existence anymore than the crew did. If they did know what happened to Zero, they would've called him Niles instead and known he was the one controlling SMG0, but at the time it seemed like SMG0 was acting alone and was corrupted by some mysterious power that likely wasn't the God Box but an actual virus.
+**During the events of ''[[SMG4: The Final Piece]]'', when SMG1 realized that SMG0 was using Mario and the memes to create a new universe, SMG0 confirmed this: explaining that his plan was never to kill Mario like he did to Spudnick, likely that having been an accident due to the strain of his virus power being too much for Spudnick to survive, but was simply to use Mario and the memes of the Mushroom Kingdom to create his own universe for himself with his own avatar, claiming it would be "nice and peacful, just like it used to be". This heavily contradicts Niles' desire for a "perfect universe" as Niles was the one who destroyed his own home out of greed and ingratitude for what he had, while SMG0 at the time talked as if he already had everything he needed in his own universe but it was suddenly taken away from him against his will and he somehow became a virus as a result of that.
+**After entering the mindscape twice in the previous episode and the climax of WOTFI 2021, Melony never once encountered SMG0 inside of the mindscape along with Axol, who during the REVELATIONS movie, was in the exact same position as the axolotl, being controlled by "Zero" (in that case Niles). If Niles had already existed in the narrative at the time, it would've made sense for Melony to have encountered SMG0 and Axol together seeing as how Niles was possessing both of them. This instead implies that even at the end of the Genesis Arc, Niles hadn't even been conceptualized as an idea, nor was the God Box.
+**The Revelations Arc is only half the length of the Genesis Arc, being the shortest arc in the series behind even the infamous Lawsuit Arc and its only revealed to be an arc after the penultimate episode aired. This has led fans to believe that the original conclusion to SMG0's story was scrapped just weeks after WOTFI 2021 aired and instead a more rushed and less thought out version was made in its place, with almost all of the important parts of this arc being stuffed into the movie, as if to finish off the Cosmology Lore as quickly as possible to get it out of the way and back to focusing on characters like Meggy and such, as if to imply the writers stopped caring about the cosmology lore and decided to give the minimum requirement of questions brought on by the Genesis Arc to be answered and to tie up the main loose ends of SMG0's origin.
+**During [[SMG0]]'s discussion with [[SMG4]], [[Mario]] and [[SMG3]], it was revealed that Niles made the [[Internet Graveyard]].
+
+==Appearances==
+'''2021'''
+#[[SMG4 Movie: 10 Year Anniversary Special]] {{debut}}/{{note|as Eldritch SMG0}}
+#[[SMG4: SMG4 Goes Insane]]
+#[[SMG4: Into the Dark Web]]
+#[[SMG4: The Other Universe]]
+#[[SMG4: The Day HE Arrived.]]
+#[[SMG4: Doomsday but Mario is Okay]]
+#[[SMG4: Mario and The Backrooms]]
+#[[SMG4: MARIOS OKAY]]
+#[[SMG4: The Final Piece]]
+#[[SMG4: War Of The Fat Italians 2021]]
+#[[SMG4: Mario Suffers Infinite Detention]] {{note|True form debut}}
+#[[SMG4 Christmas Special 2021]] {{cameo}}
+'''2022'''
+#[[SMG4: All Mario Wants Is Absolute 𝓟 𝓞 𝓦 𝓔 𝓡]] {{minor}}
+#[[SMG4: Mario's Bus Trip]]
+#[[SMG4: Mario and The God Box]]
+#[[SMG4: Absolute Betrayal]]
+#[[SMG4 Movie: REVELATIONS]] {{note|Final appearance and death}}
+#[[SMG4: Goodbye, SMG4]] {{Mentioned}}
+#[[SMG4: War Of The Fat Italians 2022]] {{Note|Cameo}}/{{Note|as Eldritch SMG0; posthumous}}
+'''2023'''
+#[[SMG4: Mario Steals The Constitution]] {{Cameo}}/{{Flashback}}
+#[[SMG4 Movie: IT'S GOTTA BE PERFECT]] {{Note|Unknowingly mentioned}}/{{Note|By Tari}}  
+#[[SMG4 Movie: WESTERN SPAGHETTI]] {{Flashback}}/{{Note|as Eldritch Ax0l}}
+'''2024'''
+
+# [[SMG4 and SMG3 Rank SMG4 Characters]] {{Note|Placed on D-tier}}/{{Note|True form and Eldritch SMG0}}
+# [[SMG4 THEORY: Is Mario Dead!?]] {{Note|Cameo}}/{{Note|as Eldritch SMG0}}
+'''2025'''
+# [[SMG4: War Of The Fat Italians 2025]] {{Note|As Eldritch Ax0l}} 
+
+==GMOD models==
+
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2796721354 <big>True form and Eldritch SMG0</big>]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2603170815 <big>Eldritch Ax0l</big>]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2774386093 <big>Eldritch Mel0ny</big>]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=473371298 <big>Eye of Zero</big>]
+
+'''Before his Official model release, A fan made recreation of Niles was created and published onto the Steam workshop'''
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2780691083 <big>Fanmade model</big>]
+{{Character Navbox}}
+[[Category:Season 11 Debuts]]
+[[Category:Monsters]]
+[[Category:Antagonists]]
+[[Category:Villains]]
+[[Category:A to Z]]
+[[Category:Characters]]
+[[Category:Original Characters]]
+[[Category:Non-Nintendo]]
+[[Category:Viruses]]
+[[Category:Aliens]]
+[[Category:Gods]]
+[[Category:Revived Characters]]
+[[Category:Undead]]
+[[Category:Main Antagonists]]
+[[Category:Greater Scope Antagonists]]
+[[Category:Males]]
+[[Category:Arc-based characters]]
+[[Category:SMGs]]
+[[Category:Murderers]]
+[[Category:Genesis Arc]]
+[[Category:Revelations Arc]]
+[[Category:Season 12]]
+[[Category:Bullies]]
+[[Category:Deceased Characters]]
+[[Category:Retired characters]]
+[[Category:Glitch Productions Characters]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Insane Characters]]
+[[Category:Characters without a last name]]
