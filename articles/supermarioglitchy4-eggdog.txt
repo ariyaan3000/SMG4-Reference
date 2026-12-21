@@ -1,0 +1,59 @@
+{{Character Tab|background=gray|appearances=yes}}
+{{Character Infobox
+|name = Eggdog
+[[File:Real Life Icon.png|link=https://www.instagram.com/p/BtNjrK3B-5P/|This character is based of a real dog|25px]]
+|T1 = 3D
+|1st Tab = <gallery>File:Eggdog render.png|GMOD
+File:Eggdog blender render Ashrith.png|Blender</gallery>
+|T2 = 2D
+|2nd Tab = Image 2023-05-23 162730224.png
+|first = ''[[SMG4: Mario and the Anime Challenge]]''
+|last = "[[SMG4: THE END]]" {{Note|Final appearance}}
+|inspiration = Memes
+|family = [[Johnny Silverhand]] (owner formerly)<br>[[SMG3]] (owner, as [[Terrance]]'s replacement)<br>Unnamed child<ref>[[SMG4: Mario Harms The Environment]]</ref>
+|home=[[Internet Graveyard]] (Starbucks) (formerly)<br> [[The Showgrounds]] [[III’s Coffee N’ Bombs]] (current)
+|friends=[[SMG3]]<br>[[Beeg SMG4]] (best friend)<br>[[SMG4]]<br>[[Bob Bobowski]]<br>[[JubJub Boopkins]]<br>[[Karen]]<br>[[Fishy Boopkins]]
+|enemies=[[Hideo Kojima]]<br>[[Marty]]<br>[[Mario]] (WOTFI 2023)
+|quote="I ATE A BABY"
+|height=6cm to infinity
+|occupation=Pet<br>SMG3’s Assistant<br>Employee at [[III’s Coffee and Bombs]]
+|alliance=SMG3|likes=SMG3<br>Beeg SMG4<br>Ice Cream<br>Karen’s Compliments and Affection<br>Hats<br>Baked Beans<br>Licking Graham Crackers<br>Baths
+|powers=Stretching<br>Cushioning<br>Evolves into EggTank<br>Turning into a sword
+|age=Unknown (According to Karen he is a child, or puppy in Eggdogs case)
+|status=Alive
+|goal=Satisfy SMG3
+|dislikes=People stealing SMG3's notebook<br>Being Flattened
+|hobbies=Cuddling
+|nicknames=My Boy (SMG3)<br>My Baby (oh look SMG3)<br>My Little Eggdog (again, SMG3)
+|alignment=Good
+|voice=Dog Barking
+|gender=Male}}
+'''Eggdog''' is [[SMG3]]'s pet. It is inspired by the EggDog meme, where a real-life dog was "transformed" into an egg.
+
+==History==
+Eggdog is a simple easter egg put into each episode by one of the editors, [[James Bailey]]. He is the same editor that put in the [[Hideo Kojima]] cameos in [[The Anime Arc]]. However, by ''[[SMG4 Movie: REVELATIONS|REVELATIONS]] (2022)'', Eggdog has been given a slightly more prominent role, appearing as the permanent replacement for [[Terrance]], [[SMG3|SMG3's]] former right-hand meme.    
+
+==Personality==
+Eggdog is loyal, polite, calming and sweet but also a rascal, however it is still very loving to its fatherly figure, SMG3. Eggdog also bonds well with [[Beeg SMG4]].  
+
+== Powers and Abilities ==
+* [https://powerlisting.fandom.com/wiki/Sword_Mimicry '''Sword Mimicry''']: Eggdog can stretch their body into the shape of a sword. This is first shown in ''[[SMG4 Movie: IT'S GOTTA BE PERFECT|IT'S GOTTA BE PERFECT]] (2023)'', where SMG3 uses it as a sword again the [[Demonic Goop]]'s arms, or against Past SMG3 in ''[[SMG4: War Of The Fat Italians 2025|War Of The Fat Italians 2025]]''.
+
+==GMOD model==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1672752234 Hatless]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2793255273 Hat]
+==References==
+{{Reflist}}
+== Navigation ==
+{{Character Navbox}}
+[[Category:Minor Characters]]
+[[Category:Animals]]
+[[Category:Memes]]
+[[Category:Season 9 Debuts]]
+[[Category:Species]]
+[[Category:Jokes]]
+[[Category:Dogs]]
+[[Category:Monsters]]
+[[Category:Recurring Characters]]
+[[Category:Pets]]
+[[Category:Males]]
