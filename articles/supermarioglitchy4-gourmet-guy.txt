@@ -1,0 +1,76 @@
+{{Featured}}
+{{Character Tab 2|Gourmet Guy|relationships=yes|appearances=yes|background=#FF496C|History=yes}}
+{{Quote2|text=This is what I do, I sit on you!|saidby=Gourmet Guy}}
+{{Character Infobox
+|title = Gourmet Guy
+|image = <gallery>
+Gourmet-Guy-Wiki-Render-2021.png|Blender
+Gourmet Guy Render.png|GMOD
+Gourment Guy.png|Sprite
+</gallery>
+|first = [[Super Mario 64 Bloopers: Mini Italians]]
+|last = [[SMG4: THE END]] {{Note|Final appearance}}
+|nicknames = Fat Shy Guy<br>Fatass
+|hobbies = Sitting on people.<br>Food
+|behavioral_alignment: = Good|name=Gourmet Guy 
+[[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|This character originates from the Mario franchise|25px]]|gender=Male}}
+'''Gourmet Guy''' (also called '''Fat Shy Guy''' or '''Fat Guy''') is a classic recurring character in the [[SMG4 (series)|SMG4 series]].
+
+He is an overweight and obese [[Shy Guy (species)|Shy Guy]] originating from ''Paper Mario'' who loves to eat. He is usually seen sitting on [[Mario]] acting as a barricade, or a weapon. In the video "[[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 6.64(100k special Qna Edition)]]", he became enraged after being insulted by a [[Koopa Troopa]] calling him a "gutless fatso", which resulted in him hitting the Koopa making him go flying through a wall. Due to SMG4's decrease in using two-dimensional sprites, Gourmet Guy's appearances have been reduced to cameos and has hardly appeared in any modern bloopers.
+
+As of [[SMG4: The Pursuit of Happiness]], a 3D model is used for Gourmet Guy rather than a 2D sprite. The 3D model might be made by the people at [[Glitch Productions]]. However, he uses his 2D sprite in [[SMG4 Movie: 10 Year Anniversary Special]], likely for nostalgia purposes. He starts using his 2D sprite consistently again as of [[SMG4: Stupid Mario Golf]].
+
+== Appearance ==
+Gourmet Guy is a large, fat [[Shy Guy (species)|Shy Guy]] with a large bib and a black belt with a silver center that barely fits around his large, protruding belly. His mask is plump with a droopy chin, 2 reddish-pink blush marks, and a blue strap. He is much bigger than a normal Shy Guy, in both width and height, and he has a slightly lighter shade of red on his robe and blue on his shoes. His sprite is also seen holding a fork and knife.
+
+His 3D model features a slightly smaller bib, a slightly blueish buckle on his belt, and no utensils in his hand.
+
+== Personality ==
+Gourmet Guy unsurprisingly loves eating. He also seems to enjoy sitting on people, as seen in [[Super Mario 64 Bloopers: Who let the Chomp out?|Super Mario 64 Bloopers: Who Let The Chomp Out?]], in which he sits on [[Mario]] while singing about it, much to the plumber's annoyance. Due to his large size, he is often used as a barricade, whether by other characters or by himself, which can either help or hinder the other cast members, as he can sometimes serve as an inconvenience to people. He also appears to like listening to music, as he is often shown with his headphones on while acting as a barrier.
+
+Despite his large size, he doesn't like being called fat, as in [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 6.64(100k special Qna Edition)|SM64: ṩṩἔᾗмὄḋᾗᾄʀ 6.64(100k special Qna Edition]], he hits a [[Koopa Troopa]] so hard that he goes flying after the latter called him a "gutless fatso." His weight, however, can sometimes inconvenience himself instead of just others, as in [[The Mario Channel: MARIO'S CHALLENGE]], he was too heavy to go on the bridge, resulting in it breaking underneath him and him falling through, along with various [[Goomba|Goombas]] and other contestants.
+
+== Powers and abilities ==
+=== Powerlevel: C ===
+
+* '''Fast Eating''': He was shown to be a quick eater.
+* '''Fat masher''': TBA
+* '''Delicious flight''': If he eats something tasty, he can even fly long distances.
+* '''Blocking''': In the earlier episodes, he was often used as a blockage by or for other characters due to being so fat, and therefore weighing so much; essentially being immovable.
+* '''Superhuman strength''': In [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 6.64(100k special Qna Edition)|SM64: ṩṩἔᾗмὄḋᾗᾄʀ 6.64(100k special Qna Edition]], he hit a [[Koopa Troopa]] so hard that he went flying.
+
+== Gmod model ==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1582910530 <s>Paper Mario Model Pack</s>] <sup>[https://cdn.discordapp.com/attachments/1233535109714542704/1233535110763118653/papermariomodelpack_3927540250.zip?ex=6639f8d8&is=6638a758&hm=b034233c59a4af51787a0d5cb0c24e6ffebfb1703d223e598a07a7ba8b7d4f32& <nowiki>[download]</nowiki>]</sup>
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3380503485 Replacement] 
+
+==Trivia==
+* Gourmet Guy is commonly seen using his sprite from ''[[Paper Mario]]'', similar to [[Old Man Hobo]], who uses his sprite from ''Pokemon Fire Red and Leaf Green''.
+*He usually makes cameos, but had a somewhat major role in the blooper "[[Super Mario 64 Bloopers: Who let the Chomp out?]]".
+* He tends to squish people by sitting on them.
+* Though he doesn’t actually appear in the video, Shrek acts the same way he does in the [[SMG4: Welcome To The Kushroom Mingdom]], and sings the same song.
+* He was one of the fat people that [[King Boo]] placed inside paintings.
+* Ironically, Mario himself would proceed to sit on Bowser's minions and sing the same song. This caused him to be in debt to Bowser in [[SMG4: The Mario Café]].
+* His famous line, "This is what I do, I sit on you!", is a reference to ''[[Wikipedia:Tim and Eric Awesome Show, Great Job!|Tim and Eric Awesome Show, Great Job!]]'' where the actor, Palmer Scott, invented it and sitting on peoples' laps, and head, and even leaning on people.
+*While he is commonly referred to as "the Fat Shy Guy", he was actually properly named "Gourmet Guy" in the older bloopers.
+
+{{Character Navbox}}
+[[Category:Characters]]
+[[Category:Game Characters]]
+[[Category:Males]]
+[[Category:Minor Characters]]
+[[Category:Revived Characters]]
+[[Category:A to Z]]
+[[Category:Shy guys]]
+[[Category:Paper Mario Characters]]
+[[Category:Season 2 Debuts]]
+[[Category:Insane Characters]]
+[[Category:Species]]
+[[Category:Super Mario 64 Bloopers Characters]]
+[[Category:Ssenmodnar characters]]
+[[Category:Classic Characters]]
+[[Category:Genesis Arc]]
+[[Category:Powerlevel: C]]
+[[Category:Redesigned Characters]]
+[[Category:Overweight characters]]
+[[Category:War of the Fat Italians Characters]]
