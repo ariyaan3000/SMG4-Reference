@@ -1,0 +1,184 @@
+<choose uncached="">
+<option>{{Quote|text = Don't underestimate Toomp. You haven't heard what he's capable of!<br>They had to invent a NEW NUMBER for all the crimes he's committed.<br>Yeah I know him! He killed the queen, you know. He's currently locked up in cell 57. But if I were you, I would stay the hell away from there. |saidby = Prison inmates}}</option>
+<option>{{Quote|text = The blob is merely an insignificant background character.|saidby = Mr. Puzzles}}</option>
+<option>{{Quote|text = That's a Delicious!|saidby = Toomp}}</option>
+<option>{{Quote|text = I can speak. I came to this planet to research an interesting phenomenon that my species have only heard in legend ... Friendship! Something that seems to bring your species together. In times of celebration, and in times of hardship. I learned first hand from Puzzles and WPNZ what it truly means ... To be a friend. And now that they are gone, my research here is complete. I'll be going now.|saidby = Toomp’s}}</option>first and only line in the series, explaining his origins to Mario and Meggy before bidding farewell to them.
+</choose>
+{{Character Tab 2|appearances=yes|relationships=yes|background=-webkit-linear-gradient(360deg, red, black)}}
+{{Character Infobox
+|imageBG = Toomp
+|name = [[File:Toomp Logo Redone by Gaby Star Studios.png|center|250px]]
+[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]]
+|image =<gallery>
+Toomp Blender Render.png|Blender
+GMOD Toomp Render by Gaby Star Studios.png|GMOD
+Toomp render new.png|Passive
+Toomp GMOD Render.png|Aggressive
+Reading Toomp.png|Reading
+ToompWPNZ Fusion GMOD Render.png|Merged with Mr. WPNZ
+Dino Toomp.webp|Dinosaur
+Plush Toomp Merch.png|Plush
+</gallery>
+|first = ''[[SMG4: PrisonVision]]''
+|last =[[Calling All Villains: PILOT]] (as a drawing)
+|fullname = 
+|alias =Prisoner of Cell #57 
+|alignment = Neutral
+|occupation = *Researcher
+*<s>Criminal</s>
+*<s>Prisoner</s>
+|family = 
+|friends = *[[Mr. Puzzles]]
+*[[Mr. WPNZ]] <small>(Best friend, partner-in-crime)</small>
+*[[SMG4]]
+*[[Bob Bobowski]]
+*[[SMG3]]
+*[[Fishy Boopkins]]
+*[[Meggy Spletzer]]
+*[[Mario]]
+*[[Mr. Puzzles]]
+*[[Swagmaster69696969]]
+*[[Chris Gordman]]
+|enemies =*[[Hal Monitor]]<br>
+*<s>[[SMG4]]</s>
+*<s>[[Bob Bobowski]]</s>
+*<s>[[SMG3]]</s>
+*<s>[[Fishy Boopkins]]</s>
+*<s>[[Meggy Spletzer]]</s>
+*<s>[[Mario]]</s>
+*<s>[[Mr. Puzzles]] (formerly)</s>
+*[[The Death Cube]]
+*<s>[[Swagmaster69696969]]</s>
+*<s>[[Chris Gordman]]</s>
+|likes =*Mr. Puzzles
+*Mr. WPNZ
+*Being recognized for his work
+*Guns 
+|dislikes =*Being called an insignificant background character
+*Mr. Puzzles underestimating his abilities
+*Being pushed away
+*Being sent underwater to get Boopkins’s Miku statue
+*Mr. Puzzles
+*Being called and treated like a child 
+|status = '''Active'''
+|fate = ''Flew back to his home planet after completing his research on Earth on the meaning of friendship''
+|gender = Male<ref name="creation">[[:File:Toomp's creation.png]]</ref>|alliance=*[[Mr. Puzzles]] (formerly)
+*[[Mr. WPNZ]]|goal=*Help Mr. Puzzles get revenge and escape the death penalty <small>(succeeded)</small>
+*Join Mr. WPNZ in "visiting" the Showgrounds <small>(succeeded)</small>*Study friendship on Earth <small>(succeeded)</small>
+*Kill Mr. Puzzles.<br>
+*Escape from Death Cube with Mr. WPNZ (both abandoned)|powers=*Transmorphology
+*Mechanical Repair Skills
+*Body and Weapon Enhancement|weapons=His shapeshifting body|hobbies=*Eating people
+*Killing people
+*Imitating objects|nicknames={{Scroll|
+*Walking Weapon <small>(by his fellow inmates)</small>
+*Esteemed Walking Weapon <small>(by Mr. Puzzles)</small>
+*The Fabled Toomp <small>(by Mr. Puzzles)</small>
+*Big Bad Toomp <small>(by Mr. Puzzles)</small>
+*Little Dude <small>(by Mr. WPNZ)</small>
+*Little Booger <small>(by Mr. WPNZ and Swagmaster69696969)</small>
+*Little Snot Rocket <small>(by Mr. WPNZ)</small>
+*Blob <small>(by Mr. Puzzles)</small>
+*My Dear Toomp <small>(by Mr. Puzzles)</small>
+*Slimeball <small>(by Mr. WPNZ)</small>
+*Young Man <small>(by Mr. Puzzles)</small>
+*Little Runt <small>(by Mr. WPNZ)</small>
+*Pipsqueak <small>(by Mr. WPNZ)</small>
+*Booger Dude <small>(by Mr. WPNZ)</small>
+*Natural Killer <small>(by Mr. WPNZ)</small>
+*Half-Pint <small>(by Mr. WPNZ)</small>
+*Mindless Blob <small>(by Mr. Puzzles)</small>
+*Toompy-Woompy <small>(by Mr. WPNZ)</small>
+*Idiot <small>(by [[Swagmaster6969696969]]) </small>
+*“Big Bad Bounty Hunter” <small>(by Swagmaster6969696969) </small>
+*Tough Guy <small>(by Mr. WPNZ) </small>
+*Dumbass Blob <small>(by Swagmaster6969696969) </small>
+*Little Freak <small>(by Swagmaster6969696969) </small>
+}}|home=Unknown home planet<br>
+<s>Mushroom Kingdom Prison (Cell #57)</s>
+|victims=“The Queen”|nationality=Extraterrestrial|height=Very small; Roughly 3ft|weight=Very light|voice=Marty Grabstein (babbling; archival sound)<br>[[Electricstar]] (when impersonating [[Swagmaster6969696969]])<br>Phil Mendoza ([[SMG4: War Of The Fat Italians 2025|WOTFI 2025]])|age=38<ref>[[SMG4: Weaponz Of Mass Destruction]]</ref>}}
+'''Toomp''' is one of the four secondary antagonists (alongside [[Marty]], [[Oneshot Wren]] and [[Demonic Goop|the Demonic Goop]]) in the SMG4 series, serving as a secondary antagonist of [[Season 15|the 15th and final season]] of the ''[[SMG4 (series)|series]]''
+
+He is a slimy alien and criminal infamous for committing many atrocious crimes and is one of the most dangerous characters in the series due to this, though is usually played off for comedic relief. Introduced in ''[[SMG4: PrisonVision]]'', he is a reckless, unstoppable piece of destruction anywhere he goes, capable of transmorphing into many different shapes and forms. He is initially friendly towards [[Mr. Puzzles]] and helps him make contact to [[Mr. WPNZ]] in order for him to escape from prison. He served as the villainous tritagonist of ''[[SMG4 Movie: Guns N' Puzzles|SMG4 Movie: '''Guns N' Puzzles''']].''
+
+Following the betrayal of Mr. Puzzles who had been manipulating them for his own gain. Toomp is angered and helps Mr. WPNZ to fight back against the treasonous Puzzles before the two almost assassinate him for his betrayal, only for the [[The Death Cube|Death Cube]] to inadvertently save his life and send him away. Since then, Toomp became Mr. WPNZ’s new partner in crime, with the latter seeing Toomp as a surrogate family member, and holding a newfound hatred for Puzzles for his betrayal.
+
+Toomp served as the one of the three tritagonists (alongside [[Meggy Spletzer]] and [[SMG3]]) of [[SMG4: War Of The Fat Italians 2025|WOTFI 2025]] where he and Mr. WPNZ finally decided to eliminate Puzzles for good for the betrayal. After a battle and chase through time, Puzzles and WPNZ are able to successfully reconcile their friendship. When Mr. WPNZ and Mr Puzzles make their sacrifices to save their timeline from the temporal anomaly, Toomp discloses to [[Mario]] and [[Meggy Spletzer|Meggy]] that he originally arrived on this planet as a researcher with the aim of exploring the nature of friendship. After completing his studies, he eventually returned to his home world to reunite with his species to explain the true meaning of friendship.
+
+==Appearance==
+Toomp is a cute little ball of magenta slime<ref>https://x.com/latgbg/status/1941534931609645525?s=61&t=kmvL-LOuranUNlThj5bGOw</ref> with a big bump on his head and little legs. Despite lacking arms, he is capable of holding things and using a steering wheel. He is also on rare occasions will shapeshift himself to form a mouth, whether it be the toothless smile when in passive mode or show razor sharp teeth when aggressive.
+
+==Personality==
+Toomp may look cute, but he is shown to be intelligent, cunning and sneaky. Toomp enjoys causing chaos and is shown to be very trusting of Mr. WPNZ, especially after learning of Puzzles’ treachery. Even before Puzzles betrayed them, Toomp was initially suspicious of him given how he spoke with WPNZ and when Puzzles insisted on going into SMG4's Castle alone to give them a "signal" to strike, Toomp believed Puzzles to be dishonest and tried to sneak in after him, only to be stuck in a trash can.
+
+He seems to enjoy committing crimes such as eating objects and people, mainly authority figures. This is further evident with many prisoners fearing Toomp due to him having committed the most number of crimes ever in the prison’s history, with his most notable act being his killing of the “Queen”.
+
+Toomp reveals that, despite his infamous reputation for criminal activities, he actually arrived on this planet as a researcher with the intent of studying the concept of friendship.
+
+== Roles ==
+Toomp serves as one of the four major antagonists (alongside [[Demonic Goop|The Demonic Goop]], [[Oneshot Wren]] and [[Marty]]) of the [[PUZZLEVISION]] saga and the Showgrounds era. Specifically as the secondary antagonist of [[Season 15|Season 15/The Final Season]] of the [[SMG4 (series)|SMG4 Series]], the villainous tritagonist of [[SMG4 Movie: Guns N' Puzzles]] and one of the three tritagonists (alongside [[SMG3]] and [[Meggy Spletzer]]) of [[SMG4: War Of The Fat Italians 2025]].
+
+==Powers and Abilities==
+*'''Shapeshifting''': He is able to transform into anything and anyone, with the exception that he will still have his goopy texture and will get tired if stretched for too long (time and size-wise).
+*'''Gentle Stomach''': Is able to contain various items like a backpack and can spit them out unharmed, but only if he needs to.
+*'''Poison-Resistant''': Toomp is capable of surviving a lethal, man-made toxin created by Mr. WPNZ that was meant to kill Mario, although it can still make him sick and throw up due to it being inedible and likely tasting worse than sewage.
+*'''Shock-proof''': Due to his rubber-like nature, Toomp himself is an insulator against electricity and can even protect others from being electrocuted by acting as a barrier.
+
+==Biography==
+After [[Hal Monitor]] destroys [[Leggy 2.0]] for Mr. Puzzles "violating" the rules regarding solitary confinement, He then ridicules him, suggesting that he should make better friends, prompting Mr. Puzzles to seek out a partner in crime. Mr. Puzzles seeks a capable partner to help him escape from prison and invites his fellow inmates to audition for the role. However, he quickly becomes frustrated with their lackluster performances. The inmates mention a dangerous prisoner named Toomp, known for his violent acts and feared by many, earning the title as The Most Evil, Wretched Creature Alive. Despite their warnings about Toomp's notorious reputation and his confinement in a heavily secured cell, Mr. Puzzles remains unimpressed.
+
+Mr. Puzzles breaks into Toomp's cell, expecting a tough opponent, but is surprised to find a small, blob-like creature. As Puzzles laughs at the sight, Toomp lunges at him, trying to bite his face, prompting Puzzles to wrestle him off. Frustrated, Puzzles heads back to his cell, but Toomp follows. Turning on the TV, they catch a news segment about Mr. WPNZ evading authorities. Captivated, Puzzles realizes he may have found the perfect ally for his plans. He attempts to contact WPNZ via the TV, but thick walls block the signal. Instead, his beam hits Toomp, transforming him into a makeshift satellite dish. Impressed, Puzzles recruits Toomp, though he can't sustain this role for long. To keep him operational, Mr. Puzzles tapes him together and places him on his antenna, enabling their connection to the airwaves' collective consciousness. Mr. Puzzles finally locates Mr. WPNZ and reaches out to him with an offer to rebuild him in exchange for assistance. After some hesitation, WPNZ agrees. Puzzles instructs him to meet at a junkyard outside of town to maintain communication before it’s lost.
+
+Mr. Puzzles anxiously awaits a connection with Mr. WPNZ through fellow inmate Toomp as part of his escape plan, which involves swallowing a television. However, Toomp struggles and ultimately spits it out, frustrating Mr. Puzzles. Inspired by the TV's components, he cleverly constructs a makeshift walkie-talkie and gives one to Toomp, instructing him to visit Mr. WPNZ at the junkyard and place the receiver on a TV there. Toomp manages to slip away unnoticed to the junkyard. At the junkyard, Mr. WPNZ awaits a message from the dismembered Mr. Puzzles. His confusion grows when Toomp approaches instead, placing Puzzles' receiver on a nearby TV, which broadcasts a report about Puzzles' death sentence. Despite his predicament, Puzzles vows to help WPNZ rebuild but, lacking a physical form, asks Toomp to create a body for him. Annoyed, Toomp gathers scrap materials, but the makeshift body he constructs frustrates Puzzles with its poor quality.
+
+Mr. Puzzles begins repairing WPNZ, despite Toomp's eagerness to help and his own malfunctioning body. His clumsy attempts frustrate both, sparking a heated argument. As Toomp watches, he suddenly has an idea for fixing WPNZ and tries to interject, but Puzzles and WPNZ are too caught up in their dispute. Their confrontation is interrupted when Puzzles loses the signal for an incoming call from [[Meggy Spletzer]].
+
+Mr. Puzzles, committed to his promise, works hard to fix Mr. WPNZ, admiring his acting skills and offering him a lead role in his upcoming play. They labor together until they both fall asleep. In the night, WPNZ is startled awake by Toomp, who drags him into a nearby warehouse. When Puzzles awakens, he is alarmed to find WPNZ missing. Through the warehouse window, he sees Toomp reassembling WPNZ, surprising Puzzles. Grateful for Toomp's help, WPNZ thanks him, while Puzzles, irritated by the assistance, offers unappreciated praise. Satisfied with the arrangement, Puzzles instructs WPNZ and Toomp stealing a specific list of items from the [[SMG4's Gang|Glitchy Gang]] to aid in his prison escape. WPNZ accepts the task, viewing it as a quick job, and sets off with Toomp.
+
+Mr. WPNZ and Toomp started stealing valuable items from the homes of the Glitchy Gang to help free Mr. Puzzles. However, their plan hit a snag when they reached [[Mario]]'s house, triggering an alert to the SMG4 gang about the thieves. In response, the gang set a trap at the plumber's residence to catch them. The SMG4 group prepared to confront Mr. WPNZ, who, despite Mr. Puzzles' warnings, eagerly accepted the challenge.
+
+Initially escaping the skirmish, WPNZ's luck changed when Toomp landed on him, covering him in slime. Although the gang was initially unfazed, they soon realized that Toomp had enhanced WPNZ's powers, giving him tentacles capable of ensnaring them. Surprisingly, WPNZ's tentacles recoiled instead of attacking, sparing the group. As Toomp released his grip, WPNZ's powers waned, and he attempted to finish off the gang. However, Toomp intervened, forcing WPNZ to retreat and recognize the wisdom of Puzzles' advice and the importance of patience.
+
+Mr. WPNZ and Toomp escape effortlessly, with Toomp praising WPNZ for his contributions and for sparing the crew, aware that Puzzles would disapprove of any harm. Mr. Puzzles then inquires about the last item, and Toomp reveals he had swallowed it as part of their plan. He quickly spits it out, bringing relief and joy to the group as they realize they now have everything needed to help Puzzles break free. [[Hal Monitor]] then finds Mr. Puzzles contacting his "friends" reminding him that such actions are illegal. As a result, he has no option but to move his execution date to '''tonight'''. With only a few hours left to live, Puzzles quickly reaches out to his accomplices, declaring that they will break him out that very night.
+
+As Mr. WPNZ and Toomp arrive near the facility, WPNZ contacts Puzzles, who confirms he is ready for the plan. Unbeknownst to WPNZ, Mr. Puzzles is scheming to use their supposed friendship to kidnap [[Meggy Spletzer]]. He plans to "rescue" her afterward to win her trust and show that he has changed for the better. Mr. Puzzles' play soon begins, and he goes on in front of the audience, as part of his distraction.
+
+As Mr. Puzzles concludes his performance, Mr. WPNZ unexpectedly arrives. Puzzles coerces WPNZ into joining him under the threat of armed guards, and they launch into an improvised musical number. Meanwhile, Toomp sneaks in to plant a bomb from [[SMG3]]'s [[III's Coffee N' Bombs|café]] for their escape. The bomb detonates just as Puzzles and WPNZ finish their song. After escaping with Toomp, he tells WPNZ about a plan to kidnap someone at the Showgrounds, promising to keep his side of the deal. When WPNZ probes him into saying why he is so insistent on kidnapping, wondering what Puzzles is hiding. Mr. Puzzles explodes that he just has to do it, emphasizing WPNZ's own feelings on the matter and promising that they'll do whatever they want after this. WPNZ begrudgingly agrees, to Puzzles' excitement, though Toomp remains suspicious of his intentions.
+
+Following a chase involving the police and the [[The Death Cube|Death Cube]], The trio arrives at the [[The SMG4 Castle|Showgrounds castle]], where Mr. WPNZ prepares to confront the gang. Mr. Puzzles intervenes, proposing they feign peace to lure the gang out, WPNZ agrees, but Toomp suspects Puzzles' plan, and tries to sneak behind him, only for Puzzles to trap him underneath a trash can. WPNZ impatiently waits for Puzzles' signal but quickly seeks a hiding spot as police sirens approach. WPNZ bursts into the castle, ready to carry out to "kidnap" Meggy. However, Mr. Puzzles surprises everyone by shooting him and then quickly binding and gagging him, all part of his clever scheme to appear as a hero. Toomp soon frees himself and WPNZ, extremely furious with Puzzles after he betrays him, tries to kill him, forcing Puzzles to fight back, leading to a fierce battle in both the real world and inside Puzzles' head, Puzzles harshly mentions to WPNZ that there's [[Leggy|only one person]] who could ever truly be his friend and the only friend he's capable of making is a "mindless blob" because of everything he's done, infuriating Toomp. After exiting Mr. Puzzles, Mr. WPNZ calls out Puzzles' deceit right in front the Glitchy Gang, making Meggy permanently lose all her trusts and hopes in Puzzles. As the two pin him down, preparing to execute the traitor, the Death Cube soon bursts in, sending Mr. Puzzles flying, It then sets its sights on Mr. WPNZ and Toomp. Realizing that Toomp was weak from fighting, Mr. WPNZ retreated to get his real partner-in-crime to safety, succeeding in losing the Death Cube's trail in a junkyard. WPNZ finds himself with a new family in Toomp, making sure to protect him, along with a newfound hatred for Puzzles.
+
+Months later, The Death Cube pursues another pair of runaway criminals, who manage to give it the slip by leaving their weapons for it to sprint elsewhere. The duo come out from behind two garbage sculptures (comically modelled after them), before a hungry Toomp begins eating the garbage. Mr. WPNZ decides they deserve a nice feast, but the duo are broke, so the assassin decides to teach Toomp about his job and takes his protege to the black market to look for a paid hit, and they encounter [[Swagmaster6969696969|Swagmaster]], disguised as a "customer" named Gaws, who offers them money in exchange for a hit on Mario. Though bewildered, Mr. WPNZ and Toomp accept and head off to find him, unaware that "Gaws" has dropped his disguise and reported to [[Chris Gordman|Chris]] that the duo have fallen right into his trap. Mr. WPNZ barges in on the Mario Bros' house, but he discovers Mario has already left, so Toomp's flawless impersonation of the plumber takes them to the streets to track him down, during which Mr. WPNZ offers Toomp his first weapon—Meggy's [[SMG4: The Final Step|stolen Splattershot]], to Toomp's dismay—as the two try hard to kill him, but they fail each time, mostly thanks to Mr. WPNZ coddling Toomp too much and causing his lone attempts to backfire. Toomp gets progressively more frustrated, and finally snaps when Mr. WPNZ offers him a stroller as a gift, which he eats in a fit of rage. A falling-out ensues between both criminals after which Toomp storms off, while Mr. WPNZ, burdened by flashbacks of Mr. Puzzles making fun of his friendship with Toomp, decides to finish the hit himself. Meanwhile, Toomp stumbles upon Swagmaster gloating about his trap, and discovers his and Chris' plan to trap Mr. WPNZ with a fake Mario decoy. His conscience wins out and he rushes to the rescue on the Guards' tank unnoticed.
+
+Meanwhile, Mr. WPNZ indeed falls for the trap set for him, and is locked behind a cage with electric bars with various guards, including Swagmaster, keeping him captive until the Death Cube arrives. Toomp arrives, defeats the two guards, and frees his friend by using his intangibility to sneak into the cage, before morphing into a shotgun and disabling the bars. Swag wakes up and discovers to his horror that his prisoners have escaped and his guards are knocked out by Toomp's rat poison. Swag and Chris call for back-up, and Mr. WPNZ, remembering his attitude from earlier, decides let his surrogate son branch out. Toomp is not only bullet-proof, but he remembers what Mr. WPNZ said earlier about "thinking like your target", and fends off the guards with a mighty "YOU'RE FIRED!" as Swagmaster. When Swag charges at him in a rage, Toomp spits out his stroller and pulls the infamous ''Open Season Asgore'' truck meme on him, before grabbing and chucking him into the cage, defeating him for now. Mr. WPNZ is proud of Toomp for saving the day and apologizes to him for being too overprotective. Toomp forgives him, deciding to end their hunt for Mario, and the two steal Swagmaster's wallet for a good lunch to celebrate their stronger bond, putting aside their criminal activities for the time being.
+
+Toomp remains by Mr. WPNZ's side as they pursue Mr. Puzzles to kill him, whom the latter is attempting to alter the past. Eventually, WPNZ and Toomp would then align themselves with the past villains defeated by the SMG4 crew before all of existence permanently dies. After the sacrifice of Mr. Puzzles and WPNZ, Toomp discloses his ability to communicate with Mario and Meggy, explaining that he arrived on this planet to study the concept of friendship, something his species only knew through legends. Through his experiences with Mr. Puzzles and WPNZ, he has learned the true meaning of friendship. With his research complete, Toomp eventually returned to his home planet.
+
+==GMOD Model==
+*{{GMOD|3490044936|Official}}
+**{{GMOD|3546473545|Fanmade expressions}}
+
+==Trivia==
+*He was created by [[starteas]] on the back of a [[McDonald's]] receipt.<ref name="creation" />
+*Starteas was disappointed with the decision to have Toomp be an alien and leave earth.
+*Toomp is the final SMG4 antagonist to be introduced.
+*The fact that he is an extraterrestrial being made of malleable slime, as well as him having a ravenous appetite and his ability to latch onto and power up Mr. WPNZ as if he were a host for Toomp makes him strikingly similar to the [[w:c:marvel:Venom_(Symbiote)|Venom Symbiote]] from Marvel's Spider-Man comics.
+*Toomp is one of the three first characters (alongside [[Meggy Spletzer]] and [[Bob Bobowski]]) to appear in [[Calling All Villains]] as a drawing in [[Mr. Puzzles|Mr Puzzles]]’ apartment.
+*In [[Calling All Villains|Calling All Villains,]] there is a character called "[[The Pink Thing]]" which might be a replacement for Toomp as they are on the same team as Mr. Puzzles and Mr. WPNZ. This is also thought of since they are both pink, small and cute but menacingly.
+
+==References==
+{{Reflist}}
+
+{{Character Navbox}}
+[[Category:Males]]
+[[Category:Season 15 Debuts]]
+[[Category:Glitch Productions Characters]]
+[[Category:Original Characters]]
+[[Category:Villains]]
+[[fr:Toomp]]
+[[Category:Antagonists]]
+[[Category:Creatures]]
+[[Category:PUZZLEVISION]]
+[[Category:Serial Killers]]
+[[Category:Aliens]]
+[[Category:Retired characters]]
+[[Category:Non-Nintendo]]
