@@ -1,0 +1,1283 @@
+{{Large Article}}{{DISPLAYTITLE:<span style="background:red;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Mario</span>}}
+{{Featured}}{{Spoilers|article|[[SMG4: THE END|a recent movie]]}}
+{{Character Tab 2|Mario|costumes=yes|relationships=yes|appearances=yes|background=red|History=yes}}
+{{Character Infobox
+|name = [[File:Mario (logo glitch).png|center|128px]]
+[[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|This character originates from the Mario franchise|25px]]
+
+|image = <gallery>
+MarioSMG4Wiki2024-1.png|Blender
+MarioGMOD.png|GMOD
+Smg4mariorendersm64.png|N64
+</gallery>
+|first = ''[[Super Mario 64 Bloopers Short: The Cake Is a Lie!]]'' {{Note|Debut}}
+|last = ''[[SMG4: THE END]]'' {{Note|Final appearance}}<br>[[Choose your villain! 💥]] (On Mr. Puzzles’ screen)
+|voice = *[[Electricstar|Douglas Drury/Electricstar]] <small>(on various occasions)</small>
+*David Phillips/VoicesExtremus <small>(singing voice, 2015-present)</small>
+*[[MediExcalibur2012|Paul Stylianou]]<ref>''[[SMG4: Mario Waits For The Bus|Mario Waits For The Bus]] (2022)''</ref>
+*Charles Martinet <small>(voice clips; 1994-2022; 2023-2025)</small>
+*Kevin Afghani <small>(voice clips; 2023-2025)</small>
+*[[Lou Albano]] <small>(voice clips)</small>
+*[[Chris Pratt]] <small>(voice clips; Illumination film series)</small>
+*Marc Graue <small>(voice clips)</small>
+*[[WhiteTongue897|AJ Dispirito]] <small>(voice clips)</small>
+*[[MATTHEWGU4]] <small>(voice clips)</small>
+*Vanegood <small>(voice clips)</small>
+*Danny Gonzalez <small>(voice clips)</small>
+*Nick Rigamarole <small>(voice clips)</small>
+*Elijah Medina <small>(voice clips)</small>
+*Randy Butternips <small>(voice clips)</small>
+*[[DatVoiceGuy]] <small>(occasionally; formerly)</small>
+*[[Luke Lerdwichagul]] <small>(occasionally, formerly)
+*[[Megaman765]] <small>([[SM64: HalloWeegee Special 2014]] (2014))</small>
+*DonkeyDude <small>([[Luigi Wants to Build a Snowman.]] (2014))</small>
+*Jesse Pinnick/50nik101 <small>([[SM64: Meet the Luigi]] (2015))</small>
+*[[Dshaynie]] <small>([[SMG4: 3 MILLION SUB FAN COLLAB SPECIAL]] (2019))</small>
+*Zum <small>([[SMG4: 3 MILLION SUB FAN COLLAB SPECIAL]] (2019))</small>
+*[[Zachary Preciado]]<ref>[[Mario The Exploro Theme Song]], ''[[Mario The Exploro]] (2024)''</ref>
+|font_speech=Main: White<br>Border: <span style="background:red;-webkit-background-clip:text;-webkit-text-fill-color:transparent">Red</span><br>Font: Super Mario 286
+|fullname = Mario Mario
+|alias = {{Scroll|
+*The italian who is falling out of the pictures right now! (in the intro to most early SM64 bloopers videos)
+*Fatass (by [[Bob Bobowski]] and many others)
+*Crazy Red Guy
+*Red Man
+*Red Italian Guy
+*[[TheAwesomeMario|Theawesomemario]]
+*Mr. Red Chubby Man
+*Racist Fat Man
+*The Chosen One
+*Mario The 300k Hero
+*Lario
+*Gayrio
+*Mario the Sexy Plumber
+*Mario is not gay
+*Master Mario
+*El' Homo Mario
+*Mister Pregnant Lady
+*Mr. Oooowowofohofodsefg
+*Creepy Fat Italian Dude
+*Fat Italian Boi
+*Stupid Mario
+*Mario #8052011
+*Red (sometimes by [[Meggy]])
+*[[Optimus Prime]] 3000
+*Plump Man
+*Bafoon
+*Fat Man
+*Mayro
+*Mayonnaise
+*Mayo
+*Mr. Funny Guy
+*Fat idiot
+*ThiccBoi
+*spaghettilover41
+*Dumbass Italian
+*A Fatass Bitch
+*Friend of [[Luigi|Pickle]]
+*Red Tomato
+*Super Wahoo Man
+*Mongrio
+*Tomato Man
+*mariofatass69
+*King Mario
+*The Thicc Juicy Moustache Boi
+*Mar (Bob)
+*The biggest idiot of the show (SMG4, WOFTI 2021)
+*Spaghetboi666 ([[Roblox]] username)
+*Bitch (by [[Princess Daisy]])
+*Dumbass dog (by [[SMG4]])
+*Filthy Worm (by [[Mr. Puzzles]])
+*Pesky Plumber (by [[Mr. Puzzles]])
+*Uncle Mario (by [[Bowser Jr.]] and [[Zack Katphish|Zack]])
+*mari0 ([[YouTube]] username in [[SMG4: Mario Is Cancelled.]])
+*Merio(narrator)}}
+|gender = Male
+|age = Inconsistent<ref group="Note>Mario have been given various age categories within the series, often for just joking. Here's a list of the different ages Mario has been given:
+*'''{{Age|1990|12|31}}-{{Age|1990|1|1}}:''' According to ''[[R64: Mario Simulator|Mario Simulator]] (2014)'' Mario was born in 1990.
+*'''{{age|1942|13|31}}:''' In ''[[Super Mario 64 Bloopers: ṩṩἔᾗмὄḋᾗᾄʀ 5 (WAT O O edition)|ṩṩἔᾗмὄḋᾗᾄʀ 5]] (2013)'' Mario is said to be born on the 31/13/1942 in one of the transition. 
+*'''{{age|1928|12|31}}-{{age|1928|1|1}}:''' In ''[[The (TOTALLY ACCURATE) Documentary of Mario]] (2013)'', Mario is revealed to be born in 1928.
+*'''{{age|1886|7|9}}:''' In ''[[Mario's Plane Trip]] (2024)'', Mario's passport is seen and it reveals that his birthdate is July 9, 1886.
+*'''At least 6,345:''' In ''[[SSENMODNAR DELUXE - 1 MILLION SUB SPECIAL|SSENMODNAR DELUXE]] (2016)'', Mario's age is revealed to be 6,345.
+*'''24-25:''' [[Shigeru Miyamoto]] confirmed himself that the age of Mario within the official Nintendo games is 24-25 years old. Addressed in [[I've been helping edit SMG4 videos for over 4 years so lets talk about it]] by [[MediExcalibur2012|Paul Stylianou]] (editor).
+*'''{{age|1981|7|9}}:''' In Mario's born on July 9, 1981.</ref>
+|affiliation =
+*[[Nintendo]]
+*[[SMG4's Gang]] <small>''(2011-2025)''</small>
+*<s>[[Splat Squad]]</s> <small>''(2017-2020)''</small>
+*<s>[[Anime Cartel]]</s> <small>''(2019)''</small>
+*<s>[[Snitch Productions]]</s> <small>''(2020)''</small>
+**<s>[[Anti-Cast]]</s>
+*<s>[[Omnia Academy]]</s> <small>''(2021-2022)''</small>
+*<s>[[PUZZLEVISION (Series)|Puzzlevision]]</s> <small>''(2024)''</small>
+|occupation = *[[Avatar]]
+*Mascot of Nintendo
+*Co-Leader of [[SMG4's Gang]]
+*<s>Member of [[Splat Squad]]</s> <small>''(2017-2020)''</small>
+*<s>Pizza Shop Owner</s> <small>''(2023)''</small>
+*[[Mario#List of Jobs|See more...]]
+|home = [[Mario's House]], [[Mushroom Kingdom]]
+|family = 
+*[[Luigi]] <small>(younger brother)</small>
+*[[Eduardo]] <small>(temporary brother, Luigi replacement)</small>
+*[[Mario's Father|Unnamed father]] <small>(deceased and non-canon)</small> and [[Mario's mother|mother]]<ref 
+group="Note" name="Mario's Parents">Given [[SMG4]]'s constant retcons, it is unknown the true status of Mario and Luigi's parentage/heritage, as of ''[[SMG4: SMG4's Origins|SMG4's Origins]] (2021)'' it was revealed Mario and Luigi's had a normal childhood seemingly making the version of Mario and Luigi's father and mother seen in ''[[The (TOTALLY ACCURATE) Documentary of Mario]] (2013)'' non-canon, nonetheless Mario and Luigi are mentioned to still have parents multiple times within the series.</ref>
+*Unnamed grandpa <small>(possibly the [[Old Man Hobo]])</small>
+*[[Kek bert]] <small>(non-canon son)</small>
+*[[Mariugh]] and [[Luigar]] <small>(ancestors)</small>
+*[[New Super Duper Mario Plus Ultra]] <small>(great-great-great-great-great-grandson)</small><ref>''[[SMG4: The Weegee Uprising|The Weegee Uprising]] (2019)''</ref>
+*[[Companion Cube]] <small>(husband)</small>
+*[[SMG4]] and [[SMG3]] <small>([[Super Meme Guardians|guardians]])</small><ref>''[[SMG4: War Of The Fat Italians 2021|War Of The Fat Italians 2021]]''</ref>
+*'''Clones:''' [[No-Textures|No-Textures Mario]], [[Mario (Clones)|Mario's clones]], [[Clone Mario]]
+*[[Marty]] <small>(creation)</small>
+*"Father" [[Shigeru Miyamoto]]<ref group="Note">Throughout the series, Mario refers Miyamoto as his "father" multiple time, and Miyamoto refers Mario as his "child".</ref>
+<!--|friends = {{Scroll|
+[[SMG4]] (best friend)<br /> [[Luigi]] (younger twin brother)<br /> [[Fishy Boopkins]]<br /> [[Bob Bobowski]] (close friend)<br /> [[Meggy Spletzer]] (closest and 2nd best friend)<br /> [[Saiko Bichitaru]]<br/> [[Tari]]<br /> [[Melony]]<br/> [[SMG3]]<br/>  [[Chris Gordman]]<br /> [[Swagmaster6969696969]]<br /> [[Karen Katphish]]<br/> [[Bowser]]<br /> [[Toad]]<br /> [[Peach Toadstool]] (ex-girlfriend)<br /> [[Sonic the Hedgehog]] (most of the time)<br/>[[Steve]]<br /> [[Axol]]<br /> [[Nintendofan997]]<br /> [[FightingMario54321 ]]<br /> [[Shroomy]]<br /> [[Desti]]<br /> [[JubJub Boopkins]]<br /> [[Rob the Scarecrow]]<br /> [[Whimpu]]<br /> [[SMG1 and SMG2]]<br /> [[Bowser Jr.]]<br /> [[Jeeves]]<br /> [[Beta Luigi]]<br /> [[Toadsworth]]<br /> [[Goombs]]<br /> [[Goombario]]<br /> [[Bobby]]<br /> [[Yoshi]]<br /> [[Slenderman]] (best friend)<br /> [[Bendy]]<br /> [[Boyfriend]]<br /> [[Girlfriend]]<br /> [[Pete]]<br /> [[Cappy]]<br /> [[Tiara]]<br /> [[Greg The Alien]] (best friend)<br /> [[GageDawg]]<br /> [[AustinDawgyDawg]]<br /> [[Starman3]]<br /> [[EpicYoshiFan]]<br /> [[MCGustavo]]<br /> [[Old Man Hobo]] (friendly)<br /> [[Siren Head]]<br /> [[Susan Wojcicki]] (sometimes)<br /> [[Green Crewmate]] (best friend)<br /> [[Dr. Kawashima]] (possible best friend)<br /> [[Sans]]<br /> [[Clone Mario]]<br /> [[Future Mario]]<br/> [[Mariugh]]<br /> [[Luigar]]<br /> [[Huggy Wuggy]] (best friend)<br /> [[SMG0]]<br /> [[Kirby]] (Sometimes)<br /> Juan (sleep paralysis demon)<br /> [[Peppino Spaghetti]]<br /> [[Child Inkling]]<br /> [[Dora the Explorer]]<br />[[Simon]]<br />[[Marty]] (formerly)<br />[[Demoman]]<br />[[Toomp]]<br />[[Mr. WPNZ]]<br />[[Mr. Puzzles]]}}
+|enemies = {{Scroll|
+[[SMG4]] (sometimes, mainly in [[War of the Fat Italians (series)|War Of The Fat Italians]])<br /> [[SMG3]] (arch-enemy, formerly)<br /> [[Bowser]] (former arch-enemy)<br /> [[Peach Toadstool]] (sometimes)<br /> [[Toad]] (sometimes)<br /> [[Wario]]<br /> [[Waluigi]]<br /> [[Bob Bobowski]] (formerly)<br /> [[Saiko Bichitaru]] (formerly)<br /> [[SMG0]] (formerly)<br /> [[Francis]]<br /> [[The Police]] (when breaking the law)<br /> [[Hal Monitor]]<br /> [[Susan Wojcicki]]<br /> [[Desti]] (formerly)<br /> [[Luigi]] (sometimes)<br /> [[Weegee]]<br /> [[Teletubbies]]<br/> [[X]]<br /> [[Roprinplup14]]<br /> [[Villager]]<br /> [[Freddy Fazbear]]<br /> [[Bonnie the Bunny]]<br /> [[Chica the Chicken]]<br /> [[Foxy the Pirate Fox]]<br /> [[William Afton]]<br /> [[Springtrap]]<br /> [[T-Pose Zombies]]<br /> [[Kermit the Frog]]<br /> [[Dr. Pootis]]<br /> [[Heavy Weapons Guy]]<br /> [[Frankie]]<br /> [[7 Grand Dad]]<br /> [[Bootleg Sonic]]<br /> [[Ztar]]<br /> [[Mario's Father|his father]] (fiction)<br /> [[Justin Bieber]]<br /> [[Admiral S. Swipe]]<br /> [[Big Smoke]]<br /> [[Gabe Newell]]<br /> [[Crazy Toilet Dude]]<br /> [[SuperMegaGangsta1]]<br /> [[Prince Big Whoop]] (rival)<br /> [[Awesome Guy]]<br /> [[Sun Baby]]<br /> [[Goombini]]<br /> [[Mickey Mouse]] (formerly)<br /> [[??? (Bendy and the Spaghetti Machine)]]<br /> [[Whomp King]]<br /> [[Sarge]]<br /> [[Squirrel Soldier]]<br /> [[The Black Ghost]]<br /> [[Hall-9000]]<br /> [[Il Piantissimo]]<br /> [[GLaDOS]]<br /> [[Puppet]]<br /> [[Cloudrag0nz]]<br /> [[Virus]]<br /> [[Crazy Chinese Guy]]<br /> [[Crazy Japanese Guy]]<br /> [[Crazy Koopa]]<br /> [[It's a Bully]]<br /> [[Playtime]]<br /> [[Robot Clone]]<br /> [[Herobrine (Character)|Herobrine]]<br /> [[Mario's Clones]]<br /> [[Ganondorf]]<br /> [[Tubbie Wonka]]<br /> [[Oompa Loompa]]<br /> [[Assassin Guy]]<br/> [[Awkward Guy]]<br /> [[Crazy Guy]]<br /> [[Steve Guy]]<br /> [[Satan the Devil]] (formerly)<br /> [[SMG3's Painting]]<br /> [[Wolf O'Donnell]]<br /> [[Lou Albano]]<br /> [[Danny Wells]]<br /> [[Mario Head]]<br /> [[King Pipe]] (formerly)<br /> [[The Tubby Custard Salesman]]<br /> [[Tubby Bison]]<br /> [[SwagTubbie]]<br /> [[Koopa Bros.]]<br /> [[Goopy Le Grande]]<br /> [[Cagney Carnation]]<br /> [[Ronald McDonald]]<br /> [[Mutated Toad Block]]<br /> [[Xenomorph]]<br /> [[Banjo & Kazooie]]<br /> [[Gooigi]]<br /> [[Papa John]]<br /> [[Dr. Eggman]]<br /> [[Daddy Dearest]]<br /> [[Mommy Mearest]]<br /> [[Ruv]]<br /> [[Whitty]]<br /> [[Nintendofan996]]<br /> [[Baldi]]<br /> [[Mr. Incredible]]<br /> [[Inverted Mario Clone]]<br /> [[Mari0]]<br /> [[Maestro Mano]]<br /> [[Niles]]<br /> [[Lawyer Kong]]<br /> [[Kirby]] (Tormentor, sometimes)<br/>[[Scott The Woz]] (Occasional Annoyance)<br /> [[Demonic Goop]]<br /> [[Karen Katphish]] (sometimes)<br /> [[Peppino Spaghetti]] (business rival; formerly)<br /> <s>[[Mr. Puzzles]] (Arch-nemesis)</s><br /> [[Oneshot Wren]]<br />[[Marty]]<br />[[Clench]]<br /><s>[[Mr. WPNZ]]</s><br /><s>[[Toomp]]</s>}}
+|likes = {{Scroll|
+[[Spaghetti]]<br/>Humping [[spaghetti]]<br/>Being naked<br/>Fame<br/>[[Cake]]<br/>[[Pepsi]]<br/>Being mean to [[Luigi]](sometimes)<br/>Luigi<br/>Annoying [[Toad]]<br/>Attention<br/>Having swag<br/>Food<br/>[[Slenderman]]<br/>Anime (kind of)<br/>Being famous<br/>Pizza<br/>[[Ravioli]]<br/>Money<br/>Rapping<br/>Abusing [[JubJub Boopkins]]<br/>Some kind of chocolate<br/>Lakitu's Cloud<br/>His Friends<br/>Luigi taking care of him<br/>SMG4<br/>Steak<br/>Watching TV<br/>Costco’s $1.50 Hot Dogs}}|dislikes={{Scroll|
+Losing [[spaghetti]]<br/>Seeing his friends upset or in danger (most of the time)<br/>Exercise<br/>Drugs<br/>Anime (because he thought it was stupid)<br/>Everyone being mean to him<br/>Being ignored<br/>Being abandoned by his friends<br>Not being able to participate in activities<br/>Losing popularity<br/>Not having swag<br/>[[Minecraft]] (possibly)<br/>[[Toad (species)|Toad]] puns<br/>[[Spaghetti]] being threatened<br/>[[Freddy Fazbear]] & co.<br/>Vegetables<br/>[[Susan Wojcicki]] 
+bullying him<br/>Losing his friends<br/>School homework<br/>Getting deleted<br/>Vegan Spaghetti
+<br/>Posting about Among Us and Skibidi Toilets<br/>Rickrolled/Rick Astley<br>Chris Pratt (when portraying Mario)<br>Work<br>The Power Being Out<br>No TV Time<br>Reading<br>People being mean to Luigi<br>Seeing Luigi sad (most of the time)<br>Country music}}
+|weapons = [[Spaghetti]]<br /> AK-47<br /> MP5<br /> Glock 17<br /> Fire (when powered up with [[Fire Flower]])<br /> Among Us<br /> His Nose
+|quote = {{Scroll|
+"MAMA F*CKER!"<br /> "MMMAAAAAAAAAAAMMMAAAAAAAAAAAAAAAA!!!!!"<br /> "Ugghh... my [[spaghetti]] noodles!"<br /> "Oooh... f*ck!"<br /> "[[Spaghetti]]!"<br /> "Pingas."<br /> "Mario's gonna do something very illegal!"<br /> "STOP IT THIS IS NOT OKIE DOKIE."<br /> "Tokyo drift."<br /> "Let's get down to business, to cook up some food."<br /> "SpAgHeTtI!" (referencing his favorite food and very likely obsession)<br /> "Here comes the big sad."<br /> "Dying is gay."<br /> "Mario's DIK feels funny."<br /> "Itsa me, Bitch!"<br /> "Marios gonna die, Marios gonna die DIE."<br /> "You don't f*ck, with the Mario."<br /> "Objects that I have shoved up my ass."<br /> "How about you suck Mario's penis/ass!"<br /> "Mario's got to piss. I can't feel my pingas."<br /> "You Killed my Brother You sons of B* ches."<br /> "Why don't you kiss Mario's ass?"<br /> "RIP Super Nintendo chalmers."<br /> "Mario's gonna kill some b**ches!"<br /> "Here comes the big sad." <br /> "Stinky!" <br /> "*Italian gibberish*"
+"Oh, you've got to be f*cking with me"}}
+|hobbies = *Eating [[spaghetti]]
+*Showing his sexy body
+*Being swag
+*Causing anarchy across the [[Mushroom Kingdom]]
+*Spending time with friends
+*Making Gaming and Reaction videos-->
+|birthday = July 9<ref>''[[Mario's Plane Trip]] (2024)''</ref>
+|inspiration = {{W|Mario|His original version}}
+|signature = [[File:MarioLogo.png|100px]]
+|death = Many times
+|resurrected = Many times
+|powers = *Powers of the [[Avatar]]
+*Fat powers
+*Stretchy nose
+*The "Funny"
+|international_voice = Carlos Berenguer (Latin Spanish)<br>
+Mamoru Miyano (Japanese)
+|nationality = {{MUK}} [[Mushroom Kingdom|Mushroom Kingdomite]]
+|height=5'1" <ref>[[:File:Mario's Height.png|''War Of The Fat Italians 2022'']]</ref>}}{{Quote2|text={{Color|I understand [[SMG4|bro]]… Thank you… Thank you, for all the adventures…|red}}|source=[[SMG4: THE END]]|saidby=Mario as he hugs [[SMG4]], understanding that all good things must come to an end, as well as his final lines in the series}}{{Quote2
+|text = {{Color|MAMAF****ER!|red}}
+|saidby = Mario when he is pissed off/angry
+|audio=SMG4_Sounds_-_Mama_F___er.mp3
+}}
+'''Mario Mario''',<ref>''[[SMG4: Mario Waits in Line For Some Spaghetti|Mario Waits in Line For Some Spaghetti]], [https://youtu.be/153eoiqaN1Y?t=546 9:06] (2019)''</ref><ref>''[[SMG4: If Mario Was In... Anime|If Mario Was In... Anime]], [https://youtu.be/UHKPPv0Cgw8?t=463 7:43] (2021)''</ref><ref>''[[Mario's Plane Trip]], [https://youtu.be/fo31JWhERU4?t=72 1:12] (2024)''</ref> also known as '''Mario the Sexy Plumber'''<ref>''[[Super Mario 64 Bloopers: ṩṩἔᾗмὄḋᾗᾄʀ 5 (WAT O O edition)|ṩṩἔᾗмὄḋᾗᾄʀ 5]] (2013)''</ref><ref>''[[R64: Idiot karts 101|Idiot karts 101]], [https://youtu.be/-DrdRL5zT9w?t=397 6:37] (2013)''</ref> and '''Mario #8052011'''<ref>''[[SMG4: The Grand Mario Hotel|The Grand Mario Hotel]], [https://youtu.be/nawJuImVN4M?t=109 1:49] (2017)''</ref> and simply referred to as '''Mario''', is one of the two main protagonists (alongside [[SMG4]]), being the most prominent one in the [[SMG4 (series)|'''''SMG4'' series'''.]] He is based on the actual video game character of the same name, {{W|Mario}}, from the [[Nintendo]] IP {{W|Mario (franchise)|Mario franchise}}. 
+
+He is an idiotic fat Italian plumber who is SMG4 and [[Meggy Spletzer|Meggy]]'s best friend, [[Luigi|Luigi's]] older twin brother, the [[Avatar]] of [[SMG3]] and SMG4, [[Bowser]]'s former arch-nemesis, [[Princess Peach]]'s inconsistent love interest, and the co-leader of [[SMG4's Gang]].
+
+Well known for being immensely stupid, somewhat narcissistic and just a flat-out troublemaker on a daily basis, Mario's actions often antagonize and ruin people's lives. Yet when things are at their absolute worst, Mario proves capable of showing even an ounce of selflessness and compassion. He cares very deeply about his friends, especially his best friends, and his brother [[Luigi|Luigi.]] Mario is oftentimes self-aware of the crazy world he lives in and uses this awareness to solve issues.
+
+[[Arcs|After many trials and errors throughout his life]] and hearing the official retirement of SMG4, Mario, who now finally becomes a true friend by letting go of his fear of loneliness, hugs him and says that he fully understands that all good things must come to an end, before he tearfully thanks him for all of the memories about all the adventures they've been on for 14 years. Mario leaves the Showgrounds to go back to being the mascot of Nintendo and the hero of the Mushroom Kingdom along with his brother, hoping he will meet his friends again one day.
+
+==Roles==
+He is also the main protagonist of Season 1, one of the main protagonists of Seasons 2-8 (alongside [[SMG4]]) of the Classic Era, and one of the three main protagonists (alongside SMG4 and Meggy) of the Modern Era.
+
+He also is the deuteragonist of Season 9, serving as the main protagonist of the ''Waluigi Arc'', a major protagonist in The Rapper Bob Arc, one of the four deuteragonists (alongside Desti, Saiko Bichitaru and Fishy Boopkins) of the Anime Arc, and the deuteragonist of Meggy's Destiny: An SMG4 Movie.
+
+He is the deuteragonist of the Cosmology Lore, serving as the main protagonist of Season 10 and The YouTube Arc, the deuteragonist of seasons 11–12, The SMG4 Movie: 10 Year Anniversary Special, the Genesis Arc, and the Revelations Arc and one of the two deuteragonists of SMG4 Movie: REVELATIONS (alongside [[SMG3]]), and one of the two main protagonists (alongside [[SMG4]]) of The Lawsuit Arc.
+
+After Cosmology Lore, he serves as one of the main protagonists of Season 13, specifically being the deuteragonist of ''SMG4 Movie: IT'S GOTTA BE PERFECT,'' the tritagonist of ''SMG4 Movie: WESTERN SPAGHETTI'', the secondary antagonist of ''War of the Fat Italians 2023'', one of the deuteragonists (alongside SMG3) of [[Season 14]] and [[PUZZLEVISION]], one of the two deuteragonists (alongside Karen) of Season 15, the redeemed secondary antagonist of The Karen Arc, a minor character in the breakout mini arc, one of the two deuteragonists (alongside [[Mr. WPNZ]]) of ''[[SMG4: War Of The Fat Italians 2025|War Of The Fat Italians 2025]],'' and one of the two main protagonists (alongside [[SMG4]]) of the series finale: ''[[SMG4: THE END]].''
+
+==Biography==
+As revealed in [[SMG4: Mario Babies]], Mario was friends with [[Bowser]] in kindergarten, until they started fighting over a plate of [[spaghetti]] on a table. As they were too small to get to the table, they used numerous objects around to climb up to the table, (including a young [[Old Man Hobo]], whose hair was accidentally burned off by Bowser) but upon Bowser noticing [[Princess Peach]] walking by, he became smitten with her and sabotaged the plan by taking one of the dolls Mario was using to climb to the table and giving it to her as a present. When Peach rejected the gift, an angered Bowser proceeded to grab her and hold her hostage. Mario, annoyed with Bowser, kicked him away with a [[Koopa Troopa]] Shell the future king of [[Koopa Troopa|Koopas]] threw at him. The shell bounced back and hit the table with the [[spaghetti]] plate. Out of curiosity, Mario ate the [[spaghetti]], finding it so tasty that he became obsessed with the food ever since and grew a mustache. 
+
+As revealed in [[SMG4: SMG4's Origins]], Mario was once a normal intelligent plumber who was heroic and protective of [[Peach Toadstool|Peach]] and the [[Mushroom Kingdom]] from Bowser. After the events of [[Super Mario 64]], Mario and Peach, who still had a loving, healthy relationship at the time, witnessed [[SMG4's Guardian Pod]] crash-land in the Kingdom. They went over to inspect the Guardian Pod. Mario attempted to come closer to it until it zapped him, turning him into a stupid, psychotic, glitchy parody of himself. Mario proceeded to get naked and threw the princess far into the sky, causing her to get furious with the plumber and eventually become the estranged "friend" of his put, and severely complicating their romantic relationship as well. [[SMG4]], seeing this, proceeded to record Mario and post it online. This restored some of Mario's sanity but still left him quite stupid. SMG4 then realized the potential he has by recording Mario's antics and from then on, they become an iconic duo. One day, while SMG4 was filming Mario and Bowser spinning, they witnessed the arrival of [[SMG3]] in [[SMG3's Guardian Pod|his own Guardian Pod]]. When SMG3 chased SMG4 for calling him stupid, Mario told the camera to not do drugs. They later dumped SMG4's Guardian Pod into the [[Dark Web]] and accepted everyone had already become mentally unstable due to its influence. Mario then offered SMG4 a room for him in [[Peach's Castle]].
+
+Throughout the years, many different versions of Mario's backstory have been told, each of them contradicting his real one as well as each other. 
+
+According to [[Super Mario 64 Bloopers: How Mario was Born]], he was born out of a cosmic event and crashed in Nintendo's headquarters. While on a playground, Mario reproduced (due to a problem in his genetic makeup) and gave birth to [[Luigi]] (which would make him Luigi's birth-parent). After taking refuge in a dumpster, SMG4 found the two brothers and offered them jobs. Mario himself debunked this story, as the book detailing this was written by some hobo.
+
+According to [[The (TOTALLY ACCURATE) Documentary of Mario]], he was apparently born in 1928 in Italy. However, [[Mario's Father]] was apparently disgusted at his appearance and tried to kill Mario with a combat knife to "prevent it from laying eggs." This incident was accidentally photographed by either his mother or a doctor for his celebration card, where Mario was mistaken for a girl. Instead of being happy though, his parents abandoned him in an alley (it was possible that it was the father's idea, and the mother was reluctant) and sped off, accidentally crashing and dying. As a result, Mario grew up without any parental love, resulting in his stupidity and selfishness. 
+
+2 years later, he was found and taken to an orphanage where he met Luigi and formed a bond with him (though Mario would occasionally mistreat him). When he and Luigi attended high school, Mario wasn't much of a great student but was nevertheless popular at the time. He, however, had a tendency to dance in the shower and it was also here where his [[Spaghetti]] addiction started. At some point, Mario started taking drugs. These led to horrible consequences, however, and he started acting completely insane and weird, such as trashing an office and speaking in German despite being Italian, spooking his classmates on a pool, dancing on the roof, and finally burning the school down to the ground, much to the principal [[Larry Fattman]]'s frustration and resulted in him hating the man forever. As a result, Mario's reputation hit rock bottom, and it would take 2 to 3 years before he recovered. 
+
+Afterward, he and Luigi searched for a job and joined The Plumber Academy for Idiots, and though Mario did not graduate (as he apparently must have missed 3 years of class), he still got the job. Some years later, Mario was called by Peach to help clean up her castle (or as she put it, "clean her shit"). There he met Bowser for the first time and traumatized the [[Koopa Troopa|Koopa]] King by making him drop his sandwich. Ever since then, Mario visited the castle more often (though his stupid antics resulted in [[Toad]], who initially liked him, to hate him and everyone else in the castle, turning the once-happy mushroom into the grumpy midget he is today). At some point, Mario also became Nintendo's mascot, but due to rumors about him taking drugs again, he was fired but retained his mascot status.
+
+After [[Arcs|many trials and errors throughout his life]] and [[Thank You for Everything|hearing the official retirement of SMG4]], Mario, who now finally becomes a true friend by letting go of his fear of loneliness, hugs him and says that he fully understands that all good things must come to an end, before he tearfully thanks him for all of the memories about all the adventures they've been on for 14 years. SMG4 hugs back and says thanks for being the best friend he could ever asked for. 
+
+According to [[R64: Mario Simulator]], Mario dies in the year Chicken.<ref>[[R64: Mario Simulator]] (at [https://www.youtube.com/watch?v=RLQx3KjU3wQ&t=210s 3:30])</ref>
+
+==Appearance==
+[[File:Stupid mario render by superwarriorofficial de1vm9i.png|thumb|120px|Mario's appearance]]
+Mario's design is the same from his game's counterpart, but he is a bit portly (albeit earlier bloopers constantly referred to him as morbidly obese due to his relentless gorging on spaghetti, likely for comedy factor). Depending on what mood he's in, his eyes can go crossed or fish-eyed, as well as his mustache can grow and shrink at will and is shown to be detachable at times (both of these mainly for gag and comedy sake). Unlike [[SMG4]], who was an original IP since the end of the [[Lawsuit Arc]], Mario has never been redesigned.
+
+==Personality==
+[[File:Images Taken Moments Before Disaster (SMG4's Origins).png|thumb|Before getting zapped by the USB, Mario's personality and intelligence were both normal.]]
+[[File:F5A5E1E5-2721-4D81-ABDF-7EAB4C4277AE.png|thumb|Mario's eyes crossed outward, signaling his moments of stupidity.|alt=]]
+Prior to [[SMG4: SMG4's Origins|getting zapped]] by [[SMG4's Guardian Pod]], Mario was just like his counterpart from the mainstream ''Super Mario'' series; a friendly plumber who helped anyone in need, devoting most of his time to rescuing [[Princess Peach]] of the [[Mushroom Kingdom]], and participated in sports matches, kart races, and "partied" often (which are all activities that he still does today, albeit in more crazy ways).  
+
+However, after he was zapped, his personality took a complete 180. In a turn for the absolute worst, Mario became a lazy, mischievous, foul-mouthed, reckless, idiotic, and occasionally selfish man-child (far more childish than his normal counterpart). He became very antagonistic and somewhat narcissistic, somewhat similar to [[Bowser]], behaving very recklessly and abrasively, often doing dangerous or harmful things to himself and others, and showing little care for most people. He was apparently a bit of a sociopath, often committing various violent acts and/or criminal activities, and even killing various citizens on a regular basis sometimes due to his stupidity or carelessness, but usually due to his bad temper, often involving or providing the opportunity to obtain [[spaghetti]], always showing a complete lack of remorse for his actions. The most iconic example of this happens in [[R64: Freddy's spaghettiria|R64: Freddy's Spaghettiria]], in which he gets so fed up and annoyed by the animatronics that he viciously assaults each of them one by one, ironically becoming ''their'' hunter in an iconic turn of events at the end. From [[Season 3]] to [[Season 4]], Mario's actions seemed to be based less on stupidity and more on his recklessness and apathy (though there were many times were all three traits played a part in informing his actions), as he to take part in activities such as partying, drinking, and doing drugs, which were often the reasons behind his chaotic and senseless behavior at the time. During this time, he was much more sensible but also much more narcissistic and apathetic. While he truly cares for his friends and family, he seemed to care more about only himself, partying, and especially spaghetti, which is his favorite dish which he maintains a bizarre obsession and addiction to, and refers to it as his girlfriend or wife; being shown willing to trade anything for it, including [[Super Mario 64 Bloopers: Account Loss|SMG4's YouTube Account]]), to which his addiction for the latter went so far that he actually stole spaghetti from other people, never sharing it with anyone. In fact, the mere thought of losing spaghetti will either [[R64: The Spaghettipocalypse|drive him insane]], [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 0 - Release the Randomness!|make him cry in frustration]] and even [[Super Mario 64 Bloopers: Spaghetti Law.|commit suicide]], (which fails due to him always having extra lives). 
+
+Mario's extreme laziness and apathy have made him a hater of socializing (though it was temporary) and exercising. He also sometimes refuses to help his friends, family, and other people, even in life-or-world-threatening situations unless convinced, blackmailed, or threatened, making him somewhat of a sociopath with little empathy for others. This is most notably seen whenever [[Peach Toadstool|Peach]] gets kidnapped by [[Bowser]], as he'll often refuse to save her from the Koopa King, and always seems annoyed on the occasion that he actually does go save her (though this is somewhat understandable, due to how often of an occasion it is that she gets kidnapped). Some other examples of this is are in [[SM64 Bloopers: Shy Guy Showdown]], where he flat-out admitted he did not care if the Mushroom Kingdom was going to be taken over by the [[Shy Guy (species)|Shy Guys]], only stopping the takeover due to the fact that the Shy Guys would destroy the Kingdom's spaghetti supply. Also, in [[SM64: Bad Star's Back! 300k Special]], where he refused to stop the [[Ztar]] from causing chaos in [[Mushroom City]], despite the Ztar's genocidal tendencies. 
+
+Mario's apathy could also cause him to be very careless and sometimes even cruel to others, and especially to [[Luigi]], his own brother, usually acting like he doesn't care about him at all. Throughout the series (and especially in the earlier seasons), Mario is often shown making fun of Luigi, laughing at his weakness and cowardice, calling him gay, not caring about his whereabouts or ambitions, or even whether he got hurt (there was a running gag where Luigi would get hurt, usually by accidentally being shot by Mario, only for his brother to not care, stating that "it's just Luigi.") Mario can also be a rather cruel prankster, as shown in [[SMG4: The Demon Among Us]] where he ruthlessly pranked [[Shroomy]] in a flashback. The Anti-Shroomy personality did not take these pranks well, claiming it was all the more reason to kill Mario and the others. The cruelest side of him is shown in [[SMG4: Mario Gets【﻿Ｗｏｋｅ】]] when he acquired the [[YouTube Remote]] that [[Susan Wojcicki]] dropped. Mario completely abused the device on everyone; friends, family, citizens, all without regretting what happened to them, (including getting an electric eel to bite Luigi's crotch and sending [[Axol]] into the [[Internet Graveyard]], to which he then quipped that "nothing of value was lost"). Even after the remote broke, causing time to stop, Mario continued to torture characters like they were playthings.
+
+His biggest flaw is his immense stupidity and lack of common sense, something to which even he admits, although he sometimes calls himself "smart." Though not as dumb as the likes of [[Frankie]] or Bob, Mario apparently did not know what [[Super Mario 64 Bloopers Short: Mario Takes the Idiot Test|1+1 was]] or [[Super Mario 64 Bloopers: Rich Glitch|any number past 10 (aside from 1 million)]] until [[Baldi]] [[SMG4: If Mario was in... Baldi's Basics|taught him math]] and had also forgotten [[SM64: Mario learns to type|how to type]] or how to count despite having been able to do so in earlier episodes. This also leads to him having short-term memory loss; constantly forgeting vital information, which is best shown in the [[Genesis Arc]] (which annoyed [[SMG4]]). Mario's stupidity has caused many problems for him, his friends, and the citizens of the Mushroom Kingdom. Even when he means well or has good intentions, the problems caused by his senseless actions would often affect his friends, such as SMG4, which would cause the two to often get into fights (which ultimately resulted in the [[War of the Fat Italians (series)|''War Of The Fat Italians'' series]],) and Princess Peach, as his new personality would put a strain on their romantic relationship, and Peach would get so fed up with his frequent antics that she'd sometimes be relieved to be kidnapped by Bowser so that she didn't have to deal with them all the time. Mario's stupidity would also cause great harm, abuse, and trauma to [[Toad]] (who was formerly Mario's biggest fan), which caused him to be ''severel''y annoyed by and even somewhat resent the plumber, as well as causing the mushroom a significant decrease in quality of life due to the chaos he was constantly subjected to at the castle; ultimately leading him to develop a severe depression and eventually a candy addiction, which would cause various other problems for the cast. This would even affect Luigi, as Mario's escapades would also often cause trouble for his brother yet wouldn't do anything about the aftermath of his mischief, leaving his brother to fix it all. This idiocy annoys and even downright angers his friends, especially SMG4 and Toad, and they often mock him, berating him for his foolish decisions, and even getting physical on him (sometimes disproportionate), as well as insulting him with slurs and names, such as “moron,” “dumbass,” and “r*****.” (These insulting names have died down in recent years, however.)
+
+[[File:Download .jpeg|thumb|left|Mario giving the middle finger to a Bob-omb, showcasing his rude behavior.]]
+Mario's stupid and careless nature also leads him to be very disrespectful and disobedient. He constantly does things that other people tell him not to (such as touching the painting leading to the [[Bootleg Dimension]] in [[SM64: THE BOOTLEG DIMENSION]]) which often causes problems for his friends and sometimes the world, though this behavior might be attributed to curiosity. According to a poster (fittingly called "Why Mario Sucks" due to the club's nature) in [[Mario and the SECRET CLUB]], he always eats all the food in [[Peach's Castle]] and often never takes a bath when asked, further showing his disrespectful tendencies. He generally has a huge tendency to not take nearly anything seriously (unless it's something trivial, or only something he cares about), which extends even to later parts of the series. For example, even after learning that he is the [[avatar]] in [[SMG4: The Other Universe]] whose death would doom his entire universe, it seems that the only thing that he cares about is that he's technically SMG4's "papa", and thus made multiple unfunny jokes that only enrage SMG4. 
+
+[[File:Mario teaches tyoung.gif|thumb|right|Mario's short temper usually leads him to becoming destructive.]]
+His short-tempered nature also left him capable of getting annoyed easily, being known for his violent tendencies and lashing out at people in this state, as well as often yelling at people, which usually leads to his infamous quote "MAMAF*CKER!". This is most seen whenever he yells at Peach whenever she gets kidnapped, ruthlessly beats or throws Bowser for doing the kidnapping, as well as often getting annoyed by [[Toad]] whenever he's under the influence of candy, even going as far as attempting to kill him in [[SM64 Bloopers: The Toadassass-ination|one of the earlier episodes]].
+
+He appears to have Attention Deficit Hyperactive Disorder (which makes him incapable of listening or focusing on the task at hand), a few sociopathic tendencies (which relates to his occasional lack of empathy, as seen above, though he seems to be dropping this) and Intermittent Explosive Disorder (which is related to his extremely short temper).[[File:238EE966-C4BA-4E61-A8B7-0CD42400FE3D.png|thumb|left|150px|Mario's idiotic moments often involve him being naked.]]Mario's stupidity led to the [[The Grand Mario Hotel|Grand Mario Hotel]] greatly declining in quality, Nintendo to go into bankruptcy by [[If Mario Ran Nintendo|using its money to buy food]], [[R64: Mario The Waiter|unintentionally made]] [[Gabe Newell]] destroy his restaurant, the creation of some of [[SMG4's Gang]]'s worst enemies, such as [[Roprinplup14]], and a select few people to lose their minds to the edge of insanity (it is also shown in [[Super Mario 64 Bloopers: Plumber Academy for Idiots]] that he skipped 3 years of plumbing school and missed kindergarten, forcing him to take them both all over again). Almost all of this led to Mario being brutally punished (due to some SMG4 characters being extremely vengeful and seeing violence and sometimes even murder as the only way to teach somebody a lesson), including being beaten to a pulp, burned to a crisp, crushed, blasted, shot, blown up, etc. As a result of this idiocy, many people tend to underestimate Mario and see him as worthless and useless, leaving it to the plumber to prove them wrong.[[File:Screenshot 20200620-150931 YouTube.jpg|thumb|right|150px|Mario figures out that he and Yoshi would fall all the way down to Bowser's bouncy castle from space.]]
+Although normally being unintelligent, Mario shows signs of being much smarter than he seems & possibly but slowly regaining back his intelligence before the Guardian Pod Incident. In [[SMG4: Stupid Mario World]], he was able to figure out that he and [[Yoshi]] would fall all the way down to [[Bowser|Bowser's]] bouncy castle from space. In [[SMG4: If Mario was in... Fall Guys]], when he finds himself unable to walk without slipping due to the floor being covered in ink, he uses an [[Inkling]] to skate back to the non-ink covered areas of the floor. In [[SMG4: If Mario Was AMONG US...]], Mario used a green pillow as a decoy for the [[Green Crewmate]] to trick [[Xenomorph]] disguised as the Brown Impostor from being deprived from his gun. In recent episodes, Mario's stupidity seems to have completely disappeared, such as in [[SMG4: If Mario Moves, He Dies]], where his intelligent side is more prominent. For instance, he relied on intelligence instead of his usual violence to solve his problems, such as when he was underwater, he extended his nose so that it would reach ground level for him to breathe. However, he seems to have gone back to his idiotic ways in [[SMG4: If Mario Was In... Nickelodeon]], where he unintentionally destroyed the world by wishing for a giant plate of spaghetti and burning Dora's Grandma's house in search of food. Despite this, in said episode, he also used his intelligent side by asking Peppa Pig if she wanted to see how to make a portal to The Nether in Minecraft, which allowed him to escape, and he also dressed [[Squidward Tentacles|Squidward]] in his clothes to trick [[Mr. Krabs]] and [[SpongeBob SquarePants|SpongeBob]] into attacking him instead of Mario, and in [[SMG4: If Mario Was In.... SQUID GAME]], Mario quickly spat out his unfinished dalgona piece to distract Meggy, and then got the upper hand by shooting her from behind while she was running away in sheer horror. The biggest example of him being logical and smart was in [[SMG4: The Super Mario Stupid Show]], where he correctly theorized that SMG4 went insane to try and get millions of viewers. In [[Meggy Answers Your Questions...]], Meggy theorizes that Mario is smarter than he lets on. [[Video ends when Mario gets 1 IQ ft. Luigi]] reveals that Mario's IQ changes vastly depending on the situation, and he'll act dumber with a higher presence of memes (due to [[SMG4's Guardian Pod]], which is shown in [[SMG4: If Mario Was In... Splatoon 3]]). This explains many of Mario's actions in the series, as he'd often go from calm and sensible (often even being annoyed by the stupidity of others in the earlier seasons and only behaving stupidly while under the influence) in some episodes, while being wildly stupid and irrational in others. Despite this, he was still mostly seen as a chaotic idiot due to the abundance of memes in the Mushroom Kingdom. 
+
+Due to all the negative traits listed above, he was often seen as a horrible, and sometimes almost irredeemably malicious jerk by others in the Mushroom Kingdom in the older episodes. Mario's stupidity and terrible reputation has led to [[Roprinplup14|several]] [[Jeeves|inconvenienced]] [[Larry Fattman|citizens]] of the Kingdom absolutely despising him and wishing him to die. While Mario, prior to being zapped, was beloved and adored by citizens of the Mushroom Kingdom, and had a loving relationship with all his peers, he now was known as the fat idiot whose stupidity often caused harm to his close friends and loved ones. The once adored hero of the Mushroom Kingdom had fallen from grace and glory; detested and despised by various members of the Mushroom Kingdom while lacking the mental capacity to control himself or even understand why. Mario's philosophy is revealed in [[SM64: Meet the Mario.|SM64: Meet the Mario]], in which he openly discusses his insecurities. Mario's mysterious spaghetti addiction, which even remained with him [[SMG4: If Mario Was Smart|while he was smart]], had finally been revealed. His obsession and love for spaghetti was not rooted in his lack of intelligence, but were rather rooted in feelings of loneliness and inadequacy. Mario understood that he wasn't very smart or well liked by those in the Mushroom Kingdom, yet through those feelings of sadness and self-doubt, Mario states that he was okay as long as he had his spaghetti. This was why Mario was so emotionally disengaged and apathetic in the early seasons of the series. The barriers formed by his sudden change in his intelligence had caused a negative, abrupt shit in his life. The overwhelming demands of people expecting intelligence and reliability from the plumber, and chastising him for his shortcomings had caused sadness and insecurity in the plumber; and the spite that developed from those growing feelings of inadequacy from these demands had driven him to becoming emotionally abrasive and invulnerable. Meanwhile, spaghetti was the one thing in Mario's life that was constant; it never disappointed him, never asked for him to better, and he could never let it down; so he reserved his care for spaghetti, forming an emotional bond with it and only it, and becoming emotionally reclusive towards everything else.
+
+However, even back then, despite all his negative traits derived from his stupidity and apathy, Mario still was capable of being kind and compassionate, showing grace and charisma to the audience and many of those around him. Despite the issues caused by his selfishness and idiocy, Mario was very loyal to his friends, and especially SMG4, as the two would often go on many fun adventures with each other, and would always have each other's back. Another great example of this is his relationship with [[Luigi]]. Despite often bullying and playing mean tricks on his brother, seemingly not caring much for him at all, Mario is distraught when he accidentally kills him [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 9 - Time travel edition|during a kart race and literally time-travels in order to revive his brother]]. In [[Mario 64: Love for Luigi. (Valentine's Special)|Mario 64: Love For Luigi]], Mario supports Luigi and tries to help him not be lonely on Valentine's Day, trying to help him get with [[Princess Daisy|Daisy]] (in his own Mario way). Like his canon counterpart, Mario also could be very helpful and thoughtful, as he would still try to help people with their problems while asking for nothing in return (albeit, this was a muh rarer occurrence these days). While his attempts to help people usually went wrong and just ended up annoying them, one time where it did go right was in [[SM64 Bloopers: Smexy Soccer]], in which Mario helps [[Goombs]] and [[Bobby]] beat their bullies in a soccer match. Not only that, but he was actually able to put aside his desire for the [[Golden Spaghetti]] and save the world twice from the [[Mario Head]] without being convinced to need to do so. Around this time, Mario was also much more sensible and competent than his past and future iterations, which also made him more efficient at helping people; being much more graceful in confrontations or when having to save the world, and being able to use his awareness of the crazy world around him and solve problems. Despite his sometimes abrasive attitude, Mario's good traits also made him able to form bonds with others, especially equally misunderstood characters like [[Slenderman]], as well as other unhinged or absurd characters such as [[Steve]] and especially Bowser, who, despite their frequent disputes over the princess, would actually develop a strong, close friendship that would last for the remainder of the series; going on adventures together and even starting a [[Cooking with Bowser and Mario (series)|cooking show]] together, the two would maintain a mutual respect for each other that lasted even throughout the series' final days. Mario's more admirable traits would also leave Peach to still have care and concern for the plumber, as she likely saw that he could still be a good person and wanted him to better himself. Even Toad only had a love-hate relationship with Mario, as despite their dynamic usually consisting of hating each other, the two would also often collaborate and hang out, help each other out, and work and fight alongside each other on many occasions.
+
+[[File:ImageFinalHoursMario&Meggy.jpg|thumb|left|200px|Mario comforting Meggy, showing his sweet side.]]
+Despite Mario's occasional compassion, however, he was still seen as a mostly negative character by the Mushroom Kingdom's citizens and his peers. However, this all changed with the introduction of [[Meggy Spletzer]]. Ever since she was introduced in [[SMG4: If Mario Was In... Splatoon]], Mario has always shown a soft side for Meggy. While originally messing things up in her world, [[Inkopolis]], like he usually does in the [[If Mario was in... (series)|''If Mario Was In...'' series]], he quickly shows compassion towards Meggy and genuinely tries to help her win the [[Splatfest]], before comforting her when they lost and promising to help her train to win the next one. This leads to them becoming fast friends, with Meggy quickly joining Mario and the other members of the SMG4 crew at the time in their crazy adventures, such as in [[SMG4: Wild, Wild Mario]], [[SMG4: The Mario Mafia]], and [[SMG4: The Movie Audition]]. Meggy was one of the few people who didn't chastise Mario for his stupidity, instead finding his antics humorous and engaging. Because of this, Mario was finally able to fully open up to someone for the first time since he had been zapped by the Guardian Pod. After Meggy was introduced, Mario would slowly become increasingly compassionate, caring, and levelheaded, slowly transforming into the idiot with the heart of gold that we know today. Many of his other, more negative traits, while not becoming completely obsolete, would still greatly lessen in prominence, such as his lack of heroism and empathy. This is the case in [[SMG4: If Mario was in The Sonic Movie|SMG4: If Mario Was In The Sonic Movie]], where he happily agreed to help [[Sonic the Hedgehog|Sonic]] avoid getting captured by the government. While still lacking in IQ, he now thrived in emotional intelligence; very ironic and opposite from where he stood at the beginning of the series. Mario's emotional development would help him grow bonds with newer characters, as well as further develop his friendship with older ones, such as SMG4, Bowser, and Luigi, resulting in various closely developed friendships and truly meaningful relationships for the first time in years. Over the course of the series, Mario slowly began to redevelop his more empathetic and heroic traits. This shows most apparently in in [[SMG4: If Mario was in... Fall Guys]], where after learning about the truth behind [[Ernie]]'s actions, his ultimate goal was to take the crown and return it to its rightful owner [[King Bert]] to stop Ernie from his evil actions rather than giving it to Peach, who wanted the crown for her own selfish reasons. Mario could have easily used the crown for himself and acted as he did in [[SMG4: Mario The Supreme Leader]], as with it on, he was able to command many Fall Guys to attack Ernie but did the right thing in the end.  
+
+Following [[SMG4: If Mario Was In... Splatoon|her debut]], Mario would of course also continue to show his care for Meggy, comforting her and helping her train for the next upcoming [[Splatfest]]. Going back to [[SMG4: The Mario Convention!|SMG4: The Mario Convention]], Mario was in utter distress when her and Luigi were transformed into [[T-Pose Zombies]]. This is most consistently seen in [[The Anime Arc]]. In [[SMG4: Meggy's Bootcamp]], Mario was emotionally intelligent enough to console and support Meggy when she was stressing over the upcoming Splatfest, even giving his spaghetti to her in the now famous follow-up to the original rooftop scene. He was extremely desperate to find and save her when she was abducted by Mario's former [[Anime Cartel]] boss [[Francis]] to extract her ink. In [[SMG4: Final Hours]], Mario is incredibly desperate to find Meggy and make sure she was alive, as he dug through rubble and debris to try and find her, and is the only character this concerned to find her at this moment. In this episode, Mario also reveals that he is self-aware that he is a handful, but nonetheless, he still cares about his friends; comforting Meggy in her darkest hours in the aftermath of Desti's death, as well as later comforting her after the death of [[Mr. Puzzles]] in the aftermath of [[SMG4: War Of The Fat Italians 2025]]. Their relationship lasts to the end of the series, with them stating how they'd always be best friends in [[SMG4: One Last Splatfest]], the series' penultimate episode.  
+
+Mario's relationship with Luigi also develops drastically in this era. While he would show that he loved Luigi before, Mario shows more care and concern for his brother here than in these seasons than in the entire series leading up to. He is most consistently shown caring for Luigi in [[The Waluigi Arc]]. In [[SMG4: Mario And The T-Pose Virus]] and [[SMG4: The Mario Convention!|SMG4: The Mario Convention]], he is distraught when he was transformed into a [[T-Pose Zombies|T-Pose Zombie]], even attempting to kill [[Bob Bobowski|Bob]] in the former, as he was the reason Luigi got turned initially. Also, in [[SMG4: Mario SAW]], Mario was once again shown being distraught and broken when he thought that Luigi had died, which is ultimately what led to him finally rejecting [[Waluigi]] in that episode. He also chooses to save Luigi over the pizza in [[SMG4: If Mario Was Spiderman|SMG4: If Mario Was In Spiderman]], and in [[SMG4: Mario Does It To Em]], Mario is actually sad about causing distress to Luigi, which is something that he usually doesn't care about. However, the biggest, most recent example of this is in [[Luigi Doesn't Need Mario]], in which Mario consistently supports and protects Luigi, treating him nearly identically to how his canon counterpart does; supporting his cooking and eating his food, complimenting it even after he gets food poisoning from it while in his hospital bed, and even fighting [[Shigeru Miyamoto]] and NOA CEO ''Doug Bowser'' for his bro, stating that ''he's'' the only person allowed to bully Luigi. Mario also maintains a lasting relationship with Bowser, which is one of the few relationships that lasts throughout the entire series. The two continue their cooking show together into the final era of the channel with [[SMG4: Cooking with Mario & Bowser: World Tour]], and Bowser still stating his respect for Mario in [[Cooking With Bowser: The Last Roast ft. Luigi|Cooking with Bowser: The Last Roast ft. Luigi]]. Not only that, but Bowser shows loyalty to Mario even through [[Season 12]] and [[Season 13]], when most of Mario's friends were depicted as more critical and distant. This is the case in [[SMG4: Mario Steals The Constitution|SMG4: Mario Steals the Constitution]], where, when none of SMG4's friends were planning on attending [[SMG4: MAR10 DAY|MAR10 Day]], Bowser was the only one available and helped the plumber in his plan to steal the constitution and take away anyone's excuse not to come by making it a national holiday.  
+
+However, one of Mario's most important developed relationships is his relationship with SMG4. Throughout the years, the two had been going on crazy, life-changing adventures together; often fighting, but also always sticking by each other, through thick and thin, no matter what, showcasing a brotherly relationship between the two. They develop greatly throughout the ''[[The SMG4 Cosmology Lore|Cosmology Saga]]'', as they learn that the two are cosmically linked, with Mario being the avatar and SMG4 doing his best to protect the plumber, and showing that he'd go to the end of the universe for his friend in [[SMG4: War Of The Fat Italians 2021]]. At the end of [[SMG4 Movie: REVELATIONS]], when Mario and SMG4 think they're going to die, their last words were them telling each other that they had been good friends, through all the adventures, rivalries, chaos, and growth, and in the face of universal annihilation. Their brotherhood ran so deep that even Mario, the previously emotionally bankrupt and completely unserious goof, dedicated [[SMG4: MAR10 DAY|MAR10 Day]] to giving recognizing SMG4 as his best friend, and celebrating their bond. Their relationship is ultimately the focus of the [[SMG4: THE END|final episode]], in which Mario reflects on all his adventures with his friends, as well as the long, dynamic, ridiculous, life-changing journey he and SMG4 had gone on throughout the 14 years of his channel.  
+
+Mario, in general, cares very deeply about his friends. In [[The YouTube Arc]], his closest friends were seemingly erased by [[SMG3]], leaving the red plumber horrified and distraught. In [[SMG4: If Mario Was In... Nickelodeon]], he wished for a pet axolotl for [[Melony]] to remind her of [[Axol]] and comfort her about her loss. All of this is also on display during [[The Lawsuit Arc]], where Mario drops all stupidity and works to save his friends from Lawyer Kong. He is shown to have a more kind side in both [[Super Mario 64 Bloopers: My Best Friend Slenderman]] and [[SMG4: Mario VS Siren Head|SMG4: Mario Vs Siren Head]], where he was the only one to be nice to both [[Slenderman]] and [[Siren Head]], and tried to make them fit in the world. In the former, Mario even scolded other people for being afraid of Slenderman. In [[Season 4]] and [[Season 5]], he was portrayed as far more competent and likable than some of his earlier and later appearances.  
+[[File:Mario - I understand bro....png|thumb|Mario thanking SMG4 for all the adventures for 14 years.]]
+By the end of the series and SMG4's official retirement, Mario is one of the most emotionally intelligent characters in the entire show, being the sensible one against SMG4 in [[SMG4: LETS MAKE A DEAL]], as well as comforting Meggy on the death of and philosophizing the morality of Mr. Puzzles at the end of [[SMG4: War Of The Fat Italians 2025|WOTFI 2025]], to which even Meggy claims was profound. He is the one to rescue [[Peach Toadstool|Peach]] in [[SMG4: Saving Princess Peach]], reciprocating the hope and care that she showed him in the earlier seasons, and made. He makes an unbreakable promise to Meggy that they will always be best friends, no matter what happens between them in the future. As the [[Wizard Rock]] states in [[SMG4: THE END|the finale]] ultimately learns to become a true friend to SMG4 and the rest of the cast. After shaking hands with SMG4 for all the great times they had, Mario, on the verge of crying after what he's been through, waves a final goodbye to him, hoping for the best in him and his life, and shows gratitude for everything for 14 years before leaving the Showgrounds through a green warp pipe to start his new future. Hopefully they’ll meet again one day.  
+
+==Criminal Record==
+
+Throughout his misadventures, Mario has often broken the law in some episodes, either accidentally, out of stupidity, or for a good reason.
+
+Click on "Show Criminal Record" to see a list of his crimes.
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Show Criminal Record" data-collapsetext="Hide Criminal Record">
+'''NOTE:''' Not in chronological order.
+
+*'''Assault and murder''': Due to his short temper, Mario has assaulted and killed many people when they annoyed him, the most recent example being in [[SMG4: Mario Gets Stuck On An Island]], where he assaulted and threw an airline pilot out of a plane for insulting him. His stupidity can also cause him to kill, like at the end of [[SMG4: If Mario Was AMONG US...]], is which he thought that [[Green Crewmate]] was his brother [[Luigi]] which caused him to think that the real Luigi was an imposter, leading to his death. Even in some instances, when he was charged, he was nevertheless set free due to his mental state. Also, he threw Meggy into a gorge in [[Mario Reacts To Nintendo Memes]] and he managed to get the entire SMG4 gang killed in the Circle Challenge in [[SMG4: What If Mario Had $10,000,000?|What If Mario Had $10,000,000?]]
+*'''Aircraft Hijacking''': Of course on episodes [[Super Mario 64 Bloopers: Super Happy Magical Fun Fun Island]], [[SMG4: Mario Gets Stuck On An Island]] and [[SMG4: If Mario Was In Animal Crossing]], Mario hijacked two planes by going through the cockpit and kill for those who were in there (mainly the Captain and the First Officer) only when one of the flight attendants ran out of spaghetti or when they (including the captain) never heard about it <s>(likely referring to the {{W|September 11 attacks|9/11 attacks}})</s>.
+*'''Torture''': In [[R64: We're going on a Luigi hunt]], he tortured Luigi ruthlessly with a trash-talking parrot and a pole-dancing chicken due to the latter owing him money, but not paying it. He also forced his friends (including [[Toad]], who wasn't his friend) to participate in Jackass stunts in [[SMG4: The Mario Channel - Mario's Jackass]].
+*'''Animal theft and abuse''': In [[SMG4: Mario Preschool]], he stole animals from a farm to teach preschoolers about what sounds animals make, and kicked a cow. More recently, he is infamous for [[SMG4: Little Penguin Lost|throwing baby penguins off cliffs]] and kicking [[JubJub Boopkins]] for nothing more than cruelty and amusement. He also killed Mufasa of The Lion King by pushing him out of a cliff with a Gust Bellow while promoting social distancing in [[SMG4: Mario The Supreme Leader]].
+*'''Accidental bank robbery''': In [[Super Mario 64 Bloopers: Party Rock Prisoners]], he accidentally stole money from the bank while being drunk.
+*'''Using confiscated things and hijacking''': After spaghetti was banned from the Mushroom Kingdom in [[Spaghetti Law]], Mario and [[SMG4]] tried to bring it back by hijacking a truck filled with the dish. He also used anime paraphernalia to keep the [[Anime Secret Service]] Agents off of him in [[SMG4: Mario's Illegal Operation]].
+*'''Destroying companies''': While showing a [[Big Chungus]] how to make good video games in [[SMG4: Mario's Big Chungus Hunt]], Mario proceeded to dismantle Nintendo, Microsoft and Sony, the three biggest video game companies, by killing [[Shigeru Miyamoto]] and [[Master Hand]], shooting down Microsoft HQ, and slapping all of Sony's employees and security guards, all as an example.
+*'''Public nudity''': Mario has stripped down in public many times. One such case was in [[Mario Simulator Interactive! (500k Subscribers)]] if the player chose to have him persuade the [[The Police|cop]]. It was also implied in [[R64: A Theatre Mario.|R64: A Theatre Mario]], that he is a prostitute, someone who engages in sexual activities for payment (yes, it's true, it's all said in his membership card). This was toned down mid-2022 in [[Season 12]], where his nudity is covered with him wearing red underwear, possibly to avoid YouTube demonetization.
+*'''Framing''': Mario constantly frames people (mainly Luigi) for things that he does just to save his own skin from a beatdown. An example was in a flashback to [[SMG4: Detective Mario & Pikachu]], where he framed SMG4 for murder and made up a terrible excuse that he did it for winning a Super Smash Bros. match (he later used the same excuse at the end of the video when interrogated by [[Detective Pikachu]] as to why he stole [[Bowser]]'s statue, causing the latter to throw him in lava and burn him alive in retribution).
+*'''Reckless driving''': Mario sometimes is very bad at driving, which leads to him accidentally causing chaos and killing people. The most recent example was in [[SMG4: Mario's Prison Escape]], where he ran over and possibly killed a citizen with his kart.
+* '''Sexual harassment''': He sexually harassed everyone in the [[Mushroom Kingdom]] by touching their butts in [[The Mario Channel: MARIOBUSTERS]]. This aggravated SMG4 and many others to no end. He also threatened [[Playtime]], who is a minor, to "suck [his] pingas" in [[SMG4: If Mario was in... Baldi's Basics]].
+** '''Sexual Assault and Rape''': In [[SMG4: Stupid Mario Odyssey 2]], he nonconsensually humped a sentient cola bottle. He has also done similar things to [[Toad]] on numerous occasions.
+*'''Rampaging''': In [[SMG4: Super Challenge 64]], he had a challenge where he had to walk backward for 24 hours. While he did the challenge though, he unknowingly destroyed everything behind him and endangered people, which led to the Police assuming him insane and trying to arrest him. In the end, the entire military is called to kill him, and they end up nuking [[Mushroom City]].
+*'''Kidnapping''': In [[SMG4: The Mario Café]], he stole [[Yoshi]]'s daughter without a second thought. He also did this to SMG4 in [https://supermarioglitchy4.fandom.com/wiki/SMG4:_Mario%27s_Illegal_Operation SMG4: Mario's Illegal Operation]. In [https://supermarioglitchy4.fandom.com/wiki/SMG4:_What_If_Mario_Had_$10,000,000%3F SMG4: What If Mario Had $10,000,000?] he used Pikachu to power his car. He also kidnapped a lot of people to host his Meme games  show in [[SMG4: The Meme Games 2022|SMG4:The Meme Games]].
+*'''Illegal smuggling''': Mario done this so many times that it was revealed on [[SM64 Bloopers: Can the Villager come out to play?]] and [[SM64 Bloopers: The Hangover]] (when drugged [[Toadsworth]] with an illegal spaghetti contraband). One most famous example is on SMG4: Mario's Illegal Operation, he along with [[Fishy Boopkins]], became the newest member of the [[Anime Cartel]], a criminal organization that smuggled anime into the [[Mushroom Kingdom]] after its banning. After Peach lifted the ban, Mario's charges were probably dropped.
+*'''Speeding''': In [[Mario Simulator Interactive! (500k Subscribers)]], he could choose to ride a kart in order to catch up to Bowser but ended up going so fast that a cop pulled him over and prepared to arrest him. The player then can choose to have him continue driving, but if he/she ended up making him stop, the cop would arrest him. Mario had also done this in other episodes, causing the police to chase after him.
+*'''Extortion''': On some occasions, Mario threatens to hurt people if they don't do what he says. The most infamous case was in [[Super Mario 64 Bloopers: Youtube Mario?]] where he threatened to murder SMG4's family if the latter did not give him a shout-out on [[YouTube]]. The most recent example was in [[SMG4: Mario Waits in Line For Some Spaghetti]] where he threatened to blow up the [[Slowpoke]] in charge of bank withdrawal if the latter did not give him his spaghetti (the Slowpoke initially refused to give it when Mario gave him a fake card).
+*'''Trespassing''': In [[SMG4: Mario's Dangerous Delivery]] and [[SMG4: Mario School Club]], Mario trespassed into a police station and a school respectively, to do a specific action (in the former, he attempted to break [[Frankie]] out of jail due to Frankie being accused of orchestrating a car crash, and in the latter, he and [[SMG4's Gang]] attempted different clubs). He did the same in [[SMG4: Mario Goes to the Fridge to Get a Glass Of Milk]].
+*'''Tax fraud''': In [[SMG4: Mario Commits Tax Fraud]] as the title implies, Mario, not knowing how to pay taxes, committed fraud by writing down in the tax paper that he and Luigi made one coin. This resulted in [[Hal Monitor]] breaking into [[Mario's House]] and arrest him. His charges were dropped for helping Mr. Monitor taking down the [[Grand Council of Tax Fraud]].
+*'''Child abuse''': In [https://supermarioglitchy4.fandom.com/wiki/SMG4:_If_Mario_was_in..._Baldi%27s_Basics SMG4: If Mario was in... Baldi's Basics], he threw Playtime at a trash can. There was also a running gag starting from [[SMG4: The E G G]] that involved Mario yelling the phrase "[https://www.youtube.com/watch?v=zkcNLtn2gtk KICK THE BABY!]" before kicking JubJub with extreme force.
+*'''Arson''': In [[The (TOTALLY ACCURATE) Documentary of Mario]], he burned down his whole school to the ground due to how he was acting insane. However, the documentary is unlikely to be canon; he also did this to Peach's Castle so many times (when cooking spaghetti on his own is involved).
+*'''Resisting arrest''': As seen in Mario Simulator Interactive! (500k Subscribers) and SMG4: Mario's Prison Escape, Mario has resisted arrest multiple times.
+*'''Unlicensed dentistry''': In [[SMG4: Mario goes to the Dentist...]], he pretended to be a dentist after killing his [[Medic|old dentist]].
+*'''Abuse of power''': When Mario became King in [[SMG4: Mario The Supreme Leader]], he executed more authoritarian tendencies as his rule goes on. He was never charged as he had legal immunity as Supreme Leader (likely causing everyone to riot and commit sedition).
+*'''Attempted bribery''': In [[SMG4: Mario's Dangerous Delivery]], Mario attempted to bribe a police officer with unusual items in order to bail Frankie out. He evaded the police when he busted Frankie out of jail and was never charged.
+*'''Defenestration''': Mario do this so many times (mainly objects and Luigi), he also done this to both Peach (bumping her into to the bridge of the castle) & Meggy on [[Mario Reacts To Nintendo Memes]] throwing her off to the gorge from Super Smash Bros. after reacting to both the "Headshots are Useful after all" meme and the "Towering Heights Glitch" meme. (This includes SMG4 and Toad because of how stupid he was in various episodes, especially in the future).
+*'''Contract killing and causing a gang war''': On [[Mario Reacts To Nintendo Memes 2]], he showed up a ''Grand Theft Auto: San Andreas'' version of ''Splatoon 3'' on his phone causing both [[Big Smoke]] & CJ to assault Meggy during her college class, resulting to a gang war against her.
+*'''Battery''': In [[SMG4: If Mario Was In... ROBLOX]], when Mario landed in the world of Roblox, he crash-landed upon and accidentally killed [[Oofio's Girlfriend|a player]], landing on her face.
+* '''Property damage''':
+*'''Genocide''': In "[[SMG4: Mario Obliterates Minions]]", after killing several Minions through various means, Mario uses the Infinity Gauntlet to kill the survivors. He also unintentionally commits Koopa genocide due to the Gauntlet being on the wrong setting.
+*'''Vandalism''': In "[[SMG4: The Mario Mafia]]", Mario vandalized Bowser's clown car with the spray words saying: "[[Pingas]]".
+*'''Home Invasion''': In "[[Mario Reacts To Nintendo Memes 11 ft. Meggy]]", Mario and [[Meggy Spletzer|Meggy]] broke in an Octoling's House after Meggy sees the Meme as a "sitting duck".
+*'''Hit and Run''': In "[[Mario Reacts To Nintendo Memes 15 ft. SMG3]]", it was revealed that Mario ran over  a Pikachu.
+*'''Various other offences''': During his appearances Mario committed multiple crimes, often believing they are justified.
+*'''Theft''': He tried to steal [[SMG3's Sussy Notebook]] multiple times to give it to his "King" who is revealed to be [[Marty]].
+*'''Pokemon slaughter''': In the Blooper [[Super Mario 64 Bloopers: Darkness Takes Over|"Darkness Takes Over"]] Mario enters into a battle with a Giratina. He tries to battle it the right way but then gets bored and decides to take the easy way out - shooting the Giratina with a machine gun. He celebrates his victory but gets out of the area quickly when police show up and try to arrest him for "Pokemon slaughter".
+<gallery widths="185">
+Pianta gets thrown off of the airplane.jpg|Assault, Murder and Aircraft Hijacking
+The parrot and the chicken torturing Luigi.jpg|Torture
+SMG4 brings a cow to Mario.jpg|Animal Theft
+Come on you dumb cow!.jpg|Animal Abuse
+HEY LUIGI! thanks for getting the money!!!.jpg|Accidental Bank Robbery
+Mario and SMG4 hijacking the truck.jpg|Using Confiscated Things and Hijacking
+Shigeru Miyamoto gets thrown out of the window.jpg|Destroying Companies (Nintendo; by killing Shigeru Miyamoto)
+Master Hand got shot by Mario.jpg|Destroying Companies (Nintendo; by killing Master Hand)
+Mario destroy the Microsoft HQ.jpg|Destroying Companies (Microsoft)
+Mario slaps Goomba.jpg|Destroying Companies (Sony; by slapping Goomba)
+Mario slapping the security guards.gif|Destroying Companies (Sony; by slapping all security guards)
+Mario slapping Sony boss.gif|Destroying Companies (Sony; by slapping the boss)
+Mario stripping in front of officers.jpg|Public Nudity
+It's you! Cause I hate you and you beat me in smash yesterday..jpg|Framing (SMG4)
+Bowser beat me in smash.jpg|Framing (Bowser)
+Mario confront the police.jpg|Reckless Driving
+Mario slaps everyone's bums.gif|Sexual Harassment
+Mario Unaware Rampaging.gif|Rampaging
+Mario steals Yoshi's egg.gif|Kidnapping
+Mario, SMG4, Bob, and Boopkins in Aniem Cartel limousine.jpg|Illegal Smuggling
+Mario Speeding and Resisting Arrest.jpg|Speeding and Resisting Arrest
+I'll KILL YOUR FAMILY....jpg|Extortion
+Mario drills through police station.gif|Trespassing
+Mario will just write down that we made 1 coin.jpg|Tax Fraud
+Mario threw Playtime away.gif|Child Abuse
+Mario Burning Down The School 20200511211017.png|Arson
+I am uhh...the Dentist...guy for today..jpg|Unlicensed Dentistry
+0A9C572B-82E0-42C3-A07B-4AAB9CDED128.png|Abuse of power
+Hey there sexy. Think you can let Mario's friend out.jpg|Attempted Bribery
+Mario throw Meggy to the gorge.gif|Defenestration
+Meggy gets assaulted.gif|Contract Killing and Causing a Gang War
+Mario crush a female Roblox play.gif|Battery
+File:83CAEDD2-D784-426E-BFA8-E6E363F9DF17.png|Genocide
+File:9DF2D9BC-68B6-49C9-842E-F7145475D033.png|Genocide continued
+File:Screenshot 20200925-233741 YouTube.jpg|Vandalism
+ED7A730D-96D9-442D-A74D-F8E246013976.png|Home Invasion 
+</gallery>
+</div>
+
+==Powers and Abilities==
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Powers and Abilities" data-collapsetext="Hide Powers and Abilities">
+<center>
+{{Quote2
+|text=You do not mess with the Mario...
+|saidby=Mario, [[SMG4: If Mario Was In... Anime]]
+}}
+</center>
+[[File:Mario's true power levels.png|thumb|right|When Mario wants to, he can be very powerful and is not to be messed with.]]
+Although initially not appearing quite strong at first sight, Mario is actually very powerful, being capable of destroying the entire world. However, he rarely shows his true power levels, which is why he has easily been beaten up by a number of powerful characters. A notable exception was in [[Mario Plays: Five Nights At Freddy's]], where, after he became enraged, he easily killed all the characters in the game with no effort. He can easily be considered the most powerful character in the SMG4 series despite not often showing it but will when he wants to. 
+
+The official SMG4 character tier list had previously Mario ranked in the B-tier, one space behind Luigi. Though in the current and revised tier list, Mario is ranked at the top of S-tier, which is more accurate to what he's shown capable of in the series, being capable of [[Da supa Mareeo Brois Moveei|destroying universes]] and easily overpowering [[Melony]] twice in her [[Fierce Deity|fierce deity]] form while in Mario’s base form, knocking her out in one hit; the former of which was placed in S-Tier both times.
+
+=== Strengths ===
+Although Mario's abilities and physical strength throughout the [[SMG4 (series)|''SMG4'' series]] are inconsistent (primarily depicting him as one of the strongest characters in the older videos but often portrays him as almost useless in most of the newer videos, although the opposite is occasionally true). This is a list of abilities he has shown.
+
+* '''Infinite Lives''': While not commonly addressed, Mario's unexplained recoveries from seemingly fatal injuries are sometimes justified by the fact that he has extra lives. However, eldritch beings such as [[Niles|Zero]] don't abide to this, and can potentially kill Mario for good.
+* '''Superhuman strength''': Mario is one of, if not, the physically strongest SMG4 character in all of existence. Mario has been shown strong enough to punch and throw people from several feet away to miles away in the sky. This also includes striking people through doors, concrete walls, and other sorts of barriers or objects. He once, with a single punch, shattered a large window made of wire mesh glass in [[SM64 Bloopers: Luigi Labyrinth]]. He is able to casually lift and throw [[Bowser]], who not only is possibly far stronger, but also weighs over 1.428 tons. He casually uprooted the tree [[Meggy Spletzer]] was building a treehouse on in [[SMG4: There's Something Up With Meggy...]] He also punched a pilot straight through the window and down to the ground in [[Super Mario 64 Bloopers: Super Happy Magical Fun Fun Island]], and is even able to lift [[King Bob-omb]] (calculated to weigh 30 tons). He can also rip out a control panel of a train and even throw a weight-lift into the sky, taking out a commercial passenger-jet. [[SMG4: The Mario Channel - Mario's Jackass|After launching Fishy Boopkins in the sky]], he ended up making a plane crash into [[Professor E. Gadd]]'s workshop. In the [[The SMG4 Cosmology Lore|Cosmology Lore Saga]], Mario was shown to be stronger than canon Mario, who has various higher dimensional feats. Game-wise, he can lift and punt entire castles that weigh at least 61 million tons (meaning that his foot alone is 231 times more powerful than the atomic bomb that dropped on Hiroshima), break thousands of bricks with his bare hands, throw a baseball so fast it ignites the air, lift a neutron star (those are worth up to 2 Solar masses), break asteroids with ease, and most impressively, go toe-to-toe with universal and even multiversal threats, yet coming out unscathed every single times. In [[SMG4: Super Challenge 64]], once his path of backward sprinting started, he could not be stopped. He rammed & destroyed oncoming vehicles, went straight through concrete walls, heavily destroying small buildings, and managed to easily trample Son [[Goku]] and [[Shaggy Rogers]] two of whom are very powerful characters. He once defeated the [[Mario Head]] with a single jumping upwards fist strike, sending it into the clouds. In [[SMG4: To Become A God]], Mario easily overpowers [[Melony]] in her [[Fierce Deity]] form while in his base form with nothing but a mere ping-pong racket, striking her so hard that she was not only rendered unconscious, but came out of her super form entirely. (It is worth mentioning that Melony wasn't in control of her actions at that moment, but rather the ''actual'' Fierce Deity possessing her, which means that she was likely using her full strength. This would imply that Mario isn't just stronger than Fierce Deity Melony, but the Fierce Deity itself.) He then overpowers her again in the [[SMG4 Movie: REVELATIONS]], in which he kicks her across the room in her Fierce Deity form when she was possessed by [[Niles]], knocking her violently and strongly against a table. He also overpowers [[Jesus Christ|Jesus]] in [[SMG4: Mario and The God Box]], and literally tears a hole through the fabric of reality, pulling apart the universe as easily as opening a bag of chips in [[SMG4: The Very Safe & Legal SMG4 Show]] and pulling out a black hole, possibly granting him immeasurable strength.
+* '''Pyrokinesis''': Like in the mainstream ''Mario'' games, when Mario collects a [[Fire Flower]], he transforms into Fire Mario, can throw fireballs and manipulate fire. When drawing power from the [[Smash Ball]], he can use Mario Finale, his Final Smash from the ''Super Smash Bros.'' series which allows him to throw a powerful stream of fire. Videos prior to 2020 sometimes give Mario the ability to throw fire without the help of a Fire Flower.
+* '''Agility''': Despite his weight and shape, he has a great acrobatic capability. He also can greatly apply this to combat, as he can be very skillful when it comes to rapid, high jumps, flips, and tackles. A great example of this was [[Mariotale - If Mario was in...Undertale.|the time he got locked into combat with]] [[Sans]], or when he was able to leap through falling objects on a crashing plane when tasked with cooking spaghetti in [[SMG4: SMG4... Are You Ok?]]
+* '''Bilingualism''': Mario is shown to be bilingual, speaking in fluent English and Italian (his mother tongue). His skill is displayed in [[SMG4: High School Mario]], where he and [[Luigi]] were given an A+ grade by their Italian teacher. He can also apparently communicate by screaming as shown in [[SMG4: Mario VS Siren Head]]. According to [[SMG4: Mario goes to the Dentist...]], he is apparently fluent in Spanish, as he was able to successfully pass off as a Mexican dentist.
+* '''CAPturing''': Using [[Cappy]], Mario can take control of other people, enemies or inanimate objects.
+* '''Meme physiology''': Due to the [[Multiverse#SMG4|SMG4 Universe]] logic, Mario has a status of a joke character that can use meme or excessive grotesque powers such as the following:
+** '''Superhuman Speed''': Mario is usually very slow, but there are instances where he shows he had the capability of superhuman speed. There are many instances throughout the SMG4 series where Mario manages to run fast enough to keep up with or escape moving vehicles, such as in [[SMG4: Mario's Big Chungus Hunt]], where he was outrunning a Tank before the tank's operator stopped him by firing an armor-piercing shell directly at him. Mario was able to outrun many police cruisers in a high-speed chase running backward in [[SMG4: Super Challenge 64]]. Mario's top speed is extremely vague and varies a lot from one episode to another, but he has been shown to be just as fast, if not faster, than his rival [[Sonic the Hedgehog]], as his speed has been shown to be massively faster than light on many occasions, and even sometimes immeasurable, and broke several times the barrier of time and speed itself, his Backwards Long Jump technique increases his speed drastically. The most notable example of this is [[SMG4: The Stupid Mario Movie]], in which he casually goes so fast that he accidentally breaks through time and space and travels through multiple dimensions and even to [[Old Universe|another universe]] before ending up in a [[Da supa Mareeo Brois Moveei|dimension parallel to the movie]].
+** '''Superhuman Reflexes''': There were many instances throughout the SMG4 series where he was able to dodge bullets. He once [[SMG4: Mario Battle Royale|casually dodged shotgun rounds the instant they were inches away from landing on him]]. In [[Super Mario 64 Bloopers: 0% of Spaghetti]], he and [[SMG4]] casually dodge missiles and rocket launchers being fired by [[Cloudrag0nz|the guy]] they were robbing. Mario is shown to do this again in [[SMG4 Movie: WESTERN SPAGHETTI]], being able to dodge a missile from a rocket launcher with it being even ''closer'' to him than it was last time. On a scale perspective, it makes him faster than any other character in the [[Multiverse#SMG4 Main Universe|SMG4 Universe]], as shown many times, including dodging lasers, piloting vehicles that can travel faster than light, and sometimes even reacting faster than time itself.
+** '''Superhuman Durability''': Over the years, Mario has survived nearly everything thrown at him, from falling from great heights, falling from orbit, gunfire, explosions (greatly ranging in magnitude), getting attacked by Bowser, getting crushed, physical blows from [[SMG4]] (about as strong as him), to car & plane crashes, all barely fazed. He even [[SMG4: Mario VS Steve|survived being utterly beaten by a Super Saiyan 3]] [[Steve]] [[SMG4: Mario VS Steve|and taking a direct hit from his Kamehameha.]] In [[SMG4: Mario And The Experiment]], Mario was clinging to the face of [[Godzilla]] when [[Joe Boopkins]] threw a Jotaro-style flurry of punches onto Godzilla; Mario survived the pummeling while [[Godzilla]] was sent flying and dissipated from damage. It should be noted that Joe was [[Streaming Until I Hit 5̶ ̶m̶i̶l̶l̶ 5,100,000 Subscribers|stated to be an eldritch god]] by [[Luke Lerdwichagul]] and was shown strong enough to one-shot most characters on multiple occasions as well as [[R64: Mario's Boat Trip|obliterate large pirate ships]], as well as how strong and durable Godzilla is himself, and how hard the punch would need to be in order to knock him out. In [[SMG4: Super Challenge 64]], Mario is seemingly unhurt, and even unbothered after the [[Mushroom Kingdom Armed Forces]] dropped a nuclear weapon right on top of him from a Stealth Bomber. He didn't seem to take notice that he was hit by a nuke point-blank, neither the destruction of [[Mushroom City]] around him after it; he was too busy celebrating winning a bet made by Meggy (he was challenged to run backward for a whole day). He has survived shots from miniguns, AK-47s, and .50 caliber sniper rifles with no visible injuries. In [[S̶M̶G̶4̶: I Can't Believe It's Not SMG4!]], Mario got stabbed to the head by two swords and at the end of the episode he separated his head from his body without any kind of visible handicap. He has also survived decapitation multiple times and even being burned alive by characters like [[King Koopa|Cringe]] or Bowser. In [[SMG4: What If Mario Had $10,000,000?]], Mario was the only one to resist being stung by a swarm of bees, getting burned by the [[Angry Sun]], and the loud screechy singing voice of [[Toad (species)|Toads]], and in [[SMG4: Mario Does Literally Anything For Views]], he was able to easily take on being stabbed and shot multiple times without feeling the slightest bit of pain. At a baseline, Mario in the mainstream games has survived the resetting and pressure of the entire universe (and possibly the entire Marioverse), as well as going toe to toe with and coming out on top against multiversal beings. This is backed up by the series through some of his most impressive feats, as in [[SMG4 Movie: REVELATIONS]], Mario was able to survive a universe being thrown at him by [[Niles|Eldritch Zero]], a universal being (so a universe being thrown at him with the added force of an extra universe), and tanked it like it was nothing, and also went toe to toe with Zero himself as a giant in [[SMG4: War Of The Fat Italians 2021]]. Mario also has been shown to resist the lack of any potential dimension including time and space without being affected in any way in ([[SMG4: Mario Gets【﻿Ｗｏｋｅ】]]), as he was able to exist before [[Dr. Kawashima]] created the universe, further showing his absurd level of durability. Similar occurrences are seen in [[Super Mario 64 Bloopers: Time Travel Tells]] and [[Super Mario 64 Bloopers: Castle Jumping = Time Tavelling = Zombies|Super Mario 64 Bloopers: Castle Jumping = Time Traveling = Zombies]], in which he is shown able to survive without his own universe existing.
+** '''Immortality''': Mario, in general, has always appeared to be completely unable to ''truly'' die. He doesn't age, as he's been 24 years old since the beginning of the series (meanwhile, characters like [[Meggy Spletzer|Meggy]] and [[Melony]] have continued to age). It is very hard to kill him due to his ability of regenerating inhumanly fast, as well as being able to detach and reattach his head and limbs like it's nothing, and seemingly not being hurt even after going through major fatal injuries. However, in the off-chance that he does die, he always just respawns. While this immortality was almost breached by Zero, he proved it to be an incredibly difficult task to kill him even in that state, as shown by his next ability.
+*** '''Death Resistance''': Arguably his most impressive feat is his ability to simply choose to not die, even when an extremely powerful force is forcing death upon him. For one, in the episode [[Super Mario 64 Bloopers: Wallets and Dinosaurs]], near the end of the episode, [[God]] decides that it's Mario's time to die and go to heaven after finally retrieving this wallet from [[Yoshi]], yet Mario was seemingly able to just ''decide'' not to. It's important to note that this isn't something ''everyone'' can do, as in [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 7 (TOAST edition)]], a similar thing happens to [[MarioMario54321]], but he has no power to resist this. This would imply that Mario seemingly has the power to ''override God''. However, it doesn't stop there. In the series, the only character that's been shown to truly have the ability to kill Mario has been [[Niles|Eldritch Zero, or Niles]], by sucking the very ''essence'' out of a character. However, Mario seemingly has an extent of resistance against even ''this''. In the [[SMG4 Movie: 10 Year Anniversary Special]], Mario was shown to resist this for three and a half minutes before he was saved. This is especially impressive considering that the deaths of other avatars that Niles killed were nearly instant. However, more impressively, in [[SMG4: War Of The Fat Italians 2021]], Mario was able to resist Zero even longer this time, being able to hold him off for approximately 23 minutes and 14 seconds (when adding together the time he began getting zapped in [[SMG4: The Final Piece]] to the time when he was finally released in WOTFI 2021.) Even Mario's least impressive time spent of enduring this being 1 minute and 13 seconds is impressive compared to the other avatars considering that [[Spudnick]] only survived for exactly 60 seconds, and [[Fred|Fred's]] death was instant. Furthermore, in [[Super Mario 64 Bloopers: Castle Jumping = Time Tavelling = Zombies]], when Mario travels 10,000 years into the future, he meets [[Future Mario]], who is still alive (and the same age) 10,000 years later. In the future, the universe seems to be destroyed, as all there is Mario in a black void. This is further evidenced by the fact that there is, apparently, a zombie invasion in the year 2075, and evidenced even further by the episode [[Super Mario 64 Bloopers: Time Travel Tells]], in which Mario goes back in time to before Super Mario 64 exists and accidentally stops the game (and thus his universe) from ever being created. However, despite this, he is shown existing as his SMG4 self without the game ever existing. If all this is true, then this means that Mario can survive the destruction of ''everything,'' giving him incredible durability which can go even higher in [[SM64: Mario In Real Life!? (200 Vid Special)|Mario In Real Life]], especially if you consider that he still can use his powers in [[the Great Beyond]] (which is implied to still be the case in his few appearances in this realm during [[SMG4 Movie: REVELATIONS]]).
+** '''Anaerobic Functioning''': Mario is often seen in space or underwater without showing signs of needing oxygen. This trait is often shared with the older, r******* SMG4 characters. (While others haven't proven they can.) However, in [[SMG4: If Mario Moves, He Dies]], he wasn't able to breathe underwater, so he had to increase his nose size to the air to breathe. However, without an explanation, he is once again able to breathe underwater in [[SMG4: If Mario Was In... Nickelodeon]].
+** '''Hand-to-hand skill''': Although most of the time he is depicted as a coward, there are times he has displayed his true skill has proven himself to be a master at unarmed combat. Over the years he has been in many battles, winning most of them. He has his own unique style, with very fast and powerful punches and kicks and tackles. There are many good examples of this, especially in the earlier episodes, including [[SM64: Bad Star's Back! 300k Special|SM64: Bad Star's Back]], in which he takes out an army of psychotic [[Teletubbies]] almost entirely by himself, as well as his final fight with [[SMG4]] at the end of [[SMG4: Mario Battle Royale]]. In many FNAF related episodes (specifically [[R64: Freddy's spaghettiria|R64: Freddy's Spaghettiria]], [[R64: Return to Freddy's Spaghettria]], and [[Mario Plays: Five Nights At Freddy's|Mario Plays: Five Nights A Freddy's]]), all end with Mario obliterating the FNAF animatronics. He can hold his own and even defeat [[Sans]] in [[Mariotale - If Mario was in...Undertale.|If Mario Was In... Undertale]] (a character which [[Steve]], someone who is similarly powerful like Mario, struggled against), and has fought godlike beings such as the [[Mario Head]]. Also, in [[SMG4: Mario Steals The Constitution]], he and [[Bowser]] went hand-to-hand with the [[Barack Obama|Obama Prism]], a godlike entity in charge of protecting America's Constitution, and won. The most recent example of this is in the episode [[Luigi Doesn't Need Mario]], in which Mario and [[Luigi]] fought [[Shigeru Miyamoto]] and Doug Bowser, beating the two to a pulp. These skills might be a reference to the many martial arts he demonstrated in many games, the most famous example being in the Super Smash Bros. series.
+** '''Giant-Size and Strength''': In [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 10 (350k apocalypse special)]], Mario used a [[Mega Mushroom]] to grow into Mega Mario, a power-up form which is bigger, stronger and tougher than the base Mario.
+** '''Sub-Zero Temperature Tolerance''': During [[SM64 Bloopers: SnowTrapped]], in a few moments, Mario was naked in the freezing cold a few times, without any adverse effects. He is also occasionally seen in space, which has a fatal temperature of -454.81, dressed casually in no protective garments, and still is not bothered by it. However, [[SMG4: Little Penguin Lost]] shows that freezing water will still freeze him.
+** '''Rapping Skills''': In the [[War of the Fat Italians (series)|War of the Fat Italians series]] since [[SM64: War of the Fat Italians 2015 (600k Special)]], as well as [[Supah Star Rap Battles of EPICNESS: Mario VS Luigi.]], Mario can hold his own when it comes to rap battles, whether he be up against SMG4 or an arc villain.
+** '''H4ck1ng Sk1llz''': Despite normally being unintelligent, Mario was shown to be perfectly capable of hacking into computers in [[SMG4: MarioTube 2]]. However, he needed to break into [[YouTube Headquarters]] in order to do so. In [[Portal M4R10 - If Mario was in... Portal]], he managed to hack one of [[GLaDOS]]'s security cameras, using a nearby computer, so that it would show [[Teletubbies]] instead of the camera's live feed.
+** '''Body Manipulation''': Mario has shown to have near complete control over how his body moves and functions, being able to squeeze, stretch, and move his body in whichever way he chooses.
+*** '''Head Removal''': Thanks to the humorous laws of Cartoon Physics, Mario will sometimes lose his head and be totally fine in the next scene. On rare occasions, his body can function without his head attached. In [[SMG4: Mario and the Anime Challenge]], Mario can be seen attempting to reattach it after it came off, possibly implying that his head is detachable like a LEGO® Minifigure. This has been somewhat confirmed in episodes like [[SMG4: The Stupid Mario Movie]], in which Mario is shown intentionally detaching and reattaching his head in means of combat.
+*** '''Contortion''': Mario has been shown to be able to contort his body in various ways throughout the series.
+*** '''Fat Powers''': In [[SMG4: Mario And The T-Pose Virus]], Mario could make himself even fatter at will. This made him even stronger, allowing him to break down doors and other furniture.
+*** '''Elasticity''': Mario has been shown to be able to stretch his body parts, mainly his nose and limbs, at will.
+**** '''Nose Extension:''' As revealed in [[SMG4: If Mario Moves, He Dies]], he can stretch his nose, and he can grabs things with it, for example in one scene, he grabbed a gun with his nose, and accidentally shot the lock, letting [[Hal Monitor]] in. He can actually use his nose to move, for example, in the Super Mario 64 segment, he used his nose to jump and avoid [[Goomba|Goombas]], and used his wheelchair to stomp on them. He also used his nose to knock a Bob-omb to a Chain Chomp, killing it. He can extend his nose with such force that it can knock super powered beings like [[Mr. Incredible]] unconscious and he can use it to boost his already impressive jumps to insane levels, even with an SMG in each hand.
+***** He also managed to learn how to play like an accordion using nose extension in [[SMG4: My Roommate Mario]]
+** '''Dancing''': Mario is known to be skilled at dancing as shown in [[R64: Stupid Mario Party]] as he can perform continuously at a quickened pace that Luigi, [[Princess Peach]], and [[Yoshi]] were unable to memorize his movements and catch up with him. However, he does have a limit to the duration of his dancing, as [[SMG4: Steve VS Smash Bros]] showed him about to run out of new dancing moves while facing off a Fortnite character. Once, dancing with his past self actually stopped a time paradox in [[Super Mario 64 Bloopers: P-O-I-S-O-N-E-D Computer]]. In [[Season 11]], Mario's dancing abilities became more prominent in appearances, and remain as good as ever.
+** '''Nude Bomb''': In [[SMG4: Mario Gets Stuck On An Island]], Mario was able to gather the nudes from not just himself but from "all the hoes and the bitches" into a Spirit Bomb type ball that was powerful enough to turn a pig to ashes.
+** '''Master Sword Removal''': Despite his negative traits and not proving his power, wisdom, and courage, Mario in [[If Mario was in... Legend Of Zelda: Ocarina Of Time]] proved worthy of drawing [[Master Sword]] from its pedestal. This impressive feat, however, might be just attributed to his already absurd superhuman strength, the seal being near-impossible to remove would make Mario technically infinitely strong.
+** '''Clone Jutsu''': In [[SMG4: Mario and the Anime Challenge]], Mario has shown being capable of copying the Clone technique from the Naruto series.
+** '''Z Move: Italian ThunderFat''': In [[Super Mario Guides: HOW TO CATCH POKEMON]], Mario was able to fly up to above the atmosphere, charge up his Z-Power, and deliver a ground smash powerful enough to leave the entire planet in ruins.
+** '''Luck manipulation''': Mario seemingly has the ability to manipulate luck (albeit, probably not intentionally). For instance, he's always getting out of the impossible situations he finds himself in due to his stupidity, and almost always comes out completely unscathed. [[SMG3]] even references this in [[SMG4 Movie: PUZZLEVISION]], stating that he can't just "pull a Mario and get [themselves] out of [a] situation." Either this, or Mario just has improbably good luck.
+** '''Architect''': In [[Super Mario 64 Bloopers: World of Craftmine]], Mario claimed to be an architect but he can't build a thing. He gets better at building later on, but as seen in [[SMG4: The Bed.]], he usually ends up making things that are far from the intended result, initially leading him to creating a reclining beach chair out of logs before he changes it into a fully functioning robot after he realized that he was reading "the wrong side" of the instructions.
+** '''Coin Absorption''': In [[SMG4: Mario Commits Tax Fraud]], when the [[Grand Council of Tax Fraud]] attempted to kill Mario by shooting him with golden [[Coin|coins]], he absorbed them instead (and possibly gained a few extra lives in the process). This referenced how most video game characters can pick up currency by simply coming in contact with them.
+** '''Business Planning''': Mario has some knowledge at running a good business, making a B&B serve with quality as shown in [[SMG4: Mario's Bed and Breakfast]].
+** '''Backwards Long Jump''' ('''BLJ'''): The famous speedrun move from [[Super Mario 64]] when Mario gains momentum by a [[Thwomp]] in [[SMG4: Mario Waits in Line For Some Spaghetti]]. In [[SMG4: If Mario Was In Meta Runner]], Mario makes a BLJ with [[Tari]] to speedrun around the world (including Brazil). In episodes such as [[SMG4: If Mario was in... Fall Guys]], Mario can do it without using an obstacle. In [[SMG4: Mario's Mask Of Madness]] he makes a BLJ in the first floor of [[Peach's Castle]] with a possessed Luigi. In [[SMG4: If Mario Was In.... Friday Night Funkin]] he's doing one at the beginning when he's going to the theatre. In [[SMG4: Doomsday but Mario is Okay]], Mario makes a BLJ to go faster to the fridge to see if there was food. Same thing happened in [[SMG4: Uncanny Mr Mario]] to see if there was spaghetti. While [[Mario Speedruns Super Mario 64|speedrunning Super Mario 64]], the BLJ is the only move Mario knows how to do without a reference. In [[SMG4: The Floor is Lava]], Mario makes a BLJ to escape from a jail made by [[Fishy Boopkins|Boopkins]] it worked for a few seconds only just to fly around the world by ending up on the same jail. In [[SMG4: Mario Can't Play With You Anymore...]], Mario makes a BLJ as one of the methods to free [[Phoenix Wright]] and the rest of the non-Nintendo characters in a cage. In [[SMG4: If Mario Was In... Simulator Games]], Mario makes a BLJ on the farm to plant seeds faster. In [[SMG4 Movie: IT'S GOTTA BE PERFECT]], Mario tries a BLJ on the stairs of the second floor similarly how he did in Super Mario 64 to pass [[Beeg SMG4]], but failed. In [[SMG4: A Happy Little Road Trip]], Mario makes a BLJ to enter into SMG4's van. In [[SMG4: The Stupid Mario Movie]], Mario makes a BLJ in SMG4's van to skip through the road and go to the cinema early but ends up meeting his movie counterpart. In [[SMG4: Mario Works At KFC]], Mario uses a BLJ from his kart to get into a school bus. In [[SMG4: War Of The Fat Italians 2023]], Mario used his move to get to SMG3's notebook. In [[SMG4: TRASH FRIENDS]], Mario used a BLJ to go through a trash bag as well as escaping the junkyard. However, the most notable appearance of this ability was in [[SMG4: The Stupid Mario Movie]], in which Mario BLJ'd so hard and fast that he broke through time and space, traveling through various universes.
+** '''Post Explosion Regeneration:''' Mario has been shown to explode several times in the series, especially in the classic episodes, turning into a coin in the process. He can then revert to human form from that coin. While this ability hasn't been shown for a long time, it made a return in [[SMG4 Movie: 10 Year Anniversary Special]] as a reference.
+** '''Mind Control Resistance:''' Mario can resist being mind-controlled as seen in [[R64: Stupid Smash Bros]] where [[Master Hand]] tried to mind control him but he was "too stupid" to be mind-controlled.
+** '''Intangibility''': Mario has been shown many times throughout this series to be completely intangible (when he chooses), being able to phase through walls as well as other things throughout the series.
+*** '''Gravity Deviation''': Mario has been shown to be able to defy gravity multiple times throughout the series.
+**** '''Black Hole Manipulation''': As mentioned in the previous entry, Mario has pulled out a black hole and thrown it to Luigi, without getting sucked in at all. Also, in [[Super Mario 64 Bloopers: SMG3's plan to destory SMG4 cause he felt like it|Super Mario 64 Bloopers: SMG3's Plan To Destroy SMG4 Cause He Felt Like It]], Mario refers to a black hole as simply "a hole in [their] dimension," seeming completely unbothered by it, before stating that it's something that they have to survive all the time. He and [[SMG3]] also end up fighting ''inside'' of the black hole later in the episode. Then, in [[SMG4: SMG4 NEWS]], Mario (presumably) gets sucked up into the black hole at the end (as he should've been in the News Station at the time as he was on the news earlier for being the world's best basketball player), yet is shown to be completely fine in the next episode along with everyone else.
+**** '''Flight''': While Mario has been shown to be able to fly with power-ups like the [[Wing Cap]], as well as whenever he goes [[Super Saiyan]], he was also shown to be able to fly in his base form in [[Luigi Doesn't Need Mario]], when he flies to the [[Nintendo Headquarters|Nintendo HQ]] after hearing [[Luigi]] in need. In Season 1, Mario was also often shown capable of an ability called "Moon Jump," which also essentially involved him flying around the world, though he doesn't do this anymore.
+*** '''Matter Manipulation''': Mario has been shown various times to be able to phase through walls and other solid objects. He has been shown to switch between these in [[SMG4: Mario Steals The Constitution]], in which he crashes through the wall, before phasing through the door later while visiting [[Peach Toadstool|Peach]]. He also does this whenever he BLJs, or does another speedrun trick, and in [[SMG4: The Stupid Mario Movie]], [[SMG4]] implies that the BLJ can be faster and more powerful in areas with a bad "collision box."
+** '''Avatar Giant:''' By taking in [[Meme (species)|memes]], he can get bigger. But if [[Super Meme Guardians]] don't properly concentrate their powers, or if they take in a meme themselves, unwanted and uncontrollable enlargements can occur. Smaller amounts of Meme energy enlarge his head and give him the power of flight.
+** '''Teleportation/Peace Out:''' Mario can teleport away from his current location by doing the 'Peace Out' gesture, a move he uses in [[SMG4: If Mario Was In... Poppy Playtime]] to get away from [[Huggy Wuggy]] after he knocks Huggy into the wall of a vent using an air vent.
+*** He also teleported like an [[Enderman]] in [[SMG4: My Roommate Mario]] to stop SMG4 from leaving.
+** '''Super Saiyan Form''': Mario has been shown to be able to go Super Saiyan 3 if he ever gets mad enough. He is also shown to be able to transform into a '''Giant Super Saiyan''' with a [[Giga Bell]] in [[SMG4: Stupid Bowser's Fury]].
+*** '''God-like Strength''': While Mario is already on very vast levels of superhuman strength as a normal person, it can be assumed that his physical capability is massively amplified in Super Saiyan form. And in the events of [[SMG4: War Of The Fat Italians 2019]], during an arm-wrestling challenge with SMG4, he would turn into a Super Saiyan 3, further enhancing his physical strength. Note that Mario's Super Saiyan form abilities are scaled much more accurately with real Nintendo's Mario counterpart's powers.
+*** '''God-like Speed''': While in the state of Super Saiyan, Mario is able to fly at incomprehensible speeds. In [[R64: Mario Simulator]], he was able to fly from the Earth to the Sun in ~3 seconds. This means he clocked in the speed of around 111,552,000,000 mph (30,986,667 mi/second), approximately 170 times the speed of ''light''. (The calculation of exact speed is an observation and should not be considered official by any means.)
+
+* '''Universe Sustenance''': As the avatar of his universe, Mario is what gives his universe its form and life, as well as what kept it together. If he died, then the entire universe would become corrupted and collapse.
+* '''Reality Warping''': There have been many instances of Mario casually warping reality to get what he wants. It is possible that this is due to him being the avatar of the universe. For instance, in [[SMG4: Mario Steals The Constitution]], Mario hijacks [[Bowser|Bowser's]] prerecorded workout instruction and possesses the [[Wii Fit Trainer|instructor]], before crawling out of the screen and effectively transporting into Bowser's living room. He also now has the instructor's body in his hand, despite the video being prerecorded. There are many other instances of Mario's reality Warping, including sticking his hand through phone conversations and other things. In [[SMG4 and SMG3 Rank SMG4 Characters]], [[Luke Lerdwichagul|Luke]] (as [[SMG4]]) states that Mario can "pull anything he ever wants out of thin air." This is backed up by the various random objects he's shown to get out of nowhere, such as guns, food, and powerups. The best example of this is when he is shown ripping a hole through reality and pulling out a black hole, before tossing it to Luigi in [[SMG4: The Very Safe & Legal SMG4 Show]]. Also, BLJs, as well as other [[Super Mario 64]] speedrun tricks, are technically considered reality warping in the context of the game, and presumably, the show as well. The biggest, most recent example of Mario showcasing this power was in [[SMG4: IT'S A ME.........]]; while the episode first involves Mario doing his usual reality warping, like hijacking electronics by (somehow) turning on SMG4's PC and booting up [[Garry's Mod|GMOD]], before walking up to and crawling through the computer screen. However, the plumber eventually transformed into a giant, angelic being before infecting [[The SMG4 Castle|the castle]] and [[III's Coffee N' Bombs|III's Coffee and Bombs]] with a strange Mario-like ooze (similar to the [[Demonic Goop]] that appeared in [[SMG4 Movie: IT'S GOTTA BE PERFECT]]), which caused the two buildings to be lifted into the air and begin floating. He also summoned strange blocks from the ground while in this form. While it's unknown if these powers are only limited to the SMG4 Universe considering that he's the avatar, it is possible that they extend beyond that considering episodes like [[Super Mario 64 Bloopers: Time Travel Tells]] and [[Future Mario]] exists. It is further implied that they do in [[SM64: Mario In Real Life!? (200 Vid Special)|Mario In Real Life]] and the [[SMG4 Movie: REVELATIONS]], both of which showcasing Mario to still have his elastic, cartoonish powers (and the latter including even his avatar powers) while in this higher realm.
+** '''Portal/Vortex Creation''': Mario also has shown capable of the ability of creating portals and vortexes out of nowhere. In [[SMG4: The Stupid Mario Movie]], Mario is shown intentionally creating portals twice; once when falling into [[Bowser (da supa Mareeo Brois Moveei)|Bowser's]] lair with [[Luigi (da supa Mareeo Brois Moveei)|Luigi]], and the second after he accidentally destroys the universe whilst fighting [[Mario (da supa Mareeo Brois Moveei)|Chris Pratt]]. Also, in [[SMG4: The Very Safe & Legal SMG4 Show]], Mario is shown creating a vortex out of nowhere and pulling a black hole out of before tossing it to Luigi.
+* '''Angelic Mario''': Also known as Biblically Accurate Mario, this is possibly one of Mario's strongest forms to date. First appearing in [[SMG4: IT'S A ME.........]], this form showcases the plumber transforming into a giant, winged, flying eldritch beast similar to the image of a biblically accurate angel, which was a popular meme online. His sheer size alone in this form makes Mario very destructive; however, Mario also specializes in reality warping while in this form, as he is able to infect objects (like SMG4's castle and SMG3's Shop) with a Mario-like goop, which makes them float into the air. He is also able to create strange, foreign blocks and rise them from the ground. As of now, there hasn't been shown any way to stop or avoid these attacks.
+
+*
+*
+<gallery>
+Pilot gets thrown off of the plane.jpg|Superhuman strength
+Screenshot 20200504-145408 YouTube.jpg|Pyrokinesis
+Mario dodges Sans' bones.gif|Agility
+Mario capturing Toad.gif|CAPturing (With Cappy)
+Screenshot 20200504-144751 YouTube.jpg|Superhuman Speed
+Mario and SMG4 Superhuman Reflexes.jpg|Superhuman Reflexes
+...I guess Minecraft is ok....jpg|Superhuman Durability
+Screenshot 20200504-150159 YouTube.jpg|Anaerobic Functioning
+Mario shot SMG4.jpg|Hand-to-hand skill
+Mario Giant Size.gif|Giant size
+Mario Giant Strength.gif|Giant strength
+I'm as cool as a cucumber.jpg|Sub-Zero Temperature Tolerant
+But your backstorys trash!.jpg|Rapping Skills
+Computer Hacking.gif|H4ck1ng Sk1llz
+Screenshot 20200504-151427 YouTube.jpg|Head Removal 
+CaringAromaticAfricanaugurbuzzard-size restricted.gif|Dancing
+Mario Fat Powers.gif|Fat Powers
+Mario Nude Bomb.gif|Nude Bomb
+Screenshot 20200504-152002 YouTube.jpg|Master Sword Removal
+20200508 012027.jpg|Clone Jutsu
+File:Mario's Z Move.gif|Z Move: Italian ThunderFat
+Screenshot 2020-10-12 at 8.33.10 AM.png|Architect (sort of)
+Mario gets more coins.jpg|Coin Absorption
+Mario and Bob in B&B.jpg|Business Planning
+Mario goes BLJ with Tari.gif|Backwards Long Jump (BLJ)
+Mario long nose.jpg|Super Nut
+Mario explodes into coin and turns back to normal.gif|Post Explosion Regeneration
+Master Hand tried to control Mario.gif|Mind Control Resistance
+71A7C181-212B-4EB5-8AF4-CE6FD291B353.png|Avatar Giant
+Mario teleports from Huggy.gif|Teleportation/Peace Out
+Mario SSJ.jpg|Super Saiyan Form
+Mario keeps arm wrestling with SMG4.jpg|God-like Strength
+Mario fly away from Earth.jpg|God-like Speed
+</gallery>
+
+===Immortality===
+In [[SMG4: The Resurrection]], Mario and his friends become immortals to give them strength to find a way to resurrect [[Greg The Alien]].
+
+*'''Devastating Slash Attack''': While Mario wasn't shown to have any unique skills throughout the episode, near the end of the episode, when the altar the team was using to resurrect Greg started killing [[Bob Bobowski]], Mario used a boost from Meggy's rocket launcher to gain momentum before activating his power (indicated by his red glowing eyes), a powerful slash strong enough to take down the entire altar.
+<gallery>
+Mario destroy the altar.gif|Devastating Slash Attack
+</gallery>
+</div>
+
+==Weaknesses==
+Of course, Mario has weaknesses (though comparatively few compared with many characters):
+
+*'''Slow speed''': Due to his high weight (at least 12,000 pounds which equals 6 tons), he is slow on his feet, as shown in [[101 Ways for Mario to Die (The Right Way!) 50,000 subs!|101 Ways for Mario to Die]], [[R64: the 1337 p0lice|The 1337 Police]], and several other episodes, though this isn't much of a flaw. However, he was recently shown to have superhuman speed.
+*'''Lack of common sense''': Mario is easily the dumbest character in the [[SMG4 (series)|''SMG4'' series]], not even knowing what 1+1 is until [[Baldi]] [[SMG4: If Mario was in... Baldi's Basics|taught him math]]. It is so far his biggest weakness, as it cost him quite a few battles, despite his strength. However, Mario sometimes does shows signs of intelligence in some episodes, with the biggest example being [[SMG4: The Super Mario Stupid Show]], which brings up the question if Mario pretends to be stupid and/or has an intelligent side. Despite Mario having insane abilities, including his ridiculous level of strength, he seems to never actually use it when circumstances require it, such as facing enemies/foes or getting out of a certain situation. This can also be tied to his cowardice.
+*'''Impulsiveness''': Mario has a tendency to run into danger without a strategy. This caused him to lose several lives in [[SM64 Bloopers: Can Ganondorf come out to play?]], get bombed several times by [[SMG3's Painting]] in [[SM64 Bloopers: SMG3's Gauntlet of Gloom]], and almost got him turned into a [[T-Pose Zombies|T-Pose Zombie]] in [[SMG4: Mario and the Waluigi Apocalypse]]. This is a character trait not unique to him in terms of combat impulsiveness: [[Luigi]] on occasions runs into combat extremely recklessly when forced out of fear, or [[Meggy Spletzer]], who often overestimates her capability, as it once got her [[SMG4: Mario And The T-Pose Virus|turned into a T-Pose Zombie]].
+*'''Poor Cooking Skills''': Similar to but not as bad as Meggy, Mario has inadequate cooking skills, and whenever he turned an oven on, the oven would destroy [[Peach's Castle]]. In [[SMG4: Mario's Hell Kitchen]], [[SMG4]] deemed him useless and didn't allow him to help their team because of it (ironic, despite the fact that most of the other members of the team are just bad as him). Sometimes the occurrence of him failing to use an oven or machines is attributed to bad luck. Unlike Meggy, however, his cooking results aren't quite as bad, and he sometimes even manages to succeed (though it's usually done with stolen ingredients).
+*'''Disconnected from Reality''': Mario very easily gets wrapped up in falsehoods and has been known to lash out at residents of the Mushroom Kingdom for things he's seen fictional versions of themselves do in memes.
+*'''Megalomania''': While normally content to be a plumber, any time Mario gets a measure of power, no matter how small leads to him quickly becoming a tyrant and despot, alienating his friends and setting in motion events to remove him from power, such as becoming temporary ruler of the Mushroom Kingdom or getting a building permit from Isabelle.
+
+<gallery>
+Mario is so slow.jpg|Slow speed
+Mario Numbness.gif|Numbness
+Mario starts going crazy.jpg|Megalomania
+</gallery>
+
+== Alternate Color Codes ==
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Show Alternate Color Codes" data-collapsetext="Hide Alternate Color Codes">
+'''Note: Mario in general is the default recolor throughout. Despite that, he has multiple alternate costumes throughout. Some of whom [[Dr. Mario|have]] [[Fire Mario|their]] [[Future Mario|own]] [[Santa Mario|separate]] pages.'''
+
+<tabber>
+Naked Mario V1=
+<poem>
+8107EC68 7F60
+8107EC6A 3C00
+8107EC6C 7F60
+8107EC6E 3C00
+8107EC70 FEC1
+8107EC72 7900
+8107EC74 FEC1
+8107EC76 7900
+8107EC38 7F60
+8107EC3A 3C00
+8107EC3C 7F60
+8107EC3E 3C00
+8107EC40 FEC1
+8107EC42 7900
+8107EC44 FEC1
+8107EC46 7900
+8107EC20 7F60
+8107EC22 3C00
+8107EC24 7F60
+8107EC26 3C00
+8107EC28 FEC1
+8107EC2A 7900
+8107EC2C FEC1
+8107EC2E 7900
+8033B177 0000
+8008EFBA 0000
+80095512 0000
+80096AEA 0000
+8107EC50 7F60
+8107EC52 3C00
+8107EC58 7F60
+8107EC5A 3C00
+</poem>
+|-|Naked Mario V2=
+<poem>
+8107EC40 7F60
+8107EC42 3C00
+8107EC38 FEC1
+8107EC3A 7900
+8107EC20 7F60
+8107EC22 3C00
+8107EC28 FEC1
+8107EC2A 7900
+8107EC50 7F60
+8107EC52 3C00
+8107EC58 FEC1
+8107EC5A 7900
+8107EC70 7F60
+8107EC72 3C00
+8107EC68 FEC1
+8107EC6A 7900
+8107EC80 7F60
+8107EC82 3C00
+8107EC88 FEC1
+8107EC8A 7900
+</poem>
+|-|Banana-Gold Costume=
+<poem>
+8107EC68 FFFF
+8107EC6A 0000
+8107EC6C FFFF
+8107EC6E 0000
+8107EC70 FFFF
+8107EC72 0000
+8107EC74 FFFF
+8107EC76 0000
+8107EC38 FFFF
+8107EC3A 0000
+8107EC3C FFFF
+8107EC3E 0000
+8107EC40 FFFF
+8107EC42 0000
+8107EC44 FFFF
+8107EC46 0000
+8107EC20 FFFF
+8107EC22 0000
+8107EC24 FFFF
+8107EC26 0000
+8107EC28 FFFF
+8107EC2A 0000
+8107EC2C FFFF
+8107EC2E 0000
+8107EC50 FFFF
+8107EC52 0000
+8107EC54 FFFF
+8107EC56 0000
+8107EC58 FFFF
+8107EC5A 0000
+8107EC5C FFFF
+8107EC5E 0000
+8107EC80 FFFF
+8107EC82 0000
+8107EC84 FFFF
+8107EC86 0000
+8107EC88 FFFF
+8107EC8A 0000
+8107EC8C FFFF
+8107EC8E 0000
+8008EFBA 0000
+80095512 0000
+80096AEA 0000
+</poem>
+|-|Wedding Overalls=
+<poem>
+8107EC20 C0C0
+8107EC22 C000
+8107EC24 C0C0
+8107EC26 C000
+8107EC28 C0C0
+8107EC2A C000
+8107EC2C C0C0
+8107EC2E C000
+</poem>
+|-|Free Lunch Mario=
+<poem>
+8107EC20 0000
+8107EC22 7F00
+8107EC24 0000
+8107EC26 7F00
+8107EC28 0000
+8107EC2A FF00
+8107EC2C 0000
+8107EC2E FF00
+8107EC38 7F00
+8107EC3A 0000
+8107EC3C 7F00
+8107EC3E 0000
+8107EC40 FF00
+8107EC42 0000
+8107EC44 FF00
+8107EC46 0000
+8107EC50 0080
+8107EC52 0000
+8107EC54 0080
+8107EC56 0000
+8107EC58 00FF
+8107EC5A 0000
+8107EC5C 00FF
+8107EC5E 0000
+8107EC68 390E
+8107EC6A 0700
+8107EC6C 390E
+8107EC6E 0700
+8107EC70 721C
+8107EC72 0E00
+8107EC74 721C
+8107EC76 0E00
+8107EC80 0080
+8107EC82 0000
+8107EC84 0080
+8107EC86 0000
+8107EC88 00FF
+8107EC8A 0000
+8107EC8C 00FF
+8107EC8E 0000
+8107EC98 3903
+8107EC9A 0000
+8107EC9C 3903
+8107EC9E 0000
+8107ECA0 7306
+8107ECA2 0000
+8107ECA4 7306
+8107ECA6 0000
+</poem>
+|-|Bully Mask=
+<poem>
+8107EC80 0000
+8107EC82 0000
+8107EC84 0000
+8107EC86 0000
+8107EC88 0000
+8107EC8A 0000
+8107EC8C 0000
+8107EC8E 0000
+</poem>
+|-|Casino Outfit=
+<poem>
+8107EC20 0000
+8107EC22 0000
+8107EC24 0000
+8107EC26 0000
+8107EC28 0000
+8107EC2A 0000
+8107EC2C 0000
+8107EC2E 0000
+8107EC38 7F00
+8107EC3A 0000
+8107EC3C 7F00
+8107EC3E 0000
+8107EC40 FF00
+8107EC42 0000
+8107EC44 FF00
+8107EC46 0000
+8107EC50 7F7F
+8107EC52 7F00
+8107EC54 7F7F
+8107EC56 7F00
+8107EC58 FFFF
+8107EC5A FF00
+8107EC5C FFFF
+8107EC5E FF00
+8107EC68 390E
+8107EC6A 0700
+8107EC6C 390E
+8107EC6E 0700
+8107EC70 721C
+8107EC72 0E00
+8107EC74 721C
+8107EC76 0E00
+8107EC80 7F60
+8107EC82 3C00
+8107EC84 7F60
+8107EC86 3C00
+8107EC88 FEC1
+8107EC8A 7900
+8107EC8C FEC1
+8107EC8E 7900
+8107EC98 3903
+8107EC9A 0000
+8107EC9C 3903
+8107EC9E 0000
+8107ECA0 7306
+8107ECA2 0000
+8107ECA4 7306
+8107ECA6 0000
+</poem>
+|-|Shy Guy Disguise=
+<poem>
+8107EC20 0000
+8107EC22 7F00
+8107EC24 0000
+8107EC26 7F00
+8107EC28 0000
+8107EC2A FF00
+8107EC2C 0000
+8107EC2E FF00
+8107EC38 7F00
+8107EC3A 0000
+8107EC3C 7F00
+8107EC3E 0000
+8107EC40 FF00
+8107EC42 0000
+8107EC44 FF00
+8107EC46 0000
+8107EC50 7F7F
+8107EC52 7F00
+8107EC54 7F7F
+8107EC56 7F00
+8107EC58 FFFF
+8107EC5A FF00
+8107EC5C FFFF
+8107EC5E FF00
+8107EC68 390E
+8107EC6A 0700
+8107EC6C 390E
+8107EC6E 0700
+8107EC70 721C
+8107EC72 0E00
+8107EC74 721C
+8107EC76 0E00
+8107EC80 7F60
+8107EC82 3C00
+8107EC84 7F60
+8107EC86 3C00
+8107EC88 FFFF
+8107EC8A FF00
+8107EC8C FFFF
+8107EC8E FF00
+8107EC98 3903
+8107EC9A 0000
+8107EC9C 3903
+8107EC9E 0000
+8107ECA0 7306
+8107ECA2 0000
+8107ECA4 7306
+8107ECA6 0000
+</poem>
+|-|Portal Costume=
+<poem>
+8107EC20 F25B
+8107EC22 1300
+8107EC24 F25B
+8107EC26 1300
+8107EC28 F25B
+8107EC2A 1300
+8107EC2C F25B
+8107EC2E 1300
+8107EC38 F25B
+8107EC3A 1300
+8107EC3C F25B
+8107EC3E 1300
+8107EC40 F25B
+8107EC42 1300
+8107EC44 F25B
+8107EC46 1300
+8107EC50 7F7F
+8107EC52 7F00
+8107EC54 7F7F
+8107EC56 7F00
+8107EC58 FFFF
+8107EC5A FF00
+8107EC5C FFFF
+8107EC5E FF00
+8107EC68 390E
+8107EC6A 0700
+8107EC6C 390E
+8107EC6E 0700
+8107EC70 721C
+8107EC72 0E00
+8107EC74 721C
+8107EC76 0E00
+8107EC80 7F60
+8107EC82 3C00
+8107EC84 7F60
+8107EC86 3C00
+8107EC88 FEC1
+8107EC8A 7900
+8107EC8C FEC1
+8107EC8E 7900
+8107EC98 3903
+8107EC9A 0000
+8107EC9C 3903
+8107EC9E 0000
+8107ECA0 7306
+8107ECA2 0000
+8107ECA4 7306
+8107ECA6 0000
+</poem>
+|-|Boo Busters Overalls=
+<poem>
+8107EC20 7F60
+8107EC22 3C00
+8107EC24 7F60
+8107EC26 3C00
+8107EC28 FEC1
+8107EC2A 7900
+8107EC2C FEC1
+8107EC2E 7900
+</poem>
+|-|Boo Mario=
+'''Note: Mixes Both these Boo-esq Mario codes'''
+<poem>
+8033B220 00FF
+810F0890 3ED1
+D133AFA0 8000
+8133B1BC 411F
+D133AFA0 8020
+8033B177 0012
+D133AFA0 0000
+8033B177 0010
+D133AFA0 8020
+8107ECA0 6658
+D133AFA0 8020
+8107ECA2 B400
+D133AFA0 8020
+8107EC98 6658
+D133AFA0 8020
+8107EC9A B400
+D133AFA0 8020
+8107EC80 1414
+D133AFA0 8020
+8107EC82 1400
+D133AFA0 8020
+8107EC88 1414
+D133AFA0 8020
+8107EC8A 1400
+D133AFA0 8020
+8107EC40 1414
+D133AFA0 8020
+8107EC42 1400
+D133AFA0 8020
+8107EC38 1414
+D133AFA0 8020
+8107EC3A 1400
+D133AFA0 8020
+D133AFA0 0000
+8107EC80 B7B7
+D133AFA0 0000
+8107EC82 B700
+D133AFA0 0000
+8107EC88 B7B7
+D133AFA0 0000
+8107EC8A B700
+D133AFA0 0000
+8107ECA0 98A3
+D133AFA0 0000
+8107ECA2 B800
+D133AFA0 0000
+8107EC98 98A3
+D133AFA0 0000
+8107EC9A B800
+D133AFA0 0000
+D133AFA0 0000
+D133AFA0 0000
+8107EC20 B7B7
+D133AFA0 0000
+8107EC22 B700
+D133AFA0 0000
+8107EC28 B7B7
+D133AFA0 0000
+8107EC2A B700
+D133AFA0 0000
+8107EC70 B7B7
+D133AFA0 0000
+8107EC72 B700
+D133AFA0 0000
+8107EC68 B7B7
+D133AFA0 0000
+8107EC6A B700
+D133AFA0 0000
+8107EC50 EFEF
+D133AFA0 0000
+8107EC52 EF00
+D133AFA0 0000
+8107EC58 EFEF
+D133AFA0 0000
+8107EC5A EF00
+D133AFA0 0000
+8107EC40 9205
+D133AFA0 0000
+8107EC42 0900
+D133AFA0 0000
+8107EC38 9205
+D133AFA0 0000
+8107EC3A 0900
+</poem>
+
+<poem>
+D133AFA0 0000
+8107EC80 B7B7
+D133AFA0 0000
+8107EC82 B700
+D133AFA0 0000
+8107EC88 B7B7
+D133AFA0 0000
+8107EC8A B700
+D133AFA0 8020
+8133B1BC 411C
+D133AFA0 8020
+8107EC50 1414
+D133AFA0 8020
+8107EC52 1400
+D133AFA0 8020
+8107EC58 1414
+D133AFA0 8020
+8107EC5A 1400
+8008C520 00B8
+8008D088 00B8
+8008B8D8 00B8
+8008BE08 00B8
+8008CA18 00B8
+8008D3F0 00B8
+8008DBE8 00B8
+8008E118 00B8
+8008D8D0 00B8
+80093278 00B8
+80093470 00B8
+80093B70 00B8
+80094790 00B8
+80094CF8 00B8
+8008D540 00B8
+8008DE00 00B8
+800939F0 00B8
+80094110 00B8
+80093578 00B8
+80093C78 00B8
+8008BF20 00B8
+8008CB30 00B8
+800942F0 00B8
+80094A38 00B8
+80094930 00B8
+80094470 00B8
+8008EB50 00B8
+8008EF80 00B8
+8008EBB0 00B8
+80095290 00B8
+800954D8 00B8
+800952E0 00B8
+</poem>
+</tabber>
+
+=== Cap Removal ===
+'''Note: Some alternates don't have an auto-cap removal'''
+<poem>
+8033B177 0001
+</poem>
+</div>
+
+==List of Jobs==
+
+===Active ===
+*The [[Avatar]] of [[SMG3]], [[SMG4]] and the [[Multiverse#SMG4 Main Universe|Mushroom Kingdom]] <small>'''(reason for existence)'''</small>
+*[[Mario The Plumber|Plumber]]
+*[[SMG4: If Mario Was In... Simulator Games|Chief Idiot of the Mushroom Kingdom]]
+*[[SM64 Guides: How to Get dem Coins.|Drug dealer]] 
+*[[Super Mario 64 Bloopers: Youtube Mario?|YouTuber]]
+*[[The Mario Channel: MARIOBUSTERS|Myth Buster]] 
+*[[SMG4: Mighty Morphin' Mario Rangers|Power Ranger]] 
+*[[The Mario Channel: MARIO'S CHALLENGE|Game Show Host]]
+*[[SMG4: The Movie Audition|Actor]]
+*[[SMG4: The Mario Hustle|Salesman]]
+*[[Cooking with Bowser and Mario (series)|Chef]]
+*[[SMG4: Mario's Bed and Breakfast|Co-Manager of Bob and Breakfast 2]]
+*Pizza shop owner
+*[[SMG4: The Lil' Fellas|Kindergarten caretaker]]
+
+===Former ===
+
+*[[SMG4: Welcome To Mario Mart™|7 Eleven employee]]
+*[[R64: Mario The Waiter|Waiter]]
+*[[R64: the 1337 p0lice|Police Officer]]
+*[[Super Mario 64 Bloopers: Super Mario Attorney|Lawyer]]
+*[[R64: Mario's Spageti Delivary|Spaghetti delivery boy]]
+* [[R64: Mario for Hire.|Tech support]]
+*[[R64: Mario for Hire.|Starbucks employee]]
+*[[R64: Mario for Hire.|Officer employee]]
+*[[SMG4: Mario Works at Mcdonalds|McDonald's employee]]
+*[[R64: Freddy's spaghettiria|Nightguard]]
+*[[The Grand Mario Hotel|Hotel manager]]
+*[[If Mario Ran Nintendo|Boss of Nintendo]]
+*[[SMG4: The Mario Mafia|Mafia boss]]
+*[[SMG4: Mario The Scam Artist|Scam artist]] 
+*[[SMG4: The Mario Concert|Manager]]
+*[[SMG4: Mario's Illegal Operation|Anime smuggler]]
+*[[MARIO THE MAIL MAN!|Mailman]]
+*[[Mario the LIFEGUARD|Lifeguard]]
+*[[SMG4 Shorts: Bowser's Minions|Bowser's minion]] 
+*[[SMG4: Mario The Supreme Leader|King of the Mushroom Kingdom]]
+*[[SMG4: Mario goes to the Dentist...|Dentist]]
+*Host of the [[Meme Games]]
+*Security guard for [[Casino Paisano]]
+*Mascot of the [[Meme Factory]]
+
+==[[Pokemans]]==
+This is a list of '''Mario's Pokemans''' throughout the [[Super Pokeman 64 (series)|Super Pokeman 64 series]].
+
+===[[Luigi|Super Useful Luigi]] <---> [[Weegee]]===
+[[File:Superusefulluigi.png|thumb|223x223px]]
+
+*'''History:'''
+When Mario starts to battle [[Gary "DICKS" Oak|Gary's]] Groudon, Mario sent out his starter Pokeman Luigi. But Mario finished Gary's Pokemon by shooting it. It travels throughout the series. It can Mega Evolve into Weegee by Mario's Spaghetti (which acts like a Mega Stone). After he had seen Pengaz is chosen to be Mario's favorite Pokeman, he was abandoned.
+*'''Personality and Characteristics:'''
+Luigi is a very timid, and a cowardly Pokeman, but he often helps Mario. Luigi becomes sad when he was abandoned, as shown in [[Super Pokemans 64: Legendary Pokemon]]. As Weegee, he has no emotion, but he can send a person flying with just a wink.  
+*'''Moves used:''' 
+Cry'''-''' function unknown.
+
+Punch- Uses his hand to punch the opponent.
+
+Spaghetti- function unknown
+
+Kick in the Nuts- function unknown
+
+Thunder Smash- he turns into Fire Luigi, then he creates a fireball at his left hand and an electric ball at his right hand. Then mixes both and throws to the opponent.
+
+Attract- Luigi dances to attract the opponent.
+
+Hammer'''- '''Luigi brings out his hammer, and repeatedly hits the opponent with it.
+
+Scratch- Luigi scratches the opponent with his two hands.
+
+Spin Attack- Mario grabs Luigi, then Mario spins and throws Luigi to the opponent.
+
+===[[Foongus]] <---> [[Mentally Pissed off Toad]]===
+[[File:Toad-0.png|thumb|174x174px]]
+
+*'''History:'''
+At first, it was a [[Foongus]], until it evolved into Toad. It chased Mario to the lab, then it was caught. When Gary declares a rematch with Mario, Gary's Weedle sends Toad flying. After Gary's defeat, Toad returns panicking, attacking Mario in the process. It returned in [[Super Pokemans 64: Legendary Pokemon]], it was sent out by Mario to kill Gary's Machoke in battle.
+*'''Personality and Characteristics:'''
+Toad is a very wild Pokeman when it was encountered, but it was calmed when caught.  
+*'''Moves used:''' 
+AK-47- Swag glasses falls into Toad's eyes then brings out an AK-47 and starts shooting the opponent.
+
+===Magiderp===
+[[File:Magiderp.png|thumb|180x180px]]
+
+*'''History:'''
+It was caught during the events of [[Super pokeman 64 bloopers: GYMS AND BADGES]]. It embarrassed Mario in front of strong trainers. It flew away while chasing Blaine.
+*'''Personality and Characteristics:'''
+The trainer gets embarrassed when it was shown to stronger trainers.
+*The moves are unknown.
+
+===[[Pengaz]]===
+[[File:Pengaz.png|thumb|245x245px]]
+
+*'''History:'''
+It was first heard by a man who suffered from a heart attack. Mario tracked it down by the man's diary, which led him to a cave. It kept running to the deepest part. Gary went to look at it, but after he had seen it, he angrily left it alone, then it was caught by Mario. Then Mario used it to destroy the girl blocking the path.
+* '''Personality and Characteristics:'''
+Pengaz usually runs away from trainers when in the wild. Pengaz is a very useful Pokeman as shown in [[Super Pokemans 64: Legendary Pokemon]], even though it looks a "lameass" Pokeman. 
+*'''Moves used:''' 
+'''Egg Bomb'''- Pengaz releases an electrical shock from its mouth then the opponent explodes if hit.
+
+== Intelligence ==
+
+* In [[SMG4: If Mario Was AMONG US...]], Mario states that he has 5000 IQ. This is obviously untrue because he wouldn't act so r******* if he had that much intelligence.
+
+* In [[SMG4: Stupid Bowser's Fury]], Mario states that he has 15 IQ. While way more accurate than him having 5000 IQ, this is still probably wrong due to the fact that he likely wouldn't be able to talk, or barely even move if it was this low. Mario's occasional moments of intelligence also makes this even more likely to be false.
+
+*It is far more likely that his IQ is in the 60s or 70s, as this is the lowest possible IQ the average person can have while still being able to have the basic functions that Mario does.
+*[[Video ends when Mario gets 1 IQ ft. Luigi]] reveals that Mario's IQ can change rapidly due to the situation he is in, and is affected by memes (which is also shown in [[SMG4: If Mario Was In... Splatoon 3]]). This would explain many of Mario's actions throughout the series, as he can appear very sensible and reasonable in one episode (often even being annoyed by the stupidity of others in the earlier episodes), and then appear as a complete dumbass in the next. However, it is still likely that his IQ in the 60s-70s during his usual moments of stupidity.
+*Despite his claims of having 5000 IQ being unlikely, many people (including characters in this series) believe that Mario is much more intelligent than he shows himself to be. This would imply a theory similar to that of the ''[[Patrick Star]] theory'', in which a seemingly dumb character is actually a genius, and either pretends to be stupid because it's funny and/or to mess with people, or that we are just simply not intelligent enough or lack the enlightenment to understand their genius. This is not even entirely far fetched for Mario's case, as he has shown multiple times to have the capabilities of intelligence far beyond what he shows in the average video. In [[SMG4: If Mario Was In... Nickelodeon]], Mario was able to access enough brainpower within himself to not only bypass his meninges and make his brain expand to be far bigger than his head, but, after reading the ''SMG4 wiki'' (this very wiki), he was able to gain and easily process the "knowledge of the universe" needed to challenge and outmatch [[Jimmy Neutron]]. A similar thing happens in [[SMG4: If Mario Was In... Disney]], in which he is effortlessly able to process the lore of Kingdom Hearts, which is too much for [[Goofy]] to handle and causes his defeat. At the end of [[Video ends when Mario gets 1 IQ ft. Luigi]], after Mario gains 1 IQ, he quickly gains the knowledge of the universe, spontaneously and mysteriously knowing seemingly everything out of nowhere. In [[SMG4: The Super Mario Stupid Show]] and [[SMG4: If Mario Was AMONG US...]], he showed brief moments of random, out of character profoundness, such as when he was able to correctly identify that SMG4's growing desperation for content creation and lack of outside social interactions had made him become illogical and insane, and in the latter, was able to logically deduce the [[The Imposter (Character)|Imposter]] from various subtle clues, as well as outsmart and outmaneuver the Imposter multiple times to escape him. In episodes like [[R64: Freddy's spaghettiria|R64: Freddy's Spaghettiria]] and especially [[SMG4: If Mario Moves, He Dies]], when no one is around, Mario is shown being much more intelligent than he is when no one else is around; being annoyed by the stupidity of the animatronics in the former, while behaving pretty much entirely intelligently throughout the entire video in the latter, as he was constantly able to think of quick-witted solutions for problems.
+*Meggy even openly admits that she believes Mario is much smarter than he lets on in [[Meggy Answers Your Questions...]], her livestream.
+==Trivia==
+<div class="mw-collapsible mw-collapsed" style="width:100%" data-expandtext="Trivia" data-collapsetext="Hide Trivia"> 
+*
+*"Mario Facts" are displayed between skits in [[Super Mario 64 Bloopers: ṩṩἔᾗмὄḋᾗᾄʀ 5 (WAT O O edition)]], according to [[Luke Lerdwichagul]]. Many of them were made as jokes, as the "facts" are quite exaggerated for Mario's character.
+*#Mario eats around 640,000 bowls of [[spaghetti]] each hour (over 177 bowls of spaghetti per second).
+*#Mario had his first kiss with a [[Princess Peach|blonde looking hobo]].
+*#Mario hit puberty when he was 30.
+*#Mario can fly with his magical cap (like the original [[Super Mario 64]] game, when Mario gets a [[Wing Cap]]).
+*#Mario farted over 13456 times in the [[Peach's Castle|Castle]].
+*#Mario hasn't proved left or right-handed, meaning he's probably ambidextrous.
+*#Mario makes 1 [[coin]] per [[Pipes|pipe]] he blows up or destroys.
+*#[[Luigi]] is actually Mario's sister.
+*#Mario is actually Chinese but changed to Italian.
+*#Mario's last name is "The Plumber".
+*#Mario's favorite color is Boobies...
+*#Mario's birthday is on 13/31/1942 or sumthin'.
+*#Mario's middle name is "Sexy".
+*#Mario has children and their names are [[Toad]].
+*#Mario's overalls were created from dirt.
+*#Mario was going to star in [[Justin Bieber|Justin Bieber's]] music video but got kicked due to destroying everything.
+*#Everyone's eyes are blue. (referring to the characters who are [[Mario Recolors]] who have the same eye textures as Mario)
+*#Everyone stole Mario's mustache style.
+*#[[Bowser]] hates Mario because he made him drop his sandwich! (Reference to [[The (TOTALLY ACCURATE) Documentary of Mario]])
+*#Mario wears contact lenses and panties.
+*#Mario's nose originally was a genetic mutation.
+*Like his canon self, Mario's full name is "Mario Mario." (In [[SMG4: If Mario Was In... Anime]], he writes "Mario Mario" on the Death Note.)
+**However, another variation of his full name is "Mario the Sexy Plumber," as stated previously.
+**In [[SMG4: The Grand Mario Hotel]], Mario was referred to as Mario #8052011, or "Stupid Mario," by the [[Mario (variations)|alternate universe Marios]], due to apparently coming from universe #8052011.
+***The universe's name is a reference to the date in which the [[Super Mario 64 Bloopers Short: The Cake Is a Lie!|first episode]] was uploaded.
+* Despite often fighting, Mario and [[Peach Toadstool|Princess Peach]] were sometimes shown to be in an active, stable relationship, such as in [[Mario 64: Love for Luigi. (Valentine's Special)|Mario 64: Love for Luigi. (Valentine's Speical)]].
+** Additionally, in [[SMG4: Bowser Loses Custody Of His Children]], it was confirmed that Mario and Peach had smashed various times, and that they uesd protection.
+* Mario has committed just about every crime imaginable, and has likely committed more crimes than any other character in the series. Some of these crimes and action include various murders, grand theft, arson (burning down an oprhanage), stealing an unborn [[Yoshi Egg]] in a stroller from its parents and using it to cook, sexual assault, genocide (against minions), terrorism, and even omnicide through the form of [[Da supa Mareeo Brois Moveei|universal annihlation]] in [[SMG4: The Stupid Mario Movie]].
+** This would technically make him much more evil and malicious than nearly all of the series' villains, and may even put him on par with [[Niles]] in terms of the mass of scale of his crimes (albeit his final crime of destroying the universe was shown to be an accident, unlike the former).
+* Mario being obsessed with spaghetti is actually a canonical thing in the ''Mario'' universe. In the old [[w:c:mario:DiC Entertainment|DIC cartoons]], Mario loved eating Italian food such as spaghetti and pizza and would only ever think about eating. However, his obsession in the cartoons is notably much less exaggerated than in the ''SMG4'' series, and of course, doesn't involve him getting naked.
+*Most notably during older appearances, he is portrayed as straight and homophobic (due to making fun of [[Luigi]]). However, he often displays homosexual traits.
+**For example, he was often shown getting naked and showing his ass in front of people, as well as wearing girl's underwear. He has also canonically slept with, made love to, humped, or raped many of of the male characters in earlier episodes, including SMG4, Bowser, Toad, and even chased Luigi with his pingas on one occasion. He also had a [[Mario's Four Emotions|"gayness" emotion]] in [[Super Mario 64 Bloopers: 99% beroken|Super Mario 64 Bloopers: %99% Beroken]].
+**In [[SMG4: Mario's Illegal Operation]], Mario was confirmed to be heterosexual, and is thus not gay, as he claimed.
+*In [[SM64 Bloopers: The Hangover]], Mario had apparently made love to [[Po]], a [[Teletubbies|Teletubby]].
+**She even had his illegitimate child in [[SMG4: Mario University]].
+*As of [[SMG4: Mario and The Backrooms]], Mario sometimes uses the Uberduck.ai Mario voice generator for his lines in replacement for the Italian gibberish from the ''[[w:c:mario:Mario & Luigi (series)|''Mario & Luigi'' series]]'', making him one of main four characters to speak through a voice generator, the other three being [[Chris]], [[Swagmaster6969696969|Swag]] and [[Bob Bobowski|Bob]].
+**Unlike them, however, he doesn't talk solely with a voice generator, and has occasionally also been voiced by real-life people.
+*Like his counterpart, Mario shows a tendency to yell "MAMA MIA!" when in a state of shock or fear and also speaks in ways that his counterpart also does; for example, he refers to people who have gone insane as "cuckoo-crazy".
+*Mario's “MAMAF****ER!” catchphrase is a combination of his “Mama Mia!” quote from ''[[w:c:mario:Mario Kart 64|Mario Kart 64]]'', the beeping sound typically used to censor bad words, and the “er” part of his “Hammer!” quote from ''[[w:c:mario:Mario & Luigi: Superstar Saga|Mario & Luigi: Superstar Saga]]''.<ref>https://www.google.com/amp/s/amp.reddit.com/r/SMG4/comments/gjuo7v/i_fell_into_a_rabbit_hole_to_find_the_sorce_of/</ref>
+*Mario sells his soul all the time, as shown in [[SMG4: The Fan Written Episode (4 Mill Sub Special)]].
+*Mario once fist-fought [[SMG3]] inside of a black hole.
+*Mario is one of four characters to appear in the very first blooper by Luke ([[Super Mario 64 Bloopers Short: The Cake Is a Lie!]]). The others are Peach, [[Lakitu]], and Toad.
+* Mario has been shown to occasionally eat food from the dumpster, such as in [[Super Mario 64 Bloopers: Free Lunch for Mario]].
+*According to [[Mario Kart 64 Bloopers: An Adventurous Drive]], Mario met Adolf Hitler once.
+* Mario behaved much less spoonily in the [[:Category:Bloopers made in 2011|2011 bloopers]]. He was however shown to be far more r******* back then since according to Luke, he didn't know any number past 10.
+*Mario has a [[YouTube]] channel called [[TheAwesomeMario]], which currently has over 238K subscribers. From February 2018 onward, it is currently inactive, and he prefers posting his content on SMG4's channel.
+*Mario likes to jump off the castle roof.
+* When acting insane, Mario is able to fly without a [[Wing Cap|Wing Cap.]]
+*Mario has had three heart attacks from eating spaghetti. He has also had a heart attack from eating hot dogs, requiring him to go to the hospital in [[SMG4: Luigi's Lesson]].
+*According to [[Super Mario 64 Shorts - Bob-omache]], Mario was once abducted by [[Bob-omb Buddy|Bob-omb Buddies]] but was regarded as a failed experiment and was dropped in front of Peach's Castle.
+*Mario is a border-line idiot at the idiot test, as shown in [[Super Mario 64 Bloopers Short: Mario Takes the Idiot Test]].
+*In [[Super Mario 64 Bloopers: Dreams]], it was revealed Mario has a phobia of old people after his second dream.
+*Although Mario's favorite food is spaghetti, he has shown to enjoy eating other foods as well, such as pizza, [[mushroom]]s, toast, ravioli, and milk. In [[SMG4: She's Back!]], Mario mistakes a raft for a "tasty donut", indicating that he likes donuts too.
+*The reason Luke made Mario a mentally r******* character was because he felt that using his "normal" or "heroic" personality from the mainstream Nintendo games would be boring.
+*According to [[The (TOTALLY ACCURATE) Documentary of Mario|The (TOTALLY ACCURATE) Documentary of Mario,]] the reason for his stupidity is because he took drugs. This is probably a false recollection.
+**However, in the past, he was shown to be fond of taking drugs and alcohol, which is likely the reason behind many of his crazier or more violent actions in the earlier episodes.
+*As shown in [[SMG4: The Other Universe]], Mario dying would lead to the SMG4 Universe being destroyed, due to being its [[avatar]]. However, Mario was shown dying quite a few times in previous episodes prior to [[Season 7]], having crashed an elevator with him and Luigi still inside (in [[Super Mario 64 Bloopers: ੮Һ૯ ૯Ն૯౮ค੮૦Ր]]), was blown up from the inside after accidentally eating a [[Bob-omb]] (in [[Super Mario 64 Shorts - Bob-omache]]), fell off the castle's roof (in [[Super Mario 64 Bloopers: Spaghetti Law.]]), got pranked by SMG4 into falling on lava (in [[Super Mario 64 Bloopers: Boil The Big Bully]]), accidentally got his past self blown up, which forced him to save himself (in [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 9 - Time travel edition]]), and got thrown into a giant toaster (in [[SM64: Mario joins the Circus]]). Even after SMG4: The Other Universe, Mario had been shown "dying" a couple of times such as in SMG4: If Mario Was In... Anime, where he accidentally killed himself by writing his name on the Death Note while attempting to kill the Mario in The Super Mario Bros. Super Show! and in [[Mario Plays: Deltarune|Mario Plays: Delta Rune]], where he was briefly seen pointing a gun at himself, and the end of the episode even stated that Mario died from a heart attack due to being so sad. These deaths likely did not count as an absolute death due to Mario's use of “extra lives” or continues (or in the case of Super Mario 64 Shorts - Bob-omache, being cloned according to SMG4). It is possible that Niles's attempt to kill Mario by corrupting him and sucking out his life force in [[SMG4 Movie: 10 Year Anniversary Special]] completely bypasses his extra lives, as Eldritch Zero is shown to be a virus and does not need to play by this universe's rules. 
+**However, in [[SMG4: The Weegee Uprising]], Mario, in an alternate timeline where [[Luigi Dolls|Weegee Dolls]] took over the world, has apparently died from old age, this time, permanently. Likely because [[Glitch Productions]] didn't create the avatar concept at that time, the SMG4 Universe wasn't destroyed. Even if the concept did exist, it is possible that Mario's death wouldn't affect the universe if it wasn't influenced by any forces outside the universe, meaning he died by the universe's rules.
+**In [[101 Ways for Mario to Die (The Right Way!) 50,000 subs!|101 Ways For Mario To Die (The Right Way!)]], SMG4 made multiple [[Mario (Clones)|clones]] of Mario and then got them all killed specifically for the video.
+*Mario was shown to be far more childish than usual in [[Season 12]], where he almost consistently behaved with the mentality of a five year old. This is especially the case in episodes like [[SMG4: Mario Waits For The Bus]], [[SMG4: Mario's Bus Trip]], and especially [[SMG4: How To Train Your Mario]]. However, his appearances in these episodes are polarizing, as he behaved more like a crying manchild than the stupid yet competent and sometimes graceful plumber he usually was in previous and later episodes, with many fans believing that Mario's actions were out of character.
+*As a result of his stupid antics, Mario is often put in the naughty list and is given coal during Christmas, which once led to him trying to get himself into the nice list by trying to help everyone, only to accidentally make things worse, leading to him yet again being given coal in [[Super Mario Christmas 2016: Naughty or Nice]].  
+**[[SM64 Christmas 2015 - Christmas Crazies]] and [[SMG4 Christmas 2018: The Most Important Thing]], Mario is shown being given presents (a Spaghetti Tea Party set as a "thank you" gift by [[Santa Claus]] in the former, and a can of Sprite in the latter)
+**According to Luke's twitter during Christmas of 2020, Mario apparently got coal for Christmas again.
+*As a result of chroma keying, Mario is sometimes a tiny bit transparent when the SM64 model is used. This can be found in [[R64: Mario The Waiter]] after Luigi goes to cook Mario's burrito with spaghetti in it, with the [[Pyro]] being slightly distinguishable.
+*According to The (TOTALLY ACCURATE) Documentary of Mario, Mario was apparently born in 1928. Though this isn't true, it might be a reference to how some fans theorize that he (in the mainstream games) is older than how he looks like, or if he ages slower than normal human beings, despite official (non-SMG4) material stating he is 25 years old. 
+**Additionally, in [[SSENMODNAR DELUXE - 1 MILLION SUB SPECIAL]], his age was listed as "6,345".
+**As revealed in [[SMG4: SMG4's Origins]], Mario's backstory is unchanged from his backstory from the games, so his past and recollections of said past were either false memories given to him after he was corrupted by [[SMG4's Guardian Pod]], or he made those stories up to make his true origin ambiguous to others.
+***Due to the fact how much time has passed since those events had never been revealed, Mario's age is still unknown, though it is likely his age is the same as his canon counterpart (24/25)
+*According to The (TOTALLY ACCURATE) Documentary of Mario, Mario was apparently born in 1928 in Italy. If Mario was really born in Italy in 1928, he would be born in the [https://en.wikipedia.org/wiki/Kingdom_of_Italy Kingdom of Italy] during the time of [https://en.wikipedia.org/wiki/Benito_Mussolini Benito Mussolini's] Fascist Regime.
+*Mario seems to enjoy playing {{W|Dark Souls 3}}.
+*As revealed in [[SMG4: Mario Waits in Line For Some Spaghetti]], Mario has a bank account for spaghetti.
+*As revealed in [[SMG4: Mario vs IT 🤡]], (one of) his worst nightmare(s) is broccoli. 
+**However, in [[SMG4: Mario goes to DIDNEY WORL]], his worst nightmare is [[Luigi]] throwing spaghetti away.
+* In most episodes, Mario seems to own an iPhone, based on the {{W|iPhone 8}}.
+*Mario not only is entirely obsessed with eating (or humping), spaghetti, he even approves of incorporating it into other foods. This includes dumping beer in it (in [[Super Mario 64 Bloopers: ÐД gℓî†¢ђ|SM64 Bloopers: Da Glitch]]), cake ([[Mario Bakes a """"Cake""""]]) and burgers.
+*Mario's ID number, #8052011, is a reference to the first SMG4 blooper, [[Super Mario 64 Bloopers Short: The Cake Is a Lie!]], which was uploaded on May 7, 2011.
+*In [[Super Mario 64 Bloopers: Smart(ass) Mario]] and [[SMG4: If Mario Was Smart]], both of which had Mario becoming smart, he displayed a different personality.
+**In the former, he unintentionally mistreated everyone in the castle due to him forgetting their identities and even lost his love for spaghetti.
+**In the latter, Mario used his intelligence to help his friends with their problems and was much kinder and polite to them than in general. However, his spaghetti addiction still remained and eventually began to hate his friends for treating him like junk for his former idiocy, which resulted in him trying to steal all the spaghetti in the world. At the end of the episode, he begged the others not to turn him into his old dumb self, believing he would lose any meaning to live.
+* In [[SMG4: Mario's Mask Of Madness]], it was revealed that he likes Luigi only if he acted just like him, therefore explaining why he usually doesn't like him and abused him whenever Luigi annoyed him back in previous episodes.
+*Mario's favorite shows are {{W|The Golden Girls}}, spaghetti advertisements, and [[Hello Kitty]] as mentioned in [[SM64 Bloopers: Who let the chomp out...AGAIN!?]].
+*In [[SMG4 Christmas 2019: Mario Alone]] and [[SMG4: If Mario Was The Last Man On Earth]], he's shown to have autophobia, an extreme fear or hatred of loneliness. In the former, Mario gets upset upon learning all his friends left him alone in the castle for Christmas. To make up for it, he creates crude makeshift puppets of the gang in a desperate attempt for companionship. In the latter, he loses his temper and later on his sanity from having nobody to talk to.
+*[[SMG4: Uncanny Mr Mario]] reveals that if Mario ever discovered that his whole life was just a simulation and that everyone he knew was fake, he would become uncharacteristically depressed and will commit suicide.
+*WeegeepieYT released HD models of him and Luigi, which have been used in [[SMG4 (channel)|SMG4]] videos since release. The models can be found right here.<ref>https://steamcommunity.com/sharedfiles/filedetails/?id=2377540356</ref>
+*In [[SMG4: Mario School Club]], it is implied that Mario has shoved objects up his ass. These objects are never said out loud, however, due to [[Meggy Spletzer]] stopping him from continuing.
+*Mario is able to make friends out of any kind of person, seeing that he has made friends with [[Siren Head|a speaker with legs]], [[Pete|a skeleton]], [[Huggy Wuggy|a lanky-ass doll]] and more.
+*Certain clips in videos like [[SMG4: If Mario Was In... ROBLOX]] and [[Mario Plays: Smash Or Pass]] hint to Mario finding the erotic act of Facesitting (receiving) very appealing.
+*By the end of [[The Lawsuit Arc]], Mario is one of the two main characters to not get a major redesign of some kind (alongside [[Bowser]]), and the ''only'' main character of the modern era to not get one.
+**[[Luigi]] gained a unique Super Mario 64 Model instead of being a [[Mario Recolors|Mario Recolor]] in [[SM64 Shorts: The Plumber Problem|SM64 shorts: The Plumber Problem]].
+**[[Meggy Spletzer|Meggy]] turned from an Inkling into a human at the end of the Anime Arc.
+** [[Melony]] turned from a Watermelon to a Watermelon themed demi-god in [[SMG4: Mario's Mask Of Madness]].
+**[[Saiko Bichitaru|Saiko]] got a graphical update at the end of [[SMG4: The Meme Games 2022]]
+**[[SMG4]], [[SMG3]], [[Bob Bobowski|Bob]] and [[Fishy Boopkins]] got new copyright friendly designs at the end of the Lawsuit arc, and Boopkins getting another redesign in [[........Announcement??????]].
+**[[Tari]] got a redesign in [[SMG4: Grand Theft Mario]].
+**[[Peach Toadstool]] tempoararily got her original design changed to her Mutated Demonic Form due to the exposure of the [[Demonic Goop]] in [[SMG4: Let's Go Visit Peach!]].
+**Princess Daisy got her New N64 Model Debut in [[SM64 Guides: How to Get a Valentine! (Valentine's Special)]], replacing her old recolored N64 version of Princess Peach.
+**Wario, Waluigi and Yoshi got their new original Gmod Models, replacing their N64 old models.
+**However, as of [[SMG4: If Mario Was In... Splatoon 3]], Mario sometimes uses his tiny sm64 model.
+**Funnily enough, the {{W|Mario|original Mario}} was originally created as a replacement of {{W|Popeye}}, as the {{W|Donkey Kong (arcade game)|Donkey Kong}} arcade game was originally meant to be a game about Popeye, but the characters ended up being changed due to technical limitations of the hardware, making Mario a sort of redesign for Popeye.
+*In the Nintendo canon, Mario is 5'1" (155&nbsp;cm). However, despite [[Meggy Spletzer|Meggy]] being 5'2" (157.5&nbsp;cm), it has been shown many times that Mario is taller than Meggy (along with most of the other characters). 
+**The same can be said for [[SMG4]] and [[SMG3]], since all three are the same height.
+*In [[SMG4: My Roommate Mario|My Roommate Mario]], when SMG4 asks Mario where he can brush his teeth, Mario is confused and doesn't seem to know what that is. However, in [[SMG4: Mario Goes to the Fridge to Get a Glass Of Milk|Mario Goes to the Fridge to Get a Glass Of Milk]], Mario asks Luigi if he used his toothbrush during the war between the milk company employees and the cows. The reason for the inconsistencies is unknown, but it is likely that it is either an oversight or Mario just forgot since he is an idiot.
+*It has been shown that many of the ''Super Mario'' characters in this series (like [[Luigi]], [[Peach Toadstool|Princess Peach]], [[Toad]], and [[Wario]]) don't seem to remember Mario's personality from before he was altered by SMG4's Guardian Pod (with Wario seemingly even forgetting about much of their rivalry), despite having a close relationship with the plumber for longer than anyone else in the series. This is likely due to the Guardian Pod altering their memories, as it has [[SMG4: Mario Babies|been shown to do that]].
+*In [[SMG4: Mario Can't Play With You Anymore...|SMG4: Mario Can't Play With You Anymore]], it was revealed that, despite having a better life before being zapped, Mario hates the idea of reverting to his original self from before SMG4's arrival, likely out of fear or him possibly forgetting how he and his life was prior to SMG4's arrival. In the end, his fears come true as he temporarily ends up going back from his dumb, lazy, yet kind personality to the iconic, normal, heroic plumber.
+*His Tarot Arcana is [http://www.corax.com/tarot/cards/index.html?adjustment VIII - Justice].
+*The Youtuber Gabasonian made a poll for favorite YouTube Mario; consisting of SMG4 Mario, Level UP Mario, TerminalMontage Mario (aka Speedrunner Mario), & Gabasonian's own Mario. SMG4 Mario ended up winning the poll.<ref>[https://www.youtube.com/watch?v=5uzdmppYIKA Favorite YouTube Mario? - SMG4, Level UP, TerminalMontage, Gabasonian]</ref>
+*In [[Making an SMG4 episode in ONLY 30 MINUTES!]] it is revealed Mario has a cake son named [[kek bert]]. However, this video is non-canon, making this false.
+*Ironically, Mario and [[Mr. Puzzles]] both had a father who scorned them. In Mr. Puzzles' case, his [[Mr. Puzzles' Dad|father]] told him that he would never be anything in this life. In Mario's case, a [[Mario's Father|father]] who hated his son to death.
+</div>
+
+==GMOD models==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3495229717&searchtext=mario+reupload <s>Normal</s>] ([https://steamcommunity.com/sharedfiles/filedetails/?l=latam&id=3295261608 <s>REUPLOAD</s>])
+*{{GMOD|2374693880|<s>Enhanced</s>}} ([https://steamcommunity.com/sharedfiles/filedetails/?id=3233571457 REDTOASTYWEEGEE REUPLOAD])
+*{{GMOD|1284549657|<s>HD</s>}} <sup>[https://drive.google.com/file/d/1QZ3vA8fQnu_4w-FCjlgCiBFQFd1pUuit/view?usp=sharing <nowiki>[download]</nowiki>]</sup>
+*{{GMOD|2377540356|HD Enhanced}} 
+*{{GMOD|1770948068|<s>N64</s>}} ([https://steamcommunity.com/sharedfiles/filedetails/?id=3438694348 <s>REUPLOAD</s>])
+*{{GMOD|2826702261|<s>"Mario Does It To Em" Outfits</s>}} ([https://steamcommunity.com/sharedfiles/filedetails/?id=3238186199&searchtext=mario+does+it+to+em REUPLOAD])
+*{{GMOD|289583637|<s>Baby</s>}} 
+*{{GMOD|2255983952|<s>Super Mario Bros Super Show</s>}}
+*{{GMOD|1737273621|<s>Casino Outfit</s>}} <sup>[https://drive.google.com/file/d/16phy53V91r5XIbwwsGFRp5iBiuXUK-4E/view?usp=sharing <nowiki>[download]</nowiki>]</sup>
+*{{GMOD|2468215673|<s>Balloon</s>}}
+*{{GMOD|362001889|<s>Boo</s>}}
+*<s>Doll</s>
+*<s>Skeleton</s>
+*{{GMOD|110982993|Inside Body}}
+*{{GMOD|2931975550|Sad Eyes}}
+*{{GMOD|2980857007|Rage}}
+*{{GMOD|3054920865|AnEyeArtist’s redesign (fanmade)}}
+
+==References==
+<references />
+===Notes===
+<references group="Note" />
+
+{{Character Navbox}}
+
+[[id:Mario]]
+[[hi:मारियो]]
+[[pl:Mario]]
+[[fr:Mario]]
+[[Category:A to Z]]
+[[Category:Characters]]
+[[Category:Main Characters]]
+[[Category:Game Characters]]
+[[Category:Super Mario 64 Bloopers Characters]]
+[[Category:Humans]]
+[[Category:Plumbers]]
+[[Category:Heroes]]
+[[Category:Anti-Heroes]]
+[[Category:Season 1 Debuts]]
+[[Category:Mushrooms & Morons Characters]]
+[[Category:YouTubers]]
+[[Category:Cooking with Bowser and Mario Characters]]
+[[Category:Bullies]]
+[[Category:Pokèmon Trainers]]
+[[Category:Insane Characters]]
+[[Category:Revived Characters]]
+[[Category:Retired characters]]
+[[Category:Males]]
+[[Category:Mushroom Kingdom Residents]]
+[[Category:Protagonists]]
+[[Category:Mushroom Wars Characters]]
+[[Category:R*****ed64 Characters]]
+[[Category:Super Pokeman 64 Characters]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Adults]]
+[[Category:Murderers]]
+[[Category:Mario's]]
+[[Category:Major Characters]]
+[[Category:The Anime Arc]]
+[[Category:The Waluigi Arc]]
+[[Category:The Rapper Bob Arc]]
+[[Category:Nintendo]]
+[[Category:Superheroes]]
+[[Category:Characters who break the 4th wall]]
+[[Category:Ssenmodnar characters]]
+[[Category:Creepy]]
+[[Category:Facial Haired Characters]]
+[[Category:SMG3's Forces]]
+[[Category:The YouTube Arc]]
+[[Category:Short-Tempered Manics]]
+[[Category:Cooking with Bowser and Mario]]
+[[Category:Classic Characters]]
+[[Category:SMG4 Main Cast]]
+[[Category:Anti-Villains]]
+[[Category:Memes]]
+[[Category:Movie characters]]
+[[Category:Super Mario 64 Characters]]
+[[Category:Super Mario Sunshine Characters]]
+[[Category:Rappers]]
+[[Category:Minecraft]]
+[[Category:Avatars]]
+[[Category:Gods]]
+[[Category:Genesis Arc]]
+[[Category:Main Protagonists]]
+[[Category:Roblox Players]]
+[[Category:Revelations Arc]]
+[[Category:LGBT Characters]]
+[[Category:The Lawsuit Arc]]
+[[Category:Nintendo characters]]
+[[Category:Mario Family]]
+[[Category:Recolored Marios]]
+[[Category:Overweight characters]]
+[[Category:Smash Bros. characters]]
+[[Category:Large Article]]
