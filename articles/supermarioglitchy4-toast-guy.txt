@@ -1,0 +1,84 @@
+{{Character Tab 2
+|background = Red
+|appearances = yes
+|relationships = yes
+}}
+{{Character Infobox
+|name=[[File:Shy_guy_logo_better.png|center|150px]] 
+[[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|This character originates from the Mario franchise|25px]]
+|image = <gallery>
+Toast-Guy-Wiki-Render-2021.png|Blender
+ToastGuy2024GMODRender.png|GMOD
+YYYYeash t0ast64.png|N64
+</gallery>
+|imagecaption=Toast Guy as how he usually appears
+|first=[[R64: Idiot karts 101]]
+|last=[[SMG4: THE END]] {{Note|Final appearance}}
+|voice= Heywood Banks ("YEAH TOAST!" quote)<br>Kazumi Totaka (1997-2006, 2014)<br>Nate Bihldorff (2004-present)
+|inspiration=Shy Guy (appearance)
+|fullname=Toast Guy
+|alias=Shy Guy<br>Toast-Obsessed Shy Guy
+||birthday = Somewhen in 1990
+|age=18+ (implied)
+|status=Alive
+|occupation=Cook<br />Toast enthusiast
+|pets=[[Rex]]
+|friends=[[Mario]]<br />[[Awesome Guy]] (formerly)<br />[[Miles "Tails" Prower]] (seen in [[Sonic the Derphog: Eggventure (GET IT!?)]])
+|enemies=[[Awesome Guy]]<br />Those who steal his toast
+|likes=[[Toast]]<br />Food<br />Bread<br />[[Cookies]]<br/>
+|dislikes=Being denied toast<br>Toast being stolen from him
+|quote="YEAH TOAST!!!!!"
+"Making pancakes, making bacon pancakes!"
+|signature=
+|gender=Male}}
+{{Quote2|text = YEAH TOAST!|saidby = Toast Guy's catchphrase}}
+'''Toast Guy''' (or '''Toast-Obsessed Shy Guy''', '''McShyGuy '''or '''McShyGuy the helping toast fairy''') is a recurring character in the [[SMG4 (series)|SMG4 series]]. He has made many cameos but has had major appearances in the [[Cooking with Bowser and Mario (series)|Cooking with Bowser and Mario]] series. His name was revealed in a 2020 [[Hobo Bros]] video.
+
+As his name would imply, he is a Shy Guy who is insanely obsessed with [[toast]], and will often scream about his love for it, stating his love for the food. He often appeared in the older videos, in which he'd join or interact with the SMG4 crew members during their adventures, as well as get into much trouble on his own.
+
+The beloved Shy Guy was gifted a piece of toast by [[Mario]] who he believed to be his mother after helping him in [[SM64 Bloopers: Shy Guy Showdown]]. Mario told him to cherish the toast forever, which he obviously did.
+
+==Personality==
+As revealed in [[SMG4: SMG4's Origins]], prior to [[SMG4|SMG4's]] [[SMG4's Guardian Pod|Guardian Pod]] arriving in the [[Mushroom Kingdom]], Toast Guy was presumably just a regular Shy Guy. When memes were unleashed onto the land, he was zapped by the Pod, turning him into what he is now.
+
+Toast Guy is, as could be guessed, a [[Shy Guy (species)|Shy Guy]] who is obsessed with [[toast]], and often screams his famous quote "YEAH TOAST!". He has the impressive ability to instantaneously create toast out of thin air due to his concerning obsession with it, as seen in [[SM64: Cooking with Bowser and Mario!|SM64: Cooking with Mario and Bowser]], in which he was a special guest on the show. He is shown to be incredibly violent and angry without it and will go into a fit of rage. He also likes putting on fairy wings and calling himself a "Toast Fairy". He is mostly seen as an annoyance by [[Mario]] and some others. However, he can be sane without toast, as shown in [[Mario 64: Love for Luigi. (Valentine's Special)|Mario 64: Love for Luigi]], in which he is seen running a cookie shop.
+
+== Skills ==
+
+=== Power level: B ===
+
+* '''Toast-Reaction''': Toast-Guy can immediately fly to a toast that has been thrown.
+* '''Flying''': Toast Guy got wings with the help of a special mushroom, but sometimes he doesn't have the wings.
+* '''Transformation''': In [[SMG4: MARIO BALLIN?!?!]], Toast Guy's body (except his head) transformed into the Hulk, and he threw the basketball court, along with [[SMG4]] and his entire team (including [[Mario]]) to the moon.
+
+==Trivia==
+*''[[Super Minecraft 64 Bloopers: Legend of Steve]]'', ''[[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 9 - Time travel edition]]'', [[SM64: Mario joins the Circus]] and ''[[Mario 64: M. K. Nature Channel|M. K. Nature Channel]]'' are the only videos where Toast Guy speaks without saying "YEAH TOAST!".
+*His quote "YEAH TOAST!" comes from the song [https://www.youtube.com/watch?v=c0NdwzdOLkE "Toast"] by Heywood Banks. 
+*His name was revealed in an August 2020 [[Hobo Bros]] video, [https://www.youtube.com/watch?v=5r-fN0LWHdg Akinator predicts our SMG4 characters], where [[Luke Lerdwichagul|Luke]] and [[Kevin Lerdwichagul|Kevin]] played Akinator.
+*He seems to be friends with Tails as seen in [[Sonic the Derphog: Eggventure (GET IT!?)]].
+*In the Hobo Bros video "SMG4 talks about WOTFI 2016" Luke states the reason for his absence in modern videos is that he has been arrested for "touching too many little toasties", implying he might be a child predator.
+**However, this may be a reference to [[SM64: ṩṩἔᾗмὄḋᾗᾄʀ 7 (TOAST edition)]], in which he is mistaken to be a molester by a Toad parent after being invited to have a dance party by the kid.
+*After over a year and a half absence, he finally reappears in [[SMG4: SMG4's Origins]], revealing how he gained his wings. This contradicts his original winged debut in [[SM64: Cooking with Bowser and Mario!]], where he gets his wings after being resurrected by [[Mario's 1-up Mushroom Creation]].
+
+== GMOD model ==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1605612853 <u>toast shy guy</u>]
+{{Character Navbox}}
+[[Category:A to Z]]
+[[Category:Characters]]
+[[Category:Nintendo]]
+[[Category:Villains]]
+[[Category:Season 3 Debuts]]
+[[Category:Game Characters]]
+[[Category:Revived Characters]]
+[[Category:SM64: Cooking with Bowser and Mario! Characters]]
+[[Category:Recurring Characters]]
+[[Category:Super Mario 64 Characters]]
+[[Category:Redeemed Antagonists]]
+[[Category:Shy Guys]]
+[[Category:Minor Characters]]
+[[Category:Males]]
+[[Category:Super Mario 64 Bloopers Characters]]
+[[Category:Ssenmodnar characters]]
+[[Category:Classic Characters]]
+[[Category:Powerlevel: B]]
