@@ -1,0 +1,121 @@
+{{Incomplete}}{{Cleanup|'''The history section is still a bit empty...'''}}
+{{Character Tab 2|appearances=yes|background=-webkit-linear-gradient(300deg, turquoise, yellow)}}
+{{Character_Infobox
+|name = Cory Katphish<br>[[File:SMG4 Icon.svg|link=SMG4 (series)|This character originates from the SMG4 series|25px]]
+|image = <gallery>
+File:Cory GMOD Render (Normal).png|Normal
+File:Cory GMOD Render (Bomb).png|Bomb
+</gallery>
+|first = *''[[SMG4: Mario Does His Laundry]]'' {{Note|Mentioned}}
+*''[[SMG4: How To Train Your Mario]]'' {{Note|Physical}}
+|last = ''[[SMG4: THE END]]'' {{Note|Cameo, Final Appearance}}
+|status = '''Active'''
+|birthday = August 17<ref>Zack's birthday was revealed in ''[[We Must Kill Mario]] (2024)'', and ''[[SMG4 Movie: Silence Of The Cats|Silence Of The Cats]] (2025)'' reveals that Cory and his siblings were born the same day.</ref>
+|family = *[[Karen Katphish]] <small>(mother)</small>
+*[[Mr. WPNZ]] <small>(father)</small>
+*[[Zack Katphish]] <small>(triplet-brother)</small>
+*[[Katie Katphish]] <small>(triplet-sister)</small>
+|inspiration = *Karen
+*Cats
+*[[Mario]]
+|alignment = Good/Neutral
+|home = [[Karen's house]]
+|friends = *[[SMG4]]
+*[[Mario]]
+*[[Beeg SMG4]]
+*<s>[[Mr. WPNZ]]</s>
+|enemies = *[[Marty]]
+*[[Mr. WPNZ]]
+|likes = *Memes
+*Acting like a helicopter
+*Playing pretend
+*[[Minecraft]]
+*Guns
+*His family and friends
+|fullname = Cory Katphish<ref name="lastname">''[[Mario Teaches Parenting]] (2025)''</ref>
+|gender=Male
+|dislikes=Seeing other kids sad<br>seeing his family sad<br>Being pressured
+|hobbies=*Gaming
+*Watching TV
+*Using his Bomb powers
+|fate=''Helped Karen defeat Mr. WPNZ and returned to previous life with new powers''|alias=Half-pint <small>(by [[Mr. WPNZ]])</small><br>Rambo <small>(by Mr. WPNZ)</small><br>Ungrateful little brat <small>(by Mr. WPNZ)</small><br>Mini-Karen <small>(by [[Mario]])</small><br>Young One <small>(By Mario)</small><br>Little Karen <small>(By Mario)</small><br>Young Padawan <small>(By Mario)</small><br>Brat <small>(by [[Mr. Puzzles]])</small>
+|voice=Animalese<br>Memes
+|goal=Play Video Games
+|victims=[[Mario]] (in Minecraft)
+|weapons=Gun (in Minecraft)|powers=Bomb head}}
+{{Quote2
+|origin=Cory
+|text={{color|A.|turquoise}}
+|source=[[SMG4: How To Train Your Mario|How To Train Your Mario]] (2022), [[SMG4 Movie: Silence Of The Cats|Silence Of The Cats]] (2025)
+}}
+'''Cory Katphish'''<ref name="lastname" /> is a major character in the [[SMG4 (series)|'''''SMG4''' series'']]. He is one of [[Karen Katphish|Karen]]'s three children and the triplet-brother of [[Zack Katphish|Zack]] and [[Katie Katphish|Katie]]. Unlike his siblings, he usually doesn't speak coherently and instead usually only quotes memes or makes random noises to communicate although he does have rare instances of talking coherently. 
+
+== Appearance ==
+Cory's body is overall identical to Zack and Katie, all three being young anthropomorphic cats with white fur and cyan tufts inside their ears and cyan paw pads, salmon blush and three black whiskers. Cory however stands out because of his wall-eyed stare, though he is capable of staring normally once he clears his mind of distracting thoughts, as shown in [[SMG4: The Race of All Time]]. He sports a yellow shirt with a slightly inclined horizontal blue band, and wears a propeller hat between his ears, underneath which sticks out a fringe of cyan hair.
+== History ==
+{{Expand}}
+=== [[SMG4: How To Train Your Mario]] ===
+{{Section Stub}}
+????
+
+=== [[Mr Puzzles' Lowest Point]] ===
+{{Section Stub}}
+????
+
+=== [[Mario Teaches Parenting]] === 
+{{Section Stub}}
+????
+
+=== [[SMG4 CHRISTMAS SPECIAL 2024]] === 
+{{Section Stub}}
+????
+
+=== [[The Fight Of All Time]] === 
+{{Section Stub}}
+????
+
+=== [[SMG4: Hobo Mario]] === 
+{{Section Stub}}
+????
+
+=== [[SMG4: You Shouldnt Have Done That]] === 
+{{Section Stub}}
+????
+
+=== [[SMG4 Movie: Silence Of The Cats]] ===
+{{Section Stub}}
+????
+
+=== [[SMG4: The Race of All Time]] ===
+{{Section Stub}}
+????
+
+==Personality==
+Out of his siblings, Cory is depicted as being the mindless child, with intelligence and outbursts akin to [[Mario]]. Due to his erratic nature, he has been a target of minor manipulation from his brother [[Zack Katphish|Zack]].
+
+==Trivia==
+*Unlike [[Karen Katphish|his mother]], he doesn't wear pants.
+*[[Mario Does Pranks 2]], [[SMG4: SMG4 KIDS]] and [[SMG4 & SMG3 Design A Mascot Horror]] are the three only episodes in which he appears without any of his siblings.
+*His iconic quote is also [https://youtu.be/1Uzw1Zr1FE4?si=-GLU7t2XBHcx_I5Y Gawr Gura’s iconic quote, “A.”]
+
+==GMOD model==
+'''{{GMOD|2964971809|Karen - SMG4}}''' (Kids are part of the addon)
+
+'''Before his official model released, 2 fan made recreations of Cory exist on the Steam workshop'''
+*{{GMOD|2959262218|Duz's Fanmade model}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3426550684 AnEyeArtist's Fanmade model]
+==References==
+{{Reflist}}
+== Navigation ==
+{{Character Navbox}}
+[[Category:Kids]]
+[[Category:Characters]]
+[[Category:A to Z]]
+[[Category:Males]]
+[[Category:Original Characters]]
+[[Category:Characters Mentioned before Debut]]
+[[Category:Recurring Characters]]
+[[Category:Cats]]
+[[Category:Season 12 Debuts]]
+[[Category:Glitch Productions Characters]]
+[[Category:Ssenmodnar characters]]
