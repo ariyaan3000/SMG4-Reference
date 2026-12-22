@@ -1,0 +1,425 @@
+:''This page is about the PUZZLEVISION movie. For the eponymous story collection, see [[PUZZLEVISION]]. For the in-universe channel, see [[PUZZLEVISION (Series)]].
+{{Not to be confused with|the 2025 episode ''[[SMG4: PrisonVision|PrisonVision]]''}}
+{{Movie}}
+{{Blooper Tab}}
+<div style="float:right; max-width:280px; overflow:auto"><tabber>
+|-|Movie=
+{{Movie Infobox
+|image1 = <gallery>
+File:PUZZLEVISION_poster_alt.jpg|Poster
+Puzzlevision movie logo! Thing!.jpg|Movie Intro
+The Puzzlevision Movie Logo.png|Official Logo
+</gallery>
+|directed_by=[[Luke Lerdwichagul]]
+|starring=[[Luke Lerdwichagul]]<br>[[Elsie Lovelock]]<br>[[Kevin Lerdwichagul]]<br>[[WillFromAfar]]<br>[[James Bailey]]<br>[[Lottie Bourne]]<br>[[Brendan Blaber]]<br>[[Electricstar|Douglas Drury]]<br>Charles Martinet (reused voices for [[Mario]] and [[Luigi]])
+|running_time=42:34
+|country=Australia
+|written_by=[[Luke Lerdwichagul]]<br>[[Kevin Lerdwichagul]]<br>[[Aaron Rogers]]<br>[[Micah Preciado]]<br>[[Zachary Preciado]]
+|edited_by = [[Aaron Rogers]] <small>(lead editor)</small><br>[[James Bailey]]<br>TheInvertedShadow<br>[[MediExcalibur2012]]<br>[[Anaidon]]<br>[[RaeSterize]]<br>Braden - BS6<br>[[Electricstar|Star]]
+|produced_by = [[Kevin Lerdwichagul]]<br>[[FightingMario54321|Cube]] <small>(assistant producer)</small>
+|designs_by = Matt Gaglione <small>(concept artist)</small><br>[[Guillaume Coquel-Danchin]] <small>(3D artist)</small><br>Evan Huang <small>(technical artist)</small><br>[[Micah Preciado]] <small>(show logo graphics)</small>
+|production_company=[[Glitch Productions]]
+|release_date=April 20, 2024|title1=[[File:PuzzlevisionLogoFull.png|center|250px]]|rating=}}
+|-|Episode={{Blooper Infobox
+|season = 14
+|number = 15
+|overall = 878
+|title1 = [[File:PuzzlevisionLogoFull.png|center|250px]]
+|image = <gallery>
+SMG4 Movie- PUZZLEVISION
+</gallery>
+|series = [[SMG4 (series)|SMG4]]<br>[[Puzzlevision|Puzzlevision Channel]]<br>[[PUZZLEVISION|PUZZLEVISION Story]] {{Note|Sub-Finale}}
+|viewers = 10M+
+|thumbnail = [[BenJoJoGV]]
+|guest = Andy Gill <small>([[Creative Control]] mixing)</small>
+|previous = '''Overall:''' [[COMING UP NEXT]]<br>'''Series:''' ''[[Mr. Puzzles' Incredible Game Show Spectacular!]]''<br>'''Movies:''' ''[[SMG4 Movie: WESTERN SPAGHETTI]]''
+|next = '''Series:''' ''[[SMG4 & SMG3 Design A Mascot Horror]]''<br>'''[[Puzzlevision]] Shows / PUZZLEVISION:''' ''[[Mario The Exploro]]''<br>'''Movies:''' ''[[SMG4 Movie: Silence Of The Cats]]''
+|airdate=April 20, 2024
+|uk/aus airdate= April 21, 2024}}
+</div></tabber>
+{{Episode Background|logo=PUZZLEVISION.png}}
+{{Video Page Intro (ver. 2)
+|Series name = SMG4
+|Season number = 14
+|Page name = PUZZLEVISION
+|no1 = fifteenth
+|no2 = eight hundred and seventy-eighth
+|no3 = six hundred and fifty-eighth
+|upload date = April 20, 2024
+|new info = It is an Australian machinima science fiction thriller film directed by [[Luke Lerdwichagul]], the sixth film in the ''SMG4'' series, and the finale of the fourth chapter of the [[PUZZLEVISION|Puzzlevision Saga]] and its storyline. The film centers around [[Mr. Puzzles]]' struggling to achieve his coveted 5-star rating while realizing that the chaotic nature of his [[SMG4's Gang|performers]] are the secret to his success. When the crew's conscience is taken back to test this assumption, they try to get back to their world before it gets fully taken over by Puzzles. Meanwhile, [[Mario]], after breaking out of the [[TV Dimension]], tries to attack Puzzles to resume his time to watch television
+}}
+
+==Synopsis==
+It's time for a new program. It's time for Puzzlevision.
+
+== Summary ==
+The mysterious Mr. Puzzles has still failed to reach his coveted five-star rating, especially thanks to last week's gaming show fiasco. His last resort is what he thinks will be his prize-winner: "SMGBob 4Pants". The show seems to be going well… until it comes to notice that Mario is missing. The crazy plumber had, in fact, been safely teleported back home and is unaware of the threat that looms over them all. Mr. Puzzles is furious when he learns that one of his “stars” has abandoned him, so he storms off to the Showgrounds to find Mario and bring him back. It goes as well as you'd expect, and Mr. Puzzles, after barely escaping with his life, decides that The Show Must Go On. However, he has made one crucial mistake: he left Mario on the loose.
+
+With our heroes freshly snapped out of brainwashing thanks to this outside interference and learning that Puzzles is indeed responsible for their recent pain from last year, SMG4 and his kidnapped friends need to find a way out of Mr. Puzzles' demented TV dimension, stop him from reaching five stars, and make him pay for his sins before they end up as unwilling actors on his show— for good. Can they outwit the cunning Mr. Puzzles, escape their torture, and claim their revenge on Puzzles without running afoul of the evil director's creative control as Mario tracks them down?
+
+==Plot==
+In a studio setting, news reporters critique Puzzlevision's latest game show as too formulaic. Mr. Puzzles, the creator, watches the broadcast and sees the disappointing ratings. His frustration escalates, and the screen glitches, displaying his agitation. As he drops his cigarette, the camera zooms in on Mr. Puzzles, who then walks out. 
+
+After the opening title appears, Mr. Puzzles addresses the audience, adjusting his TV head to a cheerful demeanor. He urges viewers to rate his film 5 stars, promising to change the world for the better. The scene transitions to a red curtain, unveiling a static TV screen, indicating the start of the feature presentation, his "original" show, SMG Bob Four Pants!
+
+The scene opens in a SpongeBob parody, at the Krusty Krab with SMG3 as [[Squidward Tentacles|Squidward]], taking orders. [[Sandy Cheeks|Sandy]], represented by Meggy, enters and orders a giant Krabby Patty. [[SpongeBob SquarePants|SpongeBob]], portrayed by SMG4, starts cooking. After an unsuccessful attempt at resizing the patty, it's finally ready. However, it starts glitching. Squidward tries to stop the glitch, but it escapes toward the exit. Sandy, thinking it's haunted, is shocked. SpongeBob uses glasses as binoculars to spot [[Sheldon J. Plankton|Plankton]], represented by Boopkins, stealing the patty. SpongeBob sets off to stop him, but Plankton insults him, causing emotional damage and makes SpongeBob crashes into Sandy, breaking her dome. As Plankton is about to escape, Mr. Krabs (Bob) confronts him. Plankton, however, tempts him with a bribe.
+
+Plankton lights the money Mr. Krabs got on fire, causing him to have a heart attack. SMGBob calls for Mario to help, but he is nowhere to be found. The scene cuts to Mario back at SMG4's castle (after [[Mr. Puzzles' Incredible Game Show Spectacular!|escaping]] Mr Puzzles' [[Puzzlevision]]), and he wants to watch TV, but he can't find any of the gang. He remembers that something bad happened to them, but just shrugs it off and watches SMG Bob instead. He sees that SMG4 is on TV, and when he changes the channel to Teletubbies, all the characters start glitching out, they began to confusingly and panicking question themselves of what's going on. Mr. Puzzles appears on screen to get the show working again. He is puzzled by the sudden interruption, but that's when he realizes. "Where's Mario?"
+
+Panicking, Mr. Puzzles watches past Puzzlevision episodes and realizes Mario's nowhere to be seen in his shows, and soon discovers that he escaped during his mental breakdown from the last program he produced. Now furious, he invades the SMG4 Castle and tries to pull Mario back into the TV but is punched in the face, breaking the screen. Mario demands the "funny teletubby show" be turned back on, but Mr. Puzzles refuses, causing an angrier Mario to attack him. Mr. Puzzles attempts to send him back with his hand but fails. He distracts Mario with a TV showing "spooked by spaghetti," allowing him to escape when the TV explodes and causes Mario to black out. Once he wakes up, he vows to find Mr. Puzzles and get his TV time back. Later, Mr. Puzzles realizes that chaos is what makes the SMG4 show popular and decides to try something different.
+
+Mr. Puzzles closes the Teletubby channel and restores the consciences of SMG4, Bob, Meggy, and SMG3, revealing that he was the one who caused all the tragic events that [[Destruction of Peach's Castle|forever changed]] the lives of the SMG4 gang [[Season 13|over the past year]], and wants to control their lives. He showed enjoyment in seeing Meggy tortured and simply mocked her getting repeatedly tormented and killed by [[Oneshot Wren]] and even laughed at her suffering, and took delight in SMG4's ability to "[[Demonic Goop|play an antagonist so well]]," Making Meggy tearfully heartbroken of her painful memories and SMG4 extremely guilty of his imperfect misdeeds in the process. SMG4 tells him that they may have [[God Box|been through worse]], but Puzzles has gone way too far with them. He then shows his power with a [[Creative Control|song]], explaining that he wants to make his TV show super popular to control everything. He targeted the SMG4 crew, thinking their show is "The Stupidest That He Has Ever Saw", and believes that if he can make it entertaining, he can do anything. After using TV to escape his loneliness, he plans to get a 5-star rating for his show, which will give him control over the real world. Mr. Puzzles then throws the SMG4 crew into different simulated worlds to spread their chaos to gain his stars. SMG3 and SMG4 find themselves in a Rugrats playroom, pursued by babies, and then on the Titanic, panicking about hitting an iceberg. Meanwhile, Mario searches for Mr. Puzzles by checking different televisions throughout the [[Mushroom Kingdom]]. Meggy and Tari compete in a reality show hosted by Kermit the Frog. Tari is anxious about Mr. Puzzles, and Meggy hesitates to join the immunity challenge but is encouraged by static showing his influence. Tari inadvertently triggers an explosion but ultimately completes the challenge and jumps into the static. Bob and Boopkins face an alien in a Rick and Morty parody, where Bob’s pickle gun complicates their escape, leading them to find refuge through static. SMG3 and SMG4 try to escape from the iceberg and, despite SMG3’s reluctance, SMG4 helps him exit through the static. They become plush versions of themselves in a children's show but are reprimanded by plush Mr. Puzzles and sent to British Television. Meggy and Tari end up in a wilderness setting narrated as monkeys. Meggy convinces the monkeys to confront the narrator, who informs them that they must reach Channel 999 to escape.
+
+SMG3 and SMG4 find themselves trapped in the world of ''Bob the Builder''. SMG4 becomes distressed and desperate to escape, while SMG3 laments that he can't "Pull a Mario" to get them out, which makes them realize they need Mario's help to escape. However, there's no reception to contact him, so they ask Bob to help them build a radio tower. After constructing it, Bob falls off, and SMG3 and SMG4 climb to the top to attempt to reach Mario. Meanwhile, Mario is in a confrontation with an Apple TV from ''Animal Crossing'' at Cube's house when he receives a call from SMG4. Despite being focused on finding Mr. Puzzles, Mario listens as SMG3 explains they were kidnapped by the same person. Mario asks for their location, and SMG3 and SMG4 try to send it, causing a flicker on the panel. The location is eventually sent to Mario, and he sets off to rescue them while saying "I'm-a bout-a whip [[Mr. Puzzles|somebody's]] pingas".
+
+Bob and Boopkins are transported to the world of ''South Park'', where they encounter characters like Stan, Kyle, Cartman, and Kenny. After a confrontation with Cartman, Bob switches to his 3D form, causing the world to glitch. Bob and Boopkins then decide to focus on rescuing their friends. They rescue SMG3 and SMG4 from ''Adventure Time'', Meggy and Tari from ''Dragon Ball Z'', and Luigi from ''Hell’s Kitchen''. After reuniting, the crew head to Channel 999 to escape PuzzleVision to prepare their revenge on Puzzles.
+
+Once they arrive, they're confronted by Mr. Puzzles. Meggy, deeply traumatized by his revelation earlier, furiously bolts at him and attempts to kill him for turning her beloved childhood hero into a monster, but no avail. He then reveals that their chaos helped him achieve a 5-star rating. Though they return to the real world, he informs them he now has creative control over it and hosts a reality show where he controls everyone to watch and perform forever. Mario arrives, angry over losing TV time to Mr. Puzzles, and accidentally disrupts his ratings, freeing himself and SMG4. SMG4 then plans to lower Mr. Puzzles' ratings by having Mario cause chaos while the gang escapes and creates their own rival show, "SMG4's Super Mega Awesome Funny Variety Hour." As the gang's show gains popularity with a 4.5-star rating, Mr. Puzzles attacks them in a rage, having lost every bit of patience left. But as he attempts to kill them for good, Luigi sacrifices himself to protect them, and turns into a meat mallet. He and the gang fight Mr. Puzzles, and their show surpasses his in ratings, rendering him powerless. Mr. Puzzles breaks down and is absorbed back into his TV head, leaving behind a blue screen with "No Signal." After this SMG4, in a fit of rage, grabs Luigi and runs towards it for making him destroy Peach's Castle. He lets out a scream before launching the villain, smashing his screen and sending his head flying into the sky, thus avenging the destruction of Peach's Castle in the process and ending his control over the crew and location, yet this many not be the last they see of him...
+
+With victory achieved and their revenge finally claimed, everyone, especially  Meggy was relieved that their indirect tormetor is finally gone. SMG4 suggests that him and his friends go outside and touch some grass. However, Mario, eager to watch TV after their recent adventures, returns inside the castle to watch a show of the iconic video "Mario Takes A Piss".
+==Episode callbacks/references==
+{| class="fandom-table"
+|+List of videos that are related to '''''SMG4 Movie: PUZZLEVISION'''''
+!Video
+!Release Date
+!Continuation of PUZZLEVISION
+|-
+|''[[SMG4 Movie: IT'S GOTTA BE PERFECT]]''
+|March 18, 2023
+
+|SMG4 had bought the Demonic Keyboard from Mr. Puzzles, making him more evil and corrupting him into thinking about perfection. However, it was thwarted, but it comes at a cost of losing Peach's Castle.
+|-
+|''[[SMG4: Our New Home]]''
+| April 15, 2023
+|The SMG4 crew had managed to get money for The Showgrounds, a location that is labelled as a TV Adware Location. 
+|-
+|''[[SMG4 Movie: WESTERN SPAGHETTI]]''
+|July 8, 2023
+|Meggy and The SMG4 Crew has been trapped by One Shot Wren's simulation using the machine from Mr. Puzzles. The machine and the facility that contains it collapsed after the crew had escaped the simulation. The facility had collapsed and with One Shot Wren with it, but Meggy still has trauma from the event to this day.
+|-
+|''[[SMG4: War Of The Fat Italians 2023]]''
+|October 28, 2023
+|Mr. Puzzles appears after the heist in the casino.
+|-
+|''[[SMG4: No TV Make Mario No Okie Dokie]]''
+|March 16, 2024
+|Due to a power outage, Mario became insane because of No TV. After the basement opens though, Mario pushes the crew into the basement due to the Lightning in a Bottle. The leader of TV Adware had been seen by SMG4, and after powering the generator, they found a Puzzlevision TV, only to get near it. This is the beginning of Puzzlevision, the identity of TV Adware.
+|-
+|''[[Mario's Mysteries]]''
+| March 23, 2024 
+
+| rowspan="3" |These originals are created by Puzzlevision in order to get a perfect rating AKA 5 Stars. During these programs, Mario's head was missing when Mario freed from the control of Mr. Puzzles, the leader who's behind the scenes and the founder of Puzzlevision. 
+|-
+|''[[Once Upon An SMG4]]''
+|March 30, 2024
+|-
+|''[[Scooby Mario, Where'd You Go!]]''
+|April 6, 2024
+
+|-
+|''[[Mr. Puzzles' Incredible Game Show Spectacular!]]''
+|April 13, 2024
+|Mr. Puzzles had a mental breakdown due to Mario's attitude and led to the No-No Zone being out-of-bounds because Mr. Puzzle blindly put it in there. This leads to Mario's freedom.
+|-
+|''[[YOU WILL SEE]]''
+| rowspan="2" |April 17, 2024
+|THE PITCH FOR THE GRAND FINALE, A LAST-DITCH EFFORT TO ACHIEVE PERFECTION.
+|-
+|''[[COMING UP NEXT]]''
+|DESPERATION SETS IN. THE CRESCENDO LEADING TO THE GRAND FINALE. THE CLOCK IS TICKING BEYOND THE SCENES. IT'S TIME FOR PUZZLEVISION.
+|}
+
+==Characters==
+===Main characters===
+*[[SMG4]] {{Note|Tritagonist}}
+*[[Mario]] {{Note|Main Protagonist}}
+*[[Meggy Spletzer]] {{Note|Deuteragonist}}
+*[[Tari]] {{Note|Deuteragonist}}
+*[[Bob Bobowski]] {{Note|Deuteragonist}}
+*[[Fishy Boopkins]] {{Note|Deuteragonist}}
+*[[Luigi]] {{Note|Deuteragonist, as meat mallet}}
+*[[SMG3]] {{Note|Deuteragonist}}
+*[[Mr. Puzzles]] {{Note|Main Antagonist}}
+
+===Supporting characters===
+*[[Stan Marsh]]
+*Kyle Broflovski
+*[[Eric Cartman]]
+*[[Kenny McCormick]]
+*[[Bob the Builder]]
+
+===Minor Characters ===
+*[[Kermit the Frog]]
+*David Attenborough {{note|Voice}}
+*Monkeys
+*Ninten {{Note|As young Mr. Puzzles, blacked out}}
+*[[Bootleg SMG4 Plush (Character)|Bootleg SMG4 Plush]]{{Note|as SMG4, outro}}
+
+===Cameos===
+*[[Oneshot Wren]] {{Note|On TV set}}
+*[[Demonic Goop]] on TV set, mentioned by Mr. Puzzles
+*[[Tommy Pickles]]
+*Phil and Lil DeVille
+*Chuckie Finster
+*[[Frankie]]
+*[[Rock (item)|Rock]]
+*[[Swagmaster6969696969]]
+*[[Shroomy]]
+*[[Baldi]]
+*Alien 
+**[[Picolas Cage]]
+*[[Kirby]]
+*[[Gordon Ramsay]]
+*[[Mr. Blobby]]
+*[[Peppa Pig]] {{note|in her old design}}
+*[[Mr. Bean]]
+*[[Dalek]]
+*[[Wallace]]
+*[[Postman Pat]]
+*[[Cube the Penguin]]
+*[[Vox]]
+*[[Melony]] {{note|on TV and new SMG4 merch}}
+*[[Saiko Bichitaru]] {{note|on TV and new SMG4 merch}}
+*[[Bubs Concession Stand|Bubs]] {{note|as The Thnikkaman}}
+*[[Finn the Human]]
+*Jake the Dog
+*Lumpy Space Princess
+* BMO
+*[[Goku]]
+*[[Karen]]
+*[[Zack]]
+*[[Katie]]
+*[[Cory]]
+*[[Bowser]]
+*[[Bowser Jr.]]
+*[[Lemmy Koopa]]
+*[[Morton Koopa Jr.]]
+*[[Ludwig von Koopa]]
+*[[Iggy Koopa]]
+*[[Roy Koopa]]
+*[[Larry Koopa]]
+*[[Kamek]]
+*[[Eggdog]]
+*[[Goomba]] {{note|Video}}
+*[[Luke Lerdwichagul]] {{Note|Flashes on TV}}
+
+==Voices Used==
+*[[Luke Lerdwichagul]] as SMG4
+*[[Brendan Blaber]] as Mr. Puzzles
+*[[James Bailey]] as SMG3, David Attenborough
+*[[Elsie Lovelock]] as Meggy Spletzer
+*[[Lottie Bourne]] as Tari
+*[[Electricstar|Douglas Drury]] as Luigi
+*[[Kevin Lerdwichagul]] as Fishy Boopkins
+*[[Zachary Preciado]] as Alien, [[Kermit the Frog]], & [[Bob the Builder]]
+*[[Brock Baker]] as ''South Park'' characters (though most of them are lines used from the show)
+*
+==[[Record-holding episodes|Records]]==
+''PUZZLEVISION'' holds two records among the series:
+* It is the episode featuring the most editors, with 8. It co-helds this record with both ''[[SMG4: War Of The Fat Italians 2023|WOTFI 2023]]'' and ''[[War Of The Fat Italians 2024|2024]]''.
+* It is the episode featuring the most writers, with 5. It dethrones at least 2 episodes, ''[[SMG4: TRASH FRIENDS|TRASH FRIENDS]]'' and ''[[SMG4: The Day My Arm Went Psycho|The Day My Arm Went Psycho]]'', both released 2 months prior.
+* The most watched episode of [[2024]], with over 9 million views.
+
+==Music==
+{{Music Needed}} 
+*00:00 -  [https://www.youtube.com/watch?v=0ewQiU3q5jM ''When Memories Break'']
+*01:58 - [https://www.youtube.com/watch?v=fz-Sstui9yc ''Jellyfish Fields -'' SpongeBob SquarePants: Battle for Bikini Bottom]
+*2:59 - ''[https://m.youtube.com/watch?v=aPJQw_Hiddg&pp=ygUUdGhlIG1hZCBjaGFzZSBjb25rZXI%3D The Mad Chase -]'' [https://m.youtube.com/watch?v=aPJQw_Hiddg&pp=ygUUdGhlIG1hZCBjaGFzZSBjb25rZXI%3D Conker’s Bad Fur Day]
+*03:23 - [https://www.youtube.com/watch?v=Ec4YbVP9R-A ''Last Surprise'' - Persona 5]
+*05:19 - [https://www.youtube.com/watch?v=egVPIjk-YHg ''Shy Guy's Toy Box'' - Paper Mario]
+*05:35 - [https://www.youtube.com/watch?v=waKumDkYrDY ''Ending Theme'' - Super Mario World (Last Section)]
+*05:41 - ???
+*06:40: [https://www.youtube.com/watch?v=UI2WuKFX7u0 ''Dead Silence Theme''] - Charlie Clouser
+*07:01 - [https://www.youtube.com/watch?v=KSY6Hj2UeNs ''You Will Know Our Names'' - Xenoblade Chronicles: Definitive Edition]
+*07:51 - [https://www.youtube.com/watch?v=HdXzlV-t8dw ''Dreams Of Cruelty -'' Team Fortress 2]
+*08:08 - [https://www.youtube.com/watch?v=y5xQnN53VI8 ''Final Hours'' - The Legend of Zelda: Majora's Mask]
+*08:57 - [https://www.youtube.com/watch?v=5ZCgbGgA-_8 ''Main Theme'' - Teletubbies]
+*09:44 - [https://www.youtube.com/watch?v=UvmUvDxaqRc ''Ikana Valley'' - The Legend Of Zelda: Majora's Mask]
+*10:26 - [https://www.youtube.com/watch?v=NJOJD4CR_qE ''Underworld'' - Dream Cave]
+*11:30 - ''[[Creative Control]]'' - Brendan Blaber (voice of Mr. Puzzles)
+*13:29 - [https://www.youtube.com/watch?v=ynkwngit7fA ''Rugrats Theme'' - Rugrats Scavenger Hunt]
+*14:32 - [https://www.youtube.com/watch?v=nEMa7gZljSY ''Guren no Yumiya - Attack on Titan - Epic Orchestral Cover'' - Kāru]
+*15:24 - [https://www.youtube.com/watch?v=NiQn5OLNUrM ''Gelato Beach -'' Super Mario Sunshine]
+*15:46 - [https://www.youtube.com/watch?v=-Mi_E5jNkcU ''Fight Against An Armed Boss -'' Super Mario RPG]
+*17:24 - [https://www.youtube.com/watch?v=wl4FZDkJvrE ''Havoc Aboard The Halberd -'' Kirby Super Star]
+*17:29 - [https://www.youtube.com/watch?v=IlouAA8mRZo ''You're Mine'' - DA GAMES]
+*18:34 - [https://www.youtube.com/watch?v=ULOmgAg7pAE ''Revenge Of Meta Knight -'' Super Smash Bros. Ultimate]
+*18:52 - [https://www.youtube.com/watch?v=OzRhd8Fg0AM ''Rhapsody of the Forsaken'' - Castlevania: Order of Ecclesia]
+*19:28 - [https://www.youtube.com/watch?v=GX5gLAin-x4 ''Fight Against Monsters -'' Super Mario RPG]
+*22:24 - [https://www.youtube.com/watch?v=8b-4VTrnXk4 ''Cutscene: Sonic On The Move'' - Sonic Frontiers]
+*23:35 - ''[https://www.youtube.com/watch?v=rt817S4WOAI Battle Fanfare A - Paper Mario]''
+*24:50 - ''[https://www.youtube.com/watch?v=azc3wo9O8k Tom Nook’s Cranny - Animal Crossing]''
+*25:23 - [https://www.youtube.com/watch?v=Pvm5yDtaGiY ''Battle Tower'' - Pokémon Sword & Shield]
+*25:39 - [https://www.youtube.com/watch?v=yDesAE5mxLA ''The New Kid's House/Home Music Theme'' - South Park: Stick of Truth/Fractured But Whole]
+*26:55 - [https://www.youtube.com/watch?v=oJFur9DFkoQ ''You Idiot'' - UNDERTALE]
+*27:06 - [https://www.youtube.com/watch?v=DxxLzJDARbo ''Your Best Nightmare'' - UNDERTALE]
+*27:22 - ???
+*28:07 - ''It’s Battle Time! -'' Paper Mario: The Thousand-Year Door
+*29:13 - ''Space Land - Mario Party 2''
+*29:36 - ???
+*30:02 - ???
+*30:15 - ''Splattack!'' - Splatoon
+*31:16: [[Mr. Puzzles' Wacky Spectacular Fantabulous Epicentric Variety Show Song]]
+*31:52 - Battle with Bowser Jr.! - Mario Party 9
+*32:28 - Super Pipe House - Super Mario RPG
+*32:43 - [https://www.youtube.com/watch?v=_WnP1wKxW4M ''Main Theme; Doom Eternal'']
+*32:52 - ???
+*33:26 - [https://www.youtube.com/watch?v=BihLgyVmK1Y ''Slider Ultimate MashUp''] - Super Mario 64
+*34:36 - ''Bowser Goes Retro (Time's Running Out!)'' - Paper Mario: The Thousand-Year Door
+*35:15 - [[SMG4's Super Mega Awesome Funny Variety Hour Song]]
+*36:10 - ???
+*37:02: [https://www.youtube.com/watch?v=o5YyEpbciD8 ''PWT Victory!''] - Pokémon Black & White 2
+*37:09 - [https://www.youtube.com/watch?v=LAn-JYzKm5M ''SAVE The World''] - UNDERTALE (Plays the very start of ''[https://www.youtube.com/watch?v=EpBQ5m3Ag3Q Last Goodbye]'' for the first few seconds)
+*37:55 - [https://youtu.be/Cr4bEmrKaEw?si=KIHTb5syJWibDost Get Master Sword] - The Legend of Zelda: Tears of the Kingdom
+*38:09 - [https://www.youtube.com/watch?v=dOKP_UvKDik ''Never Cry, No Matter What''] - Sonic the Hedgehog (2006)
+*39:00 - [https://www.youtube.com/watch?v=de9OCPGvDts ''Escape From The Destruction''] - Sonic and the Black Knight
+* 39:22 - [https://www.youtube.com/watch?v=RKaf3jnZxa0 ''Boss Clear Fanfare''] - The Legend of Zelda: The Wind Waker
+*39:56 -  [https://www.youtube.com/watch?v=waKumDkYrDY ''Ending Theme''] - Super Mario World (Middle Section)
+
+==Deaths==
+*Bob the Builder: Flatlines after making the radio tower.
+*Vox: Beaten with a bat by Mario who mistook him for Mr. Puzzles
+*Kenny McCormick: Killed when Cartman turns him 3D. The death is topped off with the classic "Oh my god! They killed Kenny!" line.
+
+==Maps used ==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3160425367 (FNaF Movie) Freddy Fazbear's Pizza Place - Interior Only]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=110981497 The Krusty Krab]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2884023142 GM Slendytubbies Day]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=187930698 Rp_HeadattackCity_V1]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=768399365 KOREAN School ver2]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1932137389 Gmod Joker Stairs (stairs_society_a1)]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=556831947 MinatureStage]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1403476308 gm_news_studio]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=535433133 ttt_giant_daycare_Fixed]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=3051285014 RMS Titanic (v2.0.1) Gmod Edition]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2477080407 RP Riverden v1a]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=169600867 GM_BigIsland]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=106821161 de_forest]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2597145274 Bob the Builder: Bob's Yard] (Bobsville)
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2300660616 City Plaza (SM64 Gmod Port)]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=322133633 dm_ponyville_b3]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2981992666 gm_Theater]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2882515527 Underworlds]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=405392149 Super Mario 3D World Pack] {{Note|Map named "gm_bossbrolderstage" within the pack}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2224522922 Gym (Now, With Dodgeballs!)]
+
+== Trivia==
+*This movie is: 
+**the first: 
+***to feature the Season 13 logo.
+***to feature Lottie Bourne as Tari's voice actress.
+***episode to feature the ''South Park'' quartet (Stan Marsh, Kyle Broflovski, [[Eric Cartman]] and Kenny McCormick). All of them are voiced by Brock Baker, who previously voiced Winnie the Pooh in the South Park episode "Band in China" and Stolas in the Helluva Boss Pilot.
+***that wasn't written by the [[Kevin Lerdwichagul|Kevin]]/[[Jasmine Yang|Jasmine]] duo.
+***without any single dark or emotional scene.
+*** to not feature [[Saiko Bichitaru]] and [[Melony]] at all, not counting [[SMG4 Movie: IT'S GOTTA BE PERFECT]] because [[Melony]] made her cameo in that movie.
+*** episode to include a character from Postman Pat. In that case, himself.
+**the second:
+***to be named after an entire story, to serve as the end ([[Mario The Exploro|at least for now]]) of that story, and to be released in April, after [[Season 12|2022]]'s [[SMG4 Movie: REVELATIONS|REVELATIONS]], that ended both [[Revelations Arc]] and [[The SMG4 Cosmology Lore|SMG4 Cosmology Lore]].
+***where the poster features character models and not drawings, after [[Season 10|2020]]'s [[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]].
+***to not feature [[SMG1 and SMG2]] at all, the first being [[SMG4 Movie: IT'S GOTTA BE PERFECT|IT'S GOTTA BE PERFECT]].
+***to have a [[Creative Control|musical number]], and to use DAGames' ''You're Mine'' after [[Season 11|2021]]'s [[SMG4 Movie: 10 Year Anniversary Special|10 Year Anniversary Special]], with the [[SMG4 10th Anniversary Song]].
+*It is the fourth longest main series episode in the history of SMG4, the first three being three movies, [[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]] (44 minutes), [[SMG4 Movie: REVELATIONS|REVELATIONS]] (49 min) and [[SMG4 Movie: WESTERN SPAGHETTI|WESTERN SPAGHETTI]] (52 min).
+*This movie holds the record for the most writers (5) and the most editors (8), alongside [[SMG4: War Of The Fat Italians 2023|War Of The Fat Italians 2023]].
+* This movie premiered on [https://en.wikipedia.org/wiki/420_(cannabis_culture) 420].
+** Coincidentally, Mr. Puzzles is seen smoking a cigarette in the opening of the movie, though without any substance in it.
+*The [[COMING UP NEXT|livestream]] for the film lasted for about 68 hours (3 days).
+*In the poster of the film there were several references to the [[SMG4 Movie: IT'S GOTTA BE PERFECT|three]] [[SMG4 Movie: WESTERN SPAGHETTI|previous]] [[SMG4: War Of The Fat Italians 2023|Puzzlevision shows]] from 2023 (along with a reference to [[Mario's Mysteries]].)
+*In the movie poster, SMG4 is the only character who isn't threatened by a previous Puzzlevision saga antagonist, if what is said in the section above is true.
+*This movie was released 5 years after [[SMG4: The Mario Showdown]] and 10 years after [[SM64: Cooking with Bowser and Mario!]]
+*Lizzie Freeman's archived voice clip of Meggy screaming is heard three times in this episode.
+**At 36:15, Celeste Notley-Smith's archived voice clip of Tari's screaming can be heard when Mr. Puzzles kicks the SMG4 Crew.
+*Despite Saiko and Melony appearing in [[COMING UP NEXT]], they didn't appear in this movie at all.
+*After the movie released, if one goes to puzzlevision.tv, it shows one single page of Mr Puzzles' Head saying "NO SIGNAL" and the text that's in a cartoonish like style that says "That's All Folks!", meaning that the website is no longer active.
+**If the image is right-clicked, the file name will appear as '''Now_Airing_7-ezgif_com-gif-to-webp-converter.webp'''. This might have hinted at Mr. Puzzles' return in [[Mario The Exploro]].
+
+[[File:Puzzlevision.tv offline.png|thumb|What [https://puzzlevision.tv puzzlevision.tv] looks like when going to it after the said movie of the series]]
+*Mr. Puzzles smoking was identical to how Bob smoked in [[SMG4: The Infestation]].
+*[[Nintendofan997|X]] had animated the South Park segment.
+
+==Errors==
+*As in most SMG4 videos, the apes are incorrectly called monkeys.
+*Despite Saiko and Melony appearing in Coming Up Next, neither of them appeared in the movie and only cameo in the television screen.
+*It is unknown how more of the SMG4 CREW appeared/captured by Mr. Puzzles, most notably Fishy Boopkins and Luigi.
+**They could've been trying to find their friends, but got captured by Mr. Puzzles in the middle of their pursuit.
+*Despite Mario being free of Mr. Puzzles's control, on the TVs showing Mario on them but his head's gone when Mr. Puzzles checks the footage.
+* Due to no Garry's Mod models of them at the time The Can do Crew are different from their original counterparts from the original Bob The Builder their models are just regular veichles with big eyes model on it Scoop is depicted as a front loader similar to his Brio counderpart and resembling Ace from the Mega Machines movie while Dizzy is depicted as a cement mixer trolley similar to her concept art design Muck is mostly just potrayed with a transparent png picture of him and he is small than the others althought he still retains his original appearance from the show Roley is mostly depicted as as van while Lofty is mostly depicted as a excavator mostly a CAT 314 D LCR similar to Stretch and Gripper and Grabber.
+* When SMG4 and SMG3 go to the world of Bob The Builder Bob and the Can do Crew are in their old yard from Bobsville the main setting from Seasons 1-9 despite that they moved to Sunflower Valley in Project Build It and later to Fixham Harbour in Ready Steady Build and that Robert his dad started to take over of the yard starting from Scoop's Recruit however it is lilkey they move back into Bobsville
+
+==References==
+{{Reflist}}
+===Shows visited===
+{| class="fandom-table"
+|+
+!
+|-
+|''[https://en.wikipedia.org/wiki/SpongeBob_SquarePants SpongeBob SquarePants]''
+|-
+|''[https://en.wikipedia.org/wiki/Teletubbies Teletubbies]''
+|-
+|''[https://en.wikipedia.org/wiki/Rugrats Rugrats]''
+|-
+|''[https://en.wikipedia.org/wiki/Titanic_(1997_film) Titanic]''
+|-
+|''[https://en.wikipedia.org/wiki/Survivor_(American_TV_series) Survivor]''
+|-
+|''[https://en.wikipedia.org/wiki/Rick_and_Morty Rick and Morty]''
+|-
+|''[https://en.wikipedia.org/wiki/Hell%27s_Kitchen_(American_TV_series)_season_17 Hell's Kitchen: All Stars]''
+|-
+|''[https://en.wikipedia.org/wiki/David_Attenborough#Life_series David Attenborough documentaries]''
+|-
+|''[https://en.wikipedia.org/wiki/Bob_the_Builder Bob the Builder]''
+|-
+|''[https://en.wikipedia.org/wiki/South_Park South Park]''
+|-
+|''[https://en.wikipedia.org/wiki/Adventure_Time Adventure Time]''
+|-
+|''[https://en.wikipedia.org/wiki/Dragon_Ball_Z Dragon Ball Z]''
+|-
+|''[https://en.wikipedia.org/wiki/The_Muppet_Show The Muppet Show]''
+|}  
+*'''{{W|Looney Tunes}}''': Puzzlevision.TV now shows Mr. Puzzles' Head saying 'NO SIGNAL' and the text that's in a cartoonish-like style that says 'That's All Folks!', a reference to Porky Pig's famous catchphrase complete with the iconic rings.
+*'''{{W|The Super Mario Bros. Movie}}''': At one point during Mr. Puzzles' song [[Creative Control]], the scenery was reminiscent of the one in which Bowser sang his piano ballad "Peaches" in ''The Super Mario Bros. Movie'', consisting of a piano on top of a floating platform in front of a cosmic background.
+*'''[https://deathbattle.fandom.com/wiki/Death_Battle Death Battle]''': At 27:45, as Bob is floating past multiple TVs showing various clips of YouTube videos, the infamous climax of the show's 109th episode, "[https://deathbattle.fandom.com/wiki/Ben_10_VS_Green_Lantern Ben 10 VS Green Lantern]" (where Hal Jordan says "Time, huh? Thanks for the tip!" after Alien X tells him how he used time travel to gain an advantage during their fight before using it himself to go to the start of the battle and kill Ben Tennyson before it even began), is shown playing on the third TV he passes by.
+**Due to the [https://www.reddit.com/r/deathbattle/comments/1b85d86/roosterteeth_closure_megathread/ announcement of ''Warner Bros. Discovery'' shutting down Rooster Teeth (''Death Battle''<nowiki/>'s former owner and production company) on March 6th, 2024], fans used to speculate that GLITCH bought the rights to ''Death Battle'' due to this included reference. However, this would later be deconfirmed with the announcement of ''Death Battle'' themselves buying the rights to the show and becoming fully independent on July 25 later in the year.<ref>https://x.com/BenBSinger/status/1816584247765008726</ref>
+*'''[https://en.wikipedia.org/wiki/The_Muppet_Show The Muppet Show]''': A parody version of this show is used to kick off the climax.
+*'''Team Fabulous 2''': Similar to the aforementioned DB reference, this was also shown.
+*The following classic movies that are references throughout the movies are listed as follows:
+**'''King Kong''': During Mr. Puzzles’ Creative Control song, he's on the Empire State Building with Meggy and Tari in his hands.
+**'''The Shining (Here's Johnny scene)''': The next scene after above is Boopkins and Bob in a bathroom. Mr. Puzzles uses an axe to open the door and says "You can't stop me" after doing so.
+**'''Toy Story''': The movie is mentioned by SMG3 during the Rugrats channel and Woody and Buzz are seen during Creative Control.
+**'''Titanic''': SMG3 and SMG4 don't realize it until SMG3 sits and sees the iceberg then they both realize where they're at.
+*'''SpongeBob SquarePants''': Several assets from SpongeBob are taken from the beginning of the movie.
+*'''Hell's Kitchen''': The entire clip of previously on is used.
+*During the ''South Park'' segment, Cartman references both Towlie and Sheila Broflovski, though neither name is uttered. The scene also takes place at the stop sign where most original episodes of the show would open.
+*'''Wacky World''': During Creative Control, Mr. Puzzles walks towards the camera as the cut-off sign screen around him as he sings "I was obsessed, I couldn't stop, I wouldn't stop", This is similar to the Amazing Digital Circus song "Wacky World" by ZAMimation, where at the end, Pomni walks toward the screen as the others spin around her.
+*'''The Princess and the Frog''': At the end of Creative Control, after Mr. Puzzles says "And scene", the entire screen dims until complete darkness, except for Mr. Puzzles' face, before the screen glitches out. This is similar to the end of Friends On The Other Side from The Princess and the Frog, where the entire screen dims except for Dr. Facilier's skull tattoo and eyes on his face before the screen goes completely dark. Another coincidence is that both songs are villain songs.
+*'''Hazbin Hotel''': Mario attacks Vox when he mistakes him for Mr. Puzzles.
+*'''UNDERPANTS/Homestar Runner''': Clips from Sr Pelo's [https://tvtropes.org/pmwiki/pmwiki.php/WebAnimation/Underpants Underpants] and The Brothers Chaps' ''[https://en.m.wikipedia.org/wiki/Homestar_Runner Homestar Runner]'' can be seen on one of the TVs Bob walked passed.
+
+{{PUZZLEVISION}}
+{{SMG4 Channel Nav}}
+[[Category:Bloopers made in 2024]]
+[[Category:Movies]]
+[[Category:Arc Finale]]
+[[Category:Horror-themed episodes]]
+[[Category:Record-holding episodes]]
+[[Category:Bloopers which exceed more than 1 million views]]
+[[Category:Bloopers which exceed more than 2 million views]]
+[[Category:Bloopers which exceed more than 3 million views]]
+[[Category:Bloopers which exceed more than 4 million views]]
+[[Category:Bloopers which exceed more than 5 million views]]
+[[Category:Bloopers which exceed more than 6 million views]]
+[[Category:Bloopers which exceed more than 7 million views]]
+[[Category:Bloopers which exceed more than 8 million views]]
+[[Category:Bloopers which exceed more than 9 million views]]
+[[Category:Videos on YouTube trending]]
+[[Category:PUZZLEVISION]]
+[[Category:Puzzlevision Originals]]
+[[Category:SMG4 Episodes]]
+[[Category:Episodes which their number of views exceed the at-the-time number of subscribers]]
+
+<references />
+[[Category:Top 100 most viewed episodes]]
+[[Category:Season 14]]
+[[Category:SMG4 Channel Videos]]
