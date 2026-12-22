@@ -1,0 +1,26 @@
+{{Character Tab||appearances=yes|relationships=yes|background=#6b7681|History=yes|costumes=yes}}
+
+{{Incomplete}}
+
+This is a costumes sub-page for '''[[Chris Gordman|Chris]].'''
+
+== Costumes ==
+{| class="article-table"
+!Images
+!Bloopers
+!Description
+|-
+|[[File:AlternateUniverseChris.png|263px]]
+|[[SMG4: THE END]]
+|Chris wears this costume as a guard for Wizard Mountain.
+|-
+|[[File:Chris First Appearance.jpg|263px]]
+|[[R64: Mario and the spaghetti factory]]
+|In his first appearance, Chris wears a Ushanka.
+|}
+[[Category:Costumes]]
+[[Category:Character Costumes]]
+[[Category:Incomplete]]
+[[Category:Galleries]]
+[[Category:A to Z]]
+[[Category:Stubs]]
