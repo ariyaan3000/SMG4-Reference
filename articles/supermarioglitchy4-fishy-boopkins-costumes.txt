@@ -1,0 +1,59 @@
+{{Character Tab 2
+|Fishy Boopkins
+|gallery = yes
+|relationships = yes
+|appearances = yes
+|background = #15c467
+|color = #64f72f
+|costumes = yes
+|History = yes}}
+This is a costume page for [[Fishy Boopkins]]
+{{Stub}}
+{| class="fandom-table"
+!'''Image'''
+!'''Bloopers/Video'''
+!'''Decription'''
+|-
+|[[File:6243F766-A013-44D9-83B5-6BC0AD5A8C8F.png|frameless]]
+|[[SMG4: Mario The Boy Scout]]
+|Boopkins in his boy scout outfit.
+|-
+|[[File:7556F004-7075-4A18-9DBF-B2AE39AC1A5D.png|frameless]]
+|[[SMG4 Halloween 2017: Trick Or Treat Wars]]
+|Boopkins in his haloween pumpkin costume.
+|-
+|[[File:Betty boop.png|frameless]]
+|[[SMG4: Wild, Wild Mario]]
+|Boopkins dressed up as a lady and called Lady Boop.
+|-
+|[[File:08C9A48E-7155-4791-BAE0-C0D305266452.png|frameless]]
+|[[SMG4: The Mario Mafia]]
+|Fishy Boopkins wearing a big green top hat.
+|-
+|[[File:1B01907F-A392-412B-8518-384A3B51DD8F.png|frameless]]
+|[[Mushrooms & Morons: Hunt for the Egg of Draconius GO]]
+|Boopkins with Eridan Ampora's horns.
+|-
+|[[File:Swa.PNG|frameless]]
+|[[SMG4: World War Mario]]
+|Boopkins with a war helmet.
+|-
+|[[File:945243DA-F1A3-401D-A1E5-4E207D70147F.png|frameless]]
+|[[SMG4: Stupid Bowser's Fury]]
+|Boopkins with cat ears.
+|-
+|[[File:D2F3A11F-68F4-45F8-AF03-531C5FEBA4E9.png|frameless]]
+|[[SMG4: Mario goes to subway and purchases 1 tuna sub with extra mayo]]
+|Boopkins wearing a tie.
+|-
+|[[File:Samurai boopkins.png|frameless]]
+|[[SMG4: If Mario Went Fishing...]]
+|Boopkins with a Samurai Hat.
+|-
+|[[File:ONCE UPON AN SMG4 (475).png|thumb|171x171px]]
+|[[Once Upon An SMG4]]
+|Boopkins becomes a knight
+|}
+[[Category:Character Costumes]]
+[[Category:Costumes]]
+[[Category:A to Z]]
