@@ -1,0 +1,39 @@
+{{Character Tab 2|background=orange|appearances=yes|History=yes}}
+{{Gallery Stub}}
+This page is a gallery for [[Rob the Scarecrow]]
+
+==Gallery==
+===Render===
+<gallery widths="224">
+SWRobRender.png
+Rob render.png
+915C67CA-3FA7-4E1E-B4C5-35C346B31B42.png|CORN!
+</gallery>
+
+===Screenshots===
+<gallery orientation="none" widths="185">
+Rob.jpg|Rob before showing his real face
+B95C7640-1743-4BD5-88FD-FDE529C70258.png
+6F414730-E788-4AC4-BC6E-B56B7121E8F1.png|Rob using his radio to talk
+DCBD44CE-BEE1-473E-9A5C-0D4598C64108.png
+A91B8950-FA9D-4486-9F96-99011E70E9B6.png
+3974F0BD-694C-4768-9C4B-17E2A423F0FB.jpeg
+68E538E4-EB2A-4D8C-8CF1-E41BA13910BF.png
+E0D053C5-C6C4-4E0B-A9DE-E691A8CC2DAD.png
+26F3FAEC-6214-4F4C-AB10-A615B856D0FF.png
+CBE726C2-4C82-4167-8FCE-C432F76293B5.jpeg
+65D1BDAA-EA6B-4EEF-9C71-F4171C82AEEC.png
+4611096D-B67C-4CD4-B011-E538217FCDF5.png
+Angry Rob 20200519182049.png|Rob telling the animals to stop eating corn.
+51046578-A38B-42F0-9596-535C6215D2C0.png
+AB4D4DC9-F271-4847-8D96-6322127A3B4D.png
+File:Bob + Rob.png
+</gallery>
+
+==Official fanart==
+<gallery>
+Bob & Rob ✨ by setsutomoA.png|Bob & Rob ✨ by setsutomoA based on [[SMG4: Weaponz Of Mass Destruction]]. This art was used in the outro of [[SMG4: Super Princess SMG3]].
+^ ^ by chelseynotmean.png|^_^ by chelseynotmean. This art was used in the outro of [[SMG4: One Last Splatfest]].
+</gallery>
+{{SMG4 Character Gallery Nav}}
+[[Category:Character Galleries]]
