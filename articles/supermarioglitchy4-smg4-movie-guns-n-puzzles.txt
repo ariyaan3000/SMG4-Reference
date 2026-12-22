@@ -1,0 +1,227 @@
+{{Movie}}
+{{Blooper Tab}}
+<div style="float:right; max-width:280px; overflow:auto"><tabber>
+|-|Movie=
+{{Movie Infobox
+|title1 = [[File:Gunznpuzzleslogo.png|250px]]
+|image1 = <gallery>
+File:Guns N' Roses Poster by Starteas.png|Poster by [[Starteas|Evan Besser (starteas)]]
+</gallery>
+|directed_by = [[Luke Lerdwichagul]]
+|starring = [[Brendan Blaber]]<br>[[Gianni Matragrano]]<br>[[Elsie Lovelock]]
+|running_time = 43:19
+|country = {{AUS}} Australia
+|written_by = [[Aaron Rogers]]<br>[[Micah Preciado]]<br>[[Zachary Preciado]]<br>[[Max Sturz]]<br>[[Evan Besser]]
+|edited_by = [[Aaron Rogers]] <small>(lead)</small><br>[[James Bailey]]<br>[[MediExcalibur2012|Paul Stylianou]]<br>[https://x.com/TIShadow6 TheInvertedShadow]<br>[[Electricstar]]<br>[[Anaidon]]<br>[[RaeSterize]]<br>[[Clubbins]]<br>Braden - BS6<br>ThatMadMoose<br>[[ShockHat734]]
+|produced_by = [[Kevin Lerdwichagul]] <small>(executive producer)</small><br>[[Cube]]<br>Phil Mendoza <small>(co-ordinator)</small>
+|designs_by = Matt Gaglione<br>Nelnal<br>Evan Besser<br>[[Guillaume Coquel-Danchin]]<br>Evan Huang
+|production_company = [[Glitch Productions]]
+|release_date = July 26, 2025
+}}
+|-|Episode={{Blooper Infobox
+|title1 = [[File:Gunznpuzzleslogo.png|250px]]
+|season = 15
+|number = 27
+|overall = 943
+|image = SMG4 Movie- Guns N' Puzzles
+|series = [[SMG4 (series)|SMG4]]<br>[[PUZZLEVISION]]<br>[[The Karen Arc]] (post-arc)
+|viewers = 1M+
+|thumbnail = [[BenJoJoGV]]
+|guest = 
+|previous = '''Series:''' ''[[SMG4: The Final Step]]''<br>'''Movies:''' ''[[SMG4 Movie: Silence Of The Cats]]''
+|next = '''Overall:''' [[WANT FRIEND?]]<br>'''Series:''' ''[[SMG4: 100 Marios Vs 1 Gorilla]]''<br>'''Movies:''' ''[[SMG4: THE END]]''
+|airdate = July 26, 2025
+|uk/aus airdate = July 27, 2025
+}}
+</div></tabber>
+{{Video Page Intro (ver. 2)
+|Series name = SMG4
+|Season number = 15
+|Page name = Guns N' Puzzles
+|no1 = twenty-seventh
+|no2 = nine hundred and forty-third
+|no3 = seven hundred and twentieth
+|upload date = July 26, 2025
+|new info = It is a 2025 Australian machinima action thriller film directed by [[Luke Lerdwichagul]], the eighth film of the ''SMG4'' series and the direct sequel to 2025's ''[[SMG4 Movie: Silence Of The Cats|Silence Of The Cats]]'', as well as the finale to the eighth and penultimate chapter of the [[PUZZLEVISION|Puzzlevision Saga]] and its storyline.{{Doublebr}}Notably, it is the first and only ''SMG4'' film to have a [[Mr. Puzzles|villain]] as the protagonist rather than a [[Meggy Spletzer|hero]] (or any of the series' [[SMG4's Gang|heroes]]), and to also end on a "sour" cliffhanger, with neither the good guys or bad guys winning in the end
+}}
+{{Episode Background|logo=Guns N' Puzzles.png}}
+
+==Synopsis==
+Mr. Puzzles' prison break finally begins, and he has a huge decision to make...
+
+==Summary==
+Mr. Puzzles makes his escape from prison with the help of Mr. WPNZ and Toomp; with a play, the criminal distracts the police long enough for the dynamic duo to free Puzzles and evade the cops once they find out about the plan. But Mr. Monitor doesn't give up yet; he deploys the Death Cube to find and execute them itself. Meanwhile, Puzzles has his "friends" join him to kidnap someone, but what they do not know is that they are being set up; Puzzles plots to have WPNZ and Toomp kidnap Meggy during the dinner she and and her friends are setting up to negotiate for his innocence, then swoop in to "save" her and prove to her he's changed. But between the threat of the Death Cube, the utmost faith Meggy and Leggy both have in Puzzles despite their history, and him bonding with WPNZ and Toomp, the TV man begins having more and more second thoughts of his actions for the past 2 years. 
+
+How long will it take for Puzzles to ultimately go through with it before anyone discovers something is amiss? Can Meggy fulfill Leggy's promise and fully make amends? Who and what even is the Death Cube? What consequences will unfold? And most of all... will Puzzles finally realize what he has done to everyone the hard way?
+
+== Plot ==
+Mr. WPNZ and Toomp drive over to the [[Mushy Mushroom Maximum Prison|prison]] that Mr. Puzzles is being held in, preparing to break him out of there. Nearing the prison, WPNZ contacts Puzzles to remind him to be ready. In the prison, Puzzles is hosting a play to an inmate audience, where he tells a story with different objects, with it allegorizing his real-world story; a TV who dreamed of fame, only to be cast aside by a fearful lot and jailed. All alone, the TV reached out to his only friend, a basketball named "Beggy", who offered to help him, but the TV needed one more: a toaster. The toaster was to kidnap Beggy as part of a deal, which was actually a lie so that the TV would rescue Beggy as a "hero" to her, and be freed. At that moment, [[Hal Monitor]] arrives to offer him one last phone call before showtime. It is from Meggy, still his lawyer but unaware of his impending execution and his breakout plans. She bluntly and sternly tells him that she is giving him only one chance to prove he has changed and to meet her at the Showgrounds. He agrees, and after hanging up, feels conflicted between Meggy and WPNZ. His play soon begins, and he goes on in front of the audience.
+
+Underneath the prison floors, WPNZ arrives, carrying Toomp as he prepares to bust out Puzzles. He takes out Bob's drill, gets out Mario's Super Mushroom to enlarge it, and drills into the sewer unit. While drilling, he gets very angry over his memories with the Katphishes and from being defeated by them before Toomp slaps him back to reality. WPNZ continues drilling to a room on the other side, only to see that it's a sewing unit. He and Toomp are soon attacked by the tailors inside, and try to disguise themselves, but they are caught anyways and forced to fight. Toomp helps shield WPNZ from the tailors, and WPNZ decides that they'll move to another plan instead, first shooting the lights. Meanwhile, above ground onstage, Puzzles is about to finish his play, but is soon interrupted by WPNZ. He gets WPNZ to play along and they sing an improv musical number, while Toomp arrives below them to plant SMG3's Super Special Bomb, going off as Puzzles' and WPNZ's number ends. The audience, including Hal, cheer them on as the curtains fall. WPNZ then gets out and places a dummy (Boopkins' Hatsune Miku statue but repainted) to act as a body double for Puzzles, who is currently flustered from the applause and cheering, before picking him up and proceeding with the breakout. 
+
+Back at the Showgrounds, the SMG4 crew are preparing for Puzzles' arrival, with Meggy cooking some food (failing at it) and SMG4 and the rest setting up defenses. SMG4 still expresses disapproval at Meggy inviting Puzzles into their castle, but she tells him that while she hasn't forgiven him for everything he did, she still wants to fulfill her promise to Leggy. SMG4 argues that them being good people is the problem and that they need to think more sensibly. Meggy starts to recall the crew's encounter with WPNZ and Toomp, suspecting his connection to Puzzles which gets her worried as she thinks Puzzles may be up to something.
+
+After Puzzles, WPNZ, and Toomp exit the sewers, Puzzles tells WPNZ about his plan to kidnap "someone" at the Showgrounds, promising to keep his side of the deal. WPNZ suggests an armed bank robbery instead, which Puzzles refuses and insists on the kidnapping. WPNZ's probing causes Puzzles to snap at him, but he calms down and promises him to do whatever they want afterwards. He begrudgingly agrees, to Puzzles' excitement and Toomp's suspicion. However, Mr. WPNZ's motorcycle is towed away for being parked in a handicap zone, just as Hal discovers the ploy and alerts the police. Fortunately, Toomp morphs into a motorbike that they jump on and drive away. As the police pursues them, WPNZ opens fire with his gatling gun and Puzzles uses his head guns to fire shells at the police vehicles, messing up WPNZ's aim and causing Toomp to veer off the road. Puzzles soon spots a police roadblock up ahead and uses his transmitter to pose as Hal over the cops' radios and dispatch them on paid leave. WPNZ comes around and sees what Puzzles has done before admitting to him that he never felt a rush since his time with his [[Karen Katphish|ex-wife]] and continuing to ride with his two partners-in-crime. Meanwhile, Hal sends his trump card to hunt them down: the Death Cube.
+
+Toomp runs out of juice and energy, so the trio stop by at a local gas station to get food for Toomp, while Puzzles impatiently waits. WPNZ then assures him that they'll be safe, empathizing with him about how difficult it must be to plan every single thing and urging him to live in the moment instead of fixate on their plans. They are soon interrupted when the Death Cube barges in and opens up an alien maw after they mock him, Frightened, they escape on Toomp (in bike mode) while the Cube gives chase, and as they drive through a collection of large novelty objects, WPNZ shoots down to block the Death Cube and momentarily stalls it with one. It unleashes a large onslaught on them, forcing Toomp to turn into a hoverboard to dodge it before morphing into a car to drive away. Puzzles then spots a large JumboTron and hacks it to show a salacious advertisement for the Cube, distracting it long enough for WPNZ to land a shot on it. The Cube quickly recovers to open up and grab Puzzles with its tentacles, forcing WPNZ and Toomp to double back. Toomp turns into a kaiju and rescues Puzzles before fighting the Cube. WPNZ then absorbs a huge amount of energy from a nearby giant battery and fires a charged shot at the Cube, launching it far away and them into the air. He resists another family memory-induced bout of anger before he and a trampoline-formed Toomp rescue Puzzles and land on the ground, happy with how things turned out so far. Puzzles feels conflicted about his plans again as he sees Toomp and WPNZ together. Meanwhile, back at the Showgrounds, SMG4 offers to take care of dinner for Meggy, who is feeling troubled over everything that happened back in the past 2 years.
+
+The trio happily drives together in a van, where WPNZ recounts his acts in saving Puzzles. While driving, Puzzles soon spots a fork in the road, with one going to the border outside the country and the other going to the Showgrounds. He begins to suffer an internal crisis until he hears a voicemail from Meggy about his arrival. WPNZ assures him that he shouldn't wipe the memories of his former family clean and he remains strong, even after suffering because of those memories. He then gives Puzzles a projectile shell as a memento from their encounter with the Cube before telling him that he'll have his back, but he should consider letting go after everything that's happened. Puzzles starts to wonder if he should reconsider but forces himself to make a tough decision when they arrive at the fork in the road. He chooses the Showgrounds and makes an ugly turn that spins their van around.
+
+As they arrive at the Showgrounds, WPNZ prepares to engage in, but Puzzles stops him, saying that they will be "peaceful" in order to lure the crew. Toomp, still suspicious, tries to sneak behind him, only for Puzzles to trap him underneath a trash can. Puzzles then enters, held at gunpoint by SMG4's turrets and by the fully armed crew. Meggy orders her friends to stand down and gets Puzzles to sit at the dining table. While she asks him some questions over dinner, WPNZ waits impatiently outside for his signal, but hides when he hears police sirens. Meggy questions Puzzles' "change of heart," and he spins a story about how he "learnt" about empathy, bringing up how he helped the "old man" (a disguised WPNZ) only ''yesterday''. Meggy then points out about the "old man's" ''final hours'' and how they met a ''couple of days ago'', probing Puzzles further, and he starts to become nervous to tell her what's ''truly'' been going on.
+
+Just before Puzzles can clearly answer her, WPNZ bursts into the castle and grabs Meggy by the neck. The crew can't fire and can only confront their target, since they he is holding Meggy. WPNZ knocks them all away, disables their gun turrets, and is about to kidnap Meggy. Puzzles then shocks WPNZ, making him let go of her, and then bounds and gags him up, all part of his plans to "play the hero." Everyone is surprised, even SMG4, and takes it as "proof" that Puzzles truly has "changed", while Meggy is impressed, believing the same. However, Toomp manages to escape and becomes infuriated with Puzzles. As the crew and Meggy thank him and as Puzzles records their gratitude and celebrates, WPNZ angrily punches Puzzles and Toomp frees WPNZ, both livid with Puzzles after what he's done to them before trying to kill him. Toomp briefly stuns Puzzles and WPNZ beats him up, forcing Puzzles to fight back. While doing so, WPNZ vents his fury about Puzzles' sudden betrayal and him ignoring their friendship, to which Puzzles shoots back that they never were friends and that he was only using them for his own ends. Further infuriated, WPNZ pins down Puzzles and beats him up more before seeing the crew wake up and deciding to make them watch his death. Puzzles, bound up by Toomp, activates his powers and sucks WPNZ and Toomp inside him, to everyone's and Meggy's shock.
+
+Inside, Puzzles and WPNZ and Toomp continue their fight, first jumping between channels then arriving at Puzzles' TV hivemind. Puzzles continues to fight WPNZ, who tries to gun him down, and he grabs and throws back his bullets as he tells WPNZ that he'd never understand what he was going through. He then hits WPNZ with an oncoming train, leaving him stuck at the front of its engine until Toomp makes a hook that gets him on equal footing with Puzzles on the roof. While they fight further, Puzzles angrily tells WPNZ that he has only [[Leggy|one true friend]], but the infuriated latter tells the former back that he doesn't ''deserve'' any real friends. Puzzles pulls out some cables to tie up WPNZ and Toomp and traps WPNZ with his pause feature while telling him that the only friend he has is Toomp (a "mindless blob"), who, having enough of Puzzles, frees himself and stabs Puzzles as a stinger before freeing WPNZ. Both still being blinded by rage, they continue to try and kill Puzzles, who summons an army of clones, which they destroy before punching Puzzles back. He goes insane and grows gigantically, attempting to crush WPNZ and telling him that it was no surprise his family abandoned him, whom he, ''finally'' losing his temper, unleashes his full strength on Puzzles and delivers one last punch with Toomp, ultimately overpowering him.
+
+As WPNZ and Toomp exit Puzzles' world and back into the castle, WPNZ furiously pins Puzzles down, demanding to know why he'd use and betray him and loudly asking if he planned on doing the same to the crew, shocking them, and completely devastating Meggy who now knows Puzzles had been lying to her all this time. Before WPNZ can say more, Puzzles neutralises him and Toomp and gets up. He is suddenly confronted by Meggy, teary-eyed and deeply upset with him for escaping prison, plotting behind her back and manipulating her once again after all she did to get him to change and every last shred of his treachery against her friends, as well as [[SMG4: SPLIT|her own instincts to fulfill her promise to Leggy]]. Puzzles tries to persuade Meggy and admits of hoping to "win her affection," but this only makes her more furious with him. He pleads her for one more chance of redemption and promises he will be better for real, but Meggy lividly makes it clear to him that she had already given him the ''<u>only</u>'' chance to change, which he had wasted instantly. After [[SMG4 Movie: WESTERN SPAGHETTI|everything]] [[Mr. Puzzles Clubhouse|he did]] to ruin her life and because he betrayed her and Leggy, there is no hope left for him and concludes that… he is '''never''' going to become better, and she is permanently done with him. Puzzles is left in despair after hearing Meggy's harsh words, fearfully realizing that he went too far and now his fake friend is truly gone forever. He is then suddenly grabbed by WPNZ, somehow been freed from his power, and pinned down on the table as WPNZ, still seeing pure red, is about to finish him off. But before that could happen, the Death Cube, having been revealed to have survived the explosion, bursts in. It lands on the table and inadvertently flinging Puzzles far away from the Showgrounds banishing him for good, and sets its sights on WPNZ and Toomp, the former of which is ready to fight. However, WPNZ sees that Toomp is far too weak to fight any more and flees with him, using smoke bombs to disappear from the Cube, who notices this and gives the crew a 1% off coupon for repairing the damages before leaving after WPNZ and Toomp.
+
+In the aftermath, everyone is at a complete loss for words of the shocking intensity that had just unfolded, Meggy is left sobbing and Leggy is left heartbroken, deeply upset with how everything turned out terrible, because of Mr. Puzzles. She apologizes to SMG4 for not listening to him, admitting how foolish she was for trusting him after entering his subconscious, having of [[SMG4: War Of The Fat Italians 2024|her hopes of him turning good]] all for nothing. SMG4 and Mario comfort her, calmly assuring that they are not mad at her, but at Mr. Puzzles for having foolishly wasted the chance he was offered, along with lying to them and plotting behind their backs all along. Despite being correct, it did nothing to lighten the mood in the slightest, with Meggy feeling saddened and breaking down hard over having broken her promise and shattered her trust with Leggy, while Leggy inside her mind is uncontrollably crying over how her only friend has completely lied to and betrayed her, and their friendship was nothing but a huge joke. Elsewhere, Mr. WPNZ and Toomp are now on the run from the Death Cube, which is chasing them down. WPNZ finds himself a newfound family in Toomp, making sure to protect him at all costs, but he is still furious over Puzzles' betrayal of them, destroying a TV that looked like him, and the two of them are now out for his blood.  
+
+As for Mr. Puzzles, he lands someplace far away, getting knocked out briefly upon landing, and then reboots back online. While coming round, he finds the projectile shell in his pocket that WPNZ gave him. At first, he looks at it with burning fury, because of his entire ordeal with him, but his anger turns to remorse, as he comes to realize that Mr. WPNZ was the only true friend he ever had, and he pushed him away along with everyone else he has ever known [[PUZZLEVISION|thanks to his own fame seeking ambitions]], breaking down after the full extent of the trauma he has caused. 
+
+Witnessing the consequences of his two years of tormenting the crew that led to this very moment and overwhelmed by guilt, Mr. Puzzles, now truly becoming not only both a stigmatized disgrace and public enemy number 1 to the Mushroom Kingdom, but also being the definition of a menace to society and the best of a bad situation, begins to sob, feeling true remorse for the all of the terrible things he has done to everyone for the past 2 years all the way up to now, as betrayal shattered his chances for redemption and his fame seeking ambitions for five star reviews have caused everyone he ever knew to now hate him with a burning fire. With nothing left and getting up with determination to make things right, he resolves to finally abandon his life long pursuit of fame and creative vision for good, and instead find a way to reconcile with WPNZ and Toomp for the treachery, while now knowing that Meggy and her friends ultimately despise him and his guts with a burning fire and will never want anything to do with him ever again, determined to “fix this.”
+
+==Characters==
+===Main Characters===
+*[[Mr. Puzzles]] 
+*[[Mr. WPNZ]] 
+*[[Toomp]] 
+*[[Meggy Spletzer]] (Normal and Lawyer - final appearance)
+*[[Hal Monitor]]
+*[[The Death Cube]]
+
+===Supporting Characters===
+*[[Mario]]
+*[[SMG4]]
+*[[Fishy Boopkins]] {{Note|Non-speaking role}}
+*[[SMG3]]
+*[[Bob Bobowski]]
+
+===Minor Characters===
+*[[The Police]] {{Note|GMod (final appearance) and Mario Recolor}}
+
+===Cameos===
+*[[Dr. Robotnik Head|Robotnik Head]]
+*[[Po]]
+*[[Scout]]
+*[[Beeg SMG4]] {{note|Giant statue}}
+*[[Red J. Bird]] {{note|Giant statue}}
+*[[Gromit Mug]] {{note|Giant statue}}
+*[[Ralsei]] {{note|Giant statue}}
+*[[Peter Griffin]] {{Note|Cube only}}
+*[[Cubert and Cubelet|Cubert]]
+*[[Karen Katphish]] {{Note|flashback}}
+*[[Katie Katphish]] {{Flashback}}
+*[[Cory Katphish]] {{Flashback}}
+*[[Zack Katphish]] {{Flashback}}
+*[[Jax]] {{Note|impersonated by Mr. Puzzles for a split second}}
+*[[Henry Stickmin]] {{Note|impersonated by Mr. Puzzles}}
+
+===Mentioned===
+*[[Jesus Christ|Jesus]]
+
+==Voices Used==
+*[[Brendan Blaber]] as Mr. Puzzles
+*[[Gianni Matragrano]] as Mr. WPNZ
+*[[Elsie Lovelock]] as Meggy Spletzer
+*[[Luke Lerdwichagul]] as SMG4
+*[[James Bailey]] as SMG3
+*Phil Mendoza as The Death Cube
+
+===Text to Speech===
+*[[Speakonia]] (Adult Male #2) as Hal Monitor
+*[[WillFromAfar]] as Bob
+
+==Episode callbacks/references==
+{| class="fandom-table"
+|Video
+!Video 
+!Continuity
+!Notes
+|-
+|[[SMG4: SPLIT]]
+|June 28, 2025
+|Much of the film's crux comes from Meggy's promise to Leggy to free Mr. Puzzles by defending him in court. 
+|Meggy learns about Mr. Puzzles' impending death sentence at the end of the episode, which isn't shown until later.
+|-
+|[[SMG4: PrisonVision]]
+|July 5, 2025
+|Mr. Puzzles meets fellow inmate Toomp, who helps him contact Mr. WPNZ.
+|It's shown what eventually happened after the events of ''Silence of the Cats'', how Mr. Puzzles was able to contact Mr. WPNZ.
+|-
+|[[SMG4: A VERY Unlikely Friendship]]
+|July 12, 2025
+|Mr. Puzzles and Toomp work together to help rebuild Mr. WPNZ, who forms a close bond with Toomp.
+|The Death Cube is mentioned for the first time by name, which was to execute Mr. Puzzles.
+|-
+|[[SMG4: The Final Step]]
+|July 19, 2025
+|Mr. WPNZ and Toomp gather all the things needed to help Mr. Puzzles with his breakout, while the Glitchy Gang learn about Meggy's promise to defend Mr. Puzzles in court.
+|Meggy and the gang meet Mr. WPNZ in person for the first time, who suspect that he's working with Mr. Puzzles.
+|}
+
+==Music Used==
+{{Music Needed}}
+*14:24 - [https://www.youtube.com/watch?v=fbW2_zmM3N0 Skyscraper Scamper (Day); Sonic Unleashed]
+*16:02 - [https://www.youtube.com/watch?v=0Y_HZlJNouM Mephiles' Whisper; Sonic The Hedgehog 2006]
+*16:41 - [https://www.youtube.com/watch?v=3egI8zH-dE8 Cutscene 3; Sonic Generations (Nintendo 3DS)]
+*17:44 - [https://www.youtube.com/watch?v=z9A0gbte118 Score: Reminiscence; Sonic X Shadow Generations: Dark Beginnings]
+*18:24 - [https://www.youtube.com/watch?v=Ezv4kMOWXGs Last Battle; The Legend of Zelda: Ocarina of Time]
+*18:49 - [https://www.youtube.com/watch?v=quYjN57Tycg Battle! Gym Leader; Pokémon Sword and Shield]
+*27:41 - [https://www.youtube.com/watch?v=0nPfjHuKtw8 Telling The Truth 2001; Ace Attorney]
+*28:27 - [https://www.youtube.com/watch?v=YmYPxdQpwpQ Suspense; Ace Attorney]
+*28:49 - [https://youtu.be/YQRStKI4ANg Star Wolf; Star Fox Zero]
+*29:24 - [https://www.youtube.com/watch?v=9zBawgVbOaA Bowser's Galaxy Generator; Super Mario Galaxy 2]
+*30:55 - [https://www.youtube.com/watch?v=ZYAPgPH9hsI It Has To Be This Way; Metal Gear Rising: Revengeance]
+*32:36 - [https://www.youtube.com/watch?v=DXY9XCfBsvQ New World Order; Splatoon 3]
+*35:16 - [https://www.youtube.com/watch?v=XQHXabHGF5U Ice Dungeon; FNAF World (Leon Riskin)]
+*38:32 - [https://www.youtube.com/watch?v=MGzhKV8SVIk <nowiki>The Last Scene; Sonic Adventure 2 [OST]</nowiki>]
+*40:40 - [https://www.youtube.com/watch?v=UzWCNeF7fzU Roxas; Kingdom Hearts HD 2.5 ReMIX]
+*41:43 - [https://youtu.be/Z01Tsgwe2dQ?si=akEWi_n5vrDHyCaI THE WORLD REVOLVING; Deltarune] 
+*41:45 - [https://youtu.be/V1pt3H1lcGU?si=nY4g95JUvcJcSJjw Athletic BGM (Super Mario World 2: Yoshi’s Island) - Mario Kart World]
+
+==Songs==
+*''Jailbreak Jive''
+
+==Maps used==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2943766952 RP Riverden Deathrow] {{Note|Heavily modified}}
+
+==Post Continuity==
+*[[SMG4: Mr. Puzzles Teaches Cinema]]: This episode shows what Mr. Puzzles has been up to after the events of this movie.
+*[[SMG4: Weaponz Of Mass Destruction]]:  This episode shows what Mr. WPNZ & Toomp have been up to after the events of this movie.
+*[[SMG4 Movie: PUZZLEVISION]]: The TV Dimension makes a return in this movie.
+
+==Trivia==
+*The video's title alludes to the iconic hard rock band, Guns N' Roses.
+*This movie breaks ''Silence Of The Cats''<nowiki>'</nowiki> record as the episode with the most editors (11), and equals ''PUZZLEVISION''<nowiki>'</nowiki>s writers record (5).
+*This is the first movie that:
+**Does not have a trailer.
+**Does not have any member of [[SMG4's Gang]] in the thumbnail.
+**Maintains its cinematic bars throughout, not changing aspect ratio, as well as being the first episode overall to do so.
+*This movie's release sets a record for the shortest interval between two movies with just fifteen weeks separating them.
+*This is the second movie:
+**To be released in the summer, after 2023's ''[[SMG4 Movie: WESTERN SPAGHETTI|WESTERN SPAGHETTI]]''.
+**Without an official poster, after ''[[SMG4 Movie: Silence Of The Cats|Silence Of The Cats]]''.
+*This marks the second occasion where two films are released in the same year, following [[SMG4 Movie: IT'S GOTTA BE PERFECT|20]][[SMG4 Movie: WESTERN SPAGHETTI|23]].
+*This marks the fourth film that does not feature Mario in the thumbnail, following ''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]]'', ''[[SMG4 Movie: IT'S GOTTA BE PERFECT|IT'S GOTTA BE PERFECT]]'' and ''Silence Of The Cats''.
+*It is unknown why The Death Cube didn’t target SMG3 or Bob when he saw them, but it’s possible that he was too distracted with Mr. WPNZ and Toomp or likely only targets active/evil criminals; not reformed ones.
+*This is the first time Boopkins meets Mr. WPNZ and Toomp
+*Mr. Puzzles' "play" at the beginning of the movie is not only an allegory of his current state, it also foreshadows his eventual betrayal of Mr. WPNZ and Toomp, in an effort to win back Meggy.
+*This movie marks the final appearance of the GMOD Police, as later episodes would only uses their Mario Recolors instead.
+*This also marks the final appearance of Meggy in her lawyer uniform.
+*This movie released on the first anniversary of Marvel Studios’ Deadpool & Wolverine.
+
+==References==
+'''''{{W|Megamind}}:''''' The end confrontation is similar to Roxanne rejecting Megamind after learning the truth about him.
+
+==Navigation==
+{{PUZZLEVISION}}
+{{The Karen Arc}}{{SMG4 Channel Nav}}
+[[Category:Movies]]
+[[Category:Season 15]]
+[[Category:Bloopers made in 2025]]
+[[Category:SMG4 Episodes]]
+[[Category:Record-holding episodes]]
+[[Category:Bloopers which exceed more than 1 million views]]
+[[Category:Arc Finale]]
+[[Category:SMG4 Channel Videos]]
