@@ -1,0 +1,24 @@
+{{Character Tab 2|background=-webkit-linear-gradient(360deg, #1f56bd, #f79cf4, #f79cf4, #f79cf4, #bd5dbf)|appearances=yes|History=yes|costumes=yes|relationships=yes}}This is a costume sub-page for '''[[Saiko Bichitaru]].'''
+{{Stub}}
+
+==Costumes==
+{| class="article-table"
+!Images
+!Bloopers
+!Description
+|-
+|[[File:Saiko in the Mario hustle.png|263x263px]]
+|[[SMG4: The Mario Hustle]]
+|Saiko wears a salesman costume
+|-
+|[[File:Saiko in Mario cafe.png|263x263px]]
+|[[SMG4: The Mario Café]]
+|Saiko wears an employee costume
+|-
+|[[File:Wild Child Saiko.png|263x263px]]
+|[[SMG4: Mad Mario]]
+|Saiko in her apocalyptic gear
+|}
+[[Category:A to Z]]
+[[Category:Character Costumes]]
+[[Category:Costumes]]
