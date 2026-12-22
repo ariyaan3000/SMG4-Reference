@@ -1,0 +1,234 @@
+{{Movie}}
+{{Episode Tab}}
+<div style="float:right; max-width:280px; overflow:auto"><tabber>
+|-|Movie=
+{{Movie Infobox
+|image1 = Just and time for dinner..png
+|image2 = SMG4 Movie- Silence Of The Cats
+|directed_by = [[Luke Lerdwichagul]]
+|starring = [[Elsie Lovelock]]<br>[[Gianni Matragrano]]
+|running_time = 41:36
+|country = {{AUS}} Australia
+|written_by = [[Aaron Rogers]] <small>(lead)</small><br>[[MediExcalibur2012|Paul Stylianou]]<br>[[Max Sturz]]
+|edited_by = [[Aaron Rogers]] <small>(lead)</small><br>[[James Bailey]]<br>Paul Stylianou<br>[[Electricstar]]<br>TheInvertedShadow<br />[[Anaidon]]<br>Braden - BS6<br>ThatMadMoose<br>[[Clubbins]]<br>[[ShockHat734]]
+|produced_by = [[Kevin Lerdwichagul]]<br>[[Cube]]<br>Phil Mendoza <small>(co-ordinator)</SMALL>
+|designs_by = Nelnal <small>(Mr. WPNZ Concept Art)</small><br>[[Guillaume Coquel-Danchin]] <small>(3D Artist)</small><br>Evan Huang <small>(Technical Artist)</small>
+|production_company = [[Glitch Productions]]
+|release_date = April 12, 2025
+|title1 = [[File:Sotc_transparent_logo.png|center|250px]]}}
+|-|Episode={{Blooper Infobox
+|season = 15
+|number = 12
+|overall = 928
+|title1 = [[File:Sotc_transparent_logo.png|center|250px]]
+|image = SMG4 Movie- Silence Of The Cats
+|series = [[SMG4 (series)|SMG4]]<br>[[The Karen Arc]] {{Note|Mini-Arc Finale}}<br>[[PUZZLEVISION]]
+|viewers = 3M+
+|thumbnail = [[BenJoJoGV]]
+|guest = 
+|previous = '''Overall:''' [[Silence Of The Cats (TRAILER)|Silence Of The Cats [TRAILER] ]]<br>'''Series:''' ''[[SMG4: Enough is Enough]]''<br>'''Movies:''' ''[[SMG4 Movie: PUZZLEVISION]]''
+|next = '''Series:''' ''[[SMG4: Mario Cleans The House]]''<br>'''Movies:''' ''[[SMG4 Movie: Guns N' Puzzles]]''
+|airdate = April 12, 2025
+|uk/aus airdate = April 13, 2025
+}}
+</div></tabber>
+{{Video Page Intro (ver. 2)
+|Series name = SMG4
+|Season number = 15
+|Page name = Silence Of The Cats
+|no1 = twelfth
+|no2 = nine hundred and twenty-eighth
+|no3 = seven hundred and fifth
+|upload date = April 12, 2025
+|new info = It is a 2025 Australian machinima action-thriller film directed by [[Luke Lerdwichagul]], the seventh film of the ''SMG4'' series, and the finale of a 4-episode story dubbed as "[[The Karen Arc]]", as well as the seventh chapter of the [[PUZZLEVISION|Puzzlevision Saga]] and its storyline.{{Doublebr}}The movie follows [[Karen Katphish]] trying to get her kids back from [[Mr. WPNZ]]. This episode marks also the full physical debut of Mr. WPNZ
+}}
+{{Episode Background|logo=Silence Of The Cats.png}}
+== Synopsis ==
+[[Karen Katphish|Karen]] always tries to protect her [[Zack Katphish|ki]][[Katie Katphish|d]][[Cory Katphish|s]], but this time she fails as a [[Mr. WPNZ|dangerous man]] from her past has returned...🔪
+
+== Summary ==
+With mysterious assassin Mr. WPNZ tricking Mario into bringing Karen's kids to him, despite her and SMG4's best attempts to find and foil him, and after the Meme Guardian is brutally knocked out,  the former assassin-turned-mother is forced to rush home and confront the man who changed her life for the worse before her kids fall in danger. 
+
+At first, the bad blood between Karen and Mr. WPNZ boils as they argue who is responsible for their now-sour relationship, but it seems that Mr. WPNZ genuinely wants to get back in the Katphish family's good graces, and although Karen tries to her darndest to push him back out again, she reluctantly gives him one last chance to bond with her kids and fully redeem himself. But the further they bond, the more Karen feels alienated from her own kids, particularly when they unlock a new power they never thought they had and wish to join their father on one of his missions, and WPNZ certainly can grant them that wish. What begins as risky unease quicky spirals down into full-blown terror, as paranoia spreads and the family reunion descends into total madness.
+
+Are the kids really prepared for action and danger with their new powers? What is WPNZ truly hiding behind his remorseful facade? And can Karen prove she has what it takes to be a proper mother to her kids?
+
+== Plot ==
+Karen runs through the city at night, chasing down the robot arm of Mr. WPNZ, who has kidnapped her children. Along the way, she dodges cars and nearly gets hit by a truck, but continues running, eventually reaching her home after her. When she busts inside, she sees the robot hand attaching back to WPNZ, who greets Karen as she arrives. Karen finds her kids sitting with WPNZ at the table, eating his homemade pizza. WPNZ tries to make light of the situation, asking Karen to join them, but she is having none of it, wrecking the frozen pizza and angrily grounds her kids for their safety, despite their protests, as they remark that WPNZ was right about her being a "buzzkill". Karen then confronts WPNZ, demanding to know why he is here. They fight, with WPNZ easily blocking her attacks while casually talking about their past as assassins, going as far as to call Karen "Katana," her old assassin name, as they argue over their past and her desire for a peaceful life. Just as the fight escalates, the kids overhear the fight and peek through, asking their mother and WPNZ why they're fighting. So, WPNZ reveals a shocking secret:-- he is their ''father''. The kids are stunned, and WPNZ begins to explain his and Karen's past as business partners in assassination, though Karen tries to alter the story, by claiming they were "caretakers" instead. WPNZ recounts a dangerous mission where they were cornered, forcing them to rely on each other, eventually leading them to become partners in not just business, but love. The conversation quickly turns into an angry argument over who left the family, then things REALLY went sour after Karen got pregnant, and he wasn't even there to see his newborn kittens. While, WPNZ expresses a desire for their kids to learn how to be like him, by showing off his own abilities by slicing and cooking the pizza with his own weapons, Karen angrily refuses to let him endanger their kids. WPNZ is infuriated, but he just leaves without a fight in disappointment.
+
+The next day, while Karen is out shopping with her kids, she goes to a store selling security systems, where she see's Swag's new home security systems. However, Mr. WPNZ arrives and easily destroys it, saying that if the kids learn how to defend themselves, home security systems are pointless, but Karen rejects him. At a shooting gallery, the kids learn how to shoot targets, with WPNZ coming again to challenge his ex to a friendly match, and while at first she agrees, she quickly realizes what WPNZ is doing, and thus leaves with their kids. Much later at the playground, where Zack, Katie and Cory are riding their bikes, WPNZ arrives again (which irritates Karen, who discreetly pulls her gun on him), voicing his desire to help raise the kids, but Karen again refuses, yet WPNZ makes the point that she can't just keep sheltering their kids. Karen slowly realizes that WPNZ has grown, proven by him calling her by her current name, but she points out that despite his current growth, it doesn't change the past. Realizing the truth, he decides to leave, but stops when their kids invite him to ride along, after he'd helped Zack ride without training wheels. Karen reluctantly agrees on the condition of no weapons. They happily ride together on their bikes, and soon come across an unstable rock pile, which WPNZ encourages his kids to drive up and over. Zack and Cory succeed, but Katie is scared, so WPNZ helps his daughter, and she succeeds, but this soon causes an avalanche, alerting Karen. However, their kids' powers soon activate; Katie get some cannon arms, Zack gets a chainsaw head, and Cory being able to blow up like a bomb; Karen is shocked while WPNZ is excited, and they decide to tag along with him. 
+
+The kids then practice their powers under their dad's guidance, such as Zack's chopping skills, Cory's explosive abilities and Katie's sharpshooting, while Karen stands by, watching blankly. However, when he soon invites them on his "mission", Karen angrily stops them, and this leads to another furious argument between the ex-couple, which has WPNZ calling Karen her Katana, which shocks Karen, realizing that WPNZ hasn't really changed at all. WPNZ calms down, pointing out that they aren't playing pretend, and it is necessary for their kids to become stronger, but Karen doesn't want them to get hurt. Upon realizing that the children have never made their own choices before, he lets them do so, which throws off Karen, and despite her efforts, they choose their father, leaving her behind. Sometime later, on a rainy night at SMG4's Showgrounds, Karen sits despondent in front of the injured Meme Guardian, drowning her sorrows in milk, while SMG4 observes her concernedly. She brushes off his attempt to "lecture" her, asking for more milk. As he pours, Karen opens up about her grievances, admitting her desire to be a good mother and protect her kids from the life she led as an assassin with WPNZ. She regrets leaving them with that past and wonders if she failed her children. SMG4 reassures her, recognizing the sacrifices she's made for her kids. Although Karen still feels like a failure, SMG4 talks about his experiences with Mario and the importance of being there for someone, despite their flaws, which helps Karen find new determination, and so decides to rescue her kids from WPNZ.
+
+At Amazon's headquarters, Mr. WPNZ and his kids sneak up to the roof for their first mission, excited to be part of the action. Their mission is to steal a valuable set of golden Monopoly pieces inside, belonging to their CEO, Monopoly Man. The kids are excited, but WPNZ isn't impressed. He throws them into the building through the sunroof to test their abilities, triggering the alarm. Surrounded by Amazon guards, the kids struggle to fight back. Despite their newfound powers, all three kids end up defenseless and scared, while WPNZ, angry at their failure, watches from the rooftop, fighting back himself, ordering them to fight back despite their weaknesses. Just as things get bad for everyone, Karen arrives to rescue them, smacking a guard throttling Zack into a gas tank, causing it to leak. She shoots the tank, causing an explosion that takes out the guards. After checking on her kids, Karen hugs Zack, who apologizes for following WPNZ, and she also apologizes for pushing them away. WPNZ arrives and claims it's his weekend with the kids, leading to a furious fight between him and Karen. They angrily argue over how to raise their kids—while Karen wants to raise them with love, WPNZ only sees them as weapons, insisting they fight. He then asks their children to choose again, like last time, which throws off Karen again, but luckily she remembers SMG4's advice, and kicks back. She tells her kids to make their own choice, apologizing for earlier, and telling that no matter their choice, she always will be their mother and love them. After thinking it over and due to their father putting them in grave danger, the kids choose Karen and they permanently cut ties with WPNZ, much to her delight and WPNZ's shock. This decision has made WPNZ snap entirely after everything he did to raise them and everything they have been through together, he fully lost his composure, then attacks her with his chainsaw arm, trapping them in a ring of fire with his flamethrowers. He distracts her long enough to chop off her sharp claws, then throw her around, taunting her weakness. As he prepares to finish her off with his wave motion gun, the kids intervene, with Zack hacking off his leg while Katie and Cory help up their mother. After waking up, Karen and the kids decide to defeat WPNZ together. Getting up on his only leg, WPNZ gets more furious and guns down his family, and Katie launches herself as a rocket to dodge his gunfire, with Karen kicking off his chainsaw, Zack chopping off his chainsaw arm, and Cory strikes and blows him up. Getting up one last time on his remaining leg, he finally gets blinded by rage, opening fire with his remaining guns, only for the Katphishes to dodge his onslaught, retaliating with more dakka, successfully overwhelming WPNZ.
+
+In the end, Mr. WPNZ is left defeated, with all his robot parts dismembered, unconscious. When he gets up, he sees Karen approaching him. He tries to have the last laugh, saying that he made them stronger, but Karen just shuts him up by giving him the boot to the face before leaving him for dead, finally declairing a permanent divorce. Much later, everything's back to normal, or as normal as things will be, as the Katphishes are back home, with Karen making pizza for her kids to eat. Zack and Katie get into an intense fight over a slice of pizza, eventually using their powers, and soon Cory is roped in as well, as they wreck the room. Karen gets angry, yelling at her kids to stop fighting, leaving a seismic wave that puts out the fires. They all are shocked and upset, putting away their weapons, feeling ashamed. Karen then gives them a pep talk, telling him that while they have powers, they can't just abuse them to solve their problems, as someone could get hurt. They sadly promise to not use their powers, as they apologize once again for spending time with WPNZ. However, Karen lets her children know that they'll go to a shooting range to practice using their powers, improving themselves, and even teach some of her own techniques. They are excited, and they all sit together to eat their pizza, with hopefully no more crazy adventures. [[File:Wanna Be Friends...?.png|thumb]]Meanwhile, a divorced Mr. WPNZ, dismembered and defeated, lies on the rainy streets, all alone. He hears a voice through a Jumbotron static screen, offering him to be their friend after feeling sympathetic for his divorce, revealing itself as [[Mr. Puzzles|a familiar enemy]] to the SMG4 gang.
+
+== Characters ==
+=== Main characters ===
+* [[Karen Katphish]]
+* [[Mr. WPNZ]] {{Note|Main antagonist, canonically first physical appearance}}
+* [[Zack Katphish]]
+* [[Cory Katphish]]
+* [[Katie Katphish]]
+
+=== Supporting characters ===
+* [[SMG4]]
+* [[Mr. Puzzles]] {{Note|Minor returning antagonist}}
+
+=== Minor characters ===
+* [[Mario]]
+* [[Swagmaster6969696969]]
+* Amazon HQ Workers
+
+=== Cameos ===
+* [[Heavy]]
+* [[Scout]]
+* [[Pyro]]
+* [[Spy]]
+* [[Wheeler]]
+* [[Old Man Walker]]
+* [[Old Man Hobo]]
+* [[Freddy Fazbear]]
+* [[Luigi]]{{Note|On the Portrait}}
+
+===Mentioned===
+* [[Monopoly Man]]
+* SMG4's Grandpa {{Note|Mentioned}}
+
+== Voices Used ==
+* [[Elsie Lovelock]] as Karen Katphish
+* [[Gianni Matragrano]] as Mr. WPNZ
+* [[Brendan Blaber]] as Mr. Puzzles
+* [[Luke Lerdwichagul]] as SMG4
+
+=== Text to Speech ===
+
+* [[Microsoft Sam]] as Swagmaster
+
+== Episode callbacks/references ==
+This film reveals more of Karen's backstory. The first video to ever begin this was [[SMG4: Hobo Mario|Hobo Mario]].
+{| class="fandom-table"
+|+
+!Video 
+!Release Date
+!Continuation of Silence of the Cats
+!Note
+|-
+|[[We Must Kill Mario|''We Must Kill Mario'']]
+|August 17, 2024
+|Karen is revealed to be a secret assassin.
+|Introduces Karen's mysterious employer at Murder Inc.
+|-
+|[[The Fight Of All Time|''The Fight Of All Time'']]
+|February 8, 2025
+|Karen indirectly mentions Mr. WPNZ at the end of the episode.
+|N/A
+|-
+|[[SMG4: Hobo Mario|''Hobo Mario'']]
+|March 16, 2025
+|Mr. WPNZ gives Mario the objective to capture Zack, Katie, & Cory at the end of the episode.
+|Shows how Karen got into the hitman business in the first place.
+|-
+|[[SMG4: You Shouldnt Have Done That|''You Shouldnt Have Done That'']]
+|March 23, 2025
+|Mr. WPNZ begins to bond with Zack, Katie, & Cory in Minecraft while Karen ferociously attempts to search for her childern with SMG4.
+|Mr. WPNZ's debut (in Minecraft form for now)
+|-
+|[[SMG4: Enough is Enough|''Enough is Enough'']]
+|March 30, 2025
+|Karen indirectly reunites with Mr. WPNZ & notices that he has discovered where she lives.
+|Mr. WPNZ's arm is revealed.
+|-
+|[[Silence Of The Cats (TRAILER)|Silence Of The Cats [TRAILER]]] 
+|April 6, 2025
+|Only a preview of the film.
+|Mr. WPNZ's full appearance is revealed.
+|}
+
+== Continuity ==
+* ''[[War Of The Fat Italians 2024]]'': Mr. Puzzles  returns after being in prison for about 6 months.
+
+== Music Used ==
+{{Music Needed}}
+* 2:44 - [https://www.youtube.com/watch?v=kDqTB3fV3sw WAR; Ultrakill]
+* 4:12 - [https://www.youtube.com/watch?v=MG5L-1pI8bI Tenebre Rosso Sangue; Ultrakill]
+* 10:21 - [https://www.youtube.com/watch?v=Ze79ph-duV0 Mr. Resetti; Animal Crossing (GameCube)]
+* 12:12 - [https://www.youtube.com/watch?v=Jmwa2UANbZs Shop; The Legend of Zelda: Ocarina of Time/Majora’s Mask]
+* 12:49 - [https://www.youtube.com/watch?v=UJEAeZmOqjM Guzma Encounter; Pokémon Sun/Moon]
+* 13:25 - [https://www.youtube.com/watch?v=4LfRKEovz2Y Quiet Water; Undertale]
+* 13:35 - [https://www.youtube.com/watch?v=GPL5Hkl11IQ Rude Buster; Deltarune]
+* 14:11 - [https://www.youtube.com/watch?v=52HVSkAgn0g Dapper Cadaver; Team Fortress 2]
+* 17:04 - [https://www.youtube.com/watch?v=ubVsCNVnYxk To The Sprixie Kingdom; Super Mario 3D World]
+* 18:37 - [https://www.youtube.com/watch?v=YxnLk0SNma8 Opening; Kirby Air Ride]
+* 19:30 - ???
+* 20:23 - [https://www.youtube.com/watch?v=wtalpUoqKdk Bouncy Beanstalk Walk; Yoshi's New Island]
+* 21:20 - [https://www.youtube.com/watch?v=MMwM6hLEyeY Lights, Camera, Action! (Studiopolis Zone: Act 1); Sonic Mania]
+* 27:41 - [https://www.youtube.com/watch?v=e7FeHdhqxyM Severnaya 2; GoldenEye 007]
+* 30:09- dawg I don't know
+* 30:44 - [https://youtu.be/LjzQh7effA0 Ikana Valley; The Legend of Zelda: Majora’s Mask]
+* 31:00 - [https://www.youtube.com/watch?v=aYOpjK1ZriI Calamity Ganon Phase 2; The Legend of Zelda: Breath of the Wild]
+* 33:10 - [https://www.youtube.com/watch?v=CL4DgRAumXY Dance With The Devil... vs. Satan! Phase 1; AntonBlast]
+* 33:52 - [https://www.youtube.com/watch?v=4-kI_0bx-Sc Confrontation; Five Nights at Candy's 3 (Emil and Hardy Macko)]
+* 34:56 - [https://www.youtube.com/watch?v=CL4DgRAumXY&t=213s Dance With The Devil... vs. Satan! Final Phase; AntonBlast]
+* 35:28 - [https://www.youtube.com/watch?v=bhBy3gVli5o Dance With The Devil... vs. Satan! Final Beatdown; AntonBlast]
+* 36:56 - [https://www.youtube.com/watch?v=oyAP6PpAzK8 Batuta din Moldova; Rabbids Go Home]
+* 38:02 - [https://www.youtube.com/watch?v=0UkRqMFMZic Home; Undertale]
+
+== Errors ==
+*During the Shooting Gallery, Karen's subtitles refer to her as Katie rather than herself.
+*Once Mario failed at eating his sandwich alongside a Microwave, SMG4 tells him that his grandpa got the Microwave to him, even though 4 doesn't have any family members since he came out of his Guardian Pod. Ever since the Cosmology saga ended the series lore has been fuzzy at best.
+*Cory, Katie and Zach's text colors are inconsistent throughout the movie.
+
+==Maps used==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2925489145 RP_NYCity]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=240753564 freespace_gs] {{Note|Edited}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=2588608702 Hello Neighbor-Act 1-Map--v2-Day]
+
+== Trivia ==
+* This is the first movie:
+** That is largely unrelated to SMG4's Gang; SMG4 and Mario being the only ones to appear at all and respectively in a just single scene or more or less a cameo within it at that.
+** To not feature [[Meggy Spletzer]], [[Tari]], [[Fishy Boopkins]], [[Bob Bobowski]], [[Luigi]] and [[SMG3]] at all.
+*** However, Luigi does appear as in the picture frame in the background
+** Where [[Mario]] appears as a minor character.
+** Where the main villain does not serve a direct threat to the SMG4 cast and does not interact with them either.
+** To not have a movie poster.
+** To not feature N64 models.
+*** This also makes it the fourteenth episode to not feature N64 models after [[SMG4: NINTENDO HAS CLAIMED THIS VIDEO|SMG4: [NINTENDO HAS CLAIMED THIS VIDEO]]], [[SMG4: CEO OF RIZZ]], [[Mario's Mysteries]], [[Once Upon An SMG4]], [[Scooby Mario, Where'd You Go!]], [[Despicable Mr. Puzzles]], [[Mr Puzzles' Lowest Point]], [[Mr. Puzzles Clubhouse]], [[Mario Teaches Parenting]], [[Mario's Bike Trip]], [[SMG4 CHRISTMAS SPECIAL 2024]], [[Mario Gets Lost In A Shopping Mall]], [[The Fight Of All Time]].
+** To not have a livestream before the debut since [[SMG4 Movie: REVELATIONS|REVELATIONS]].
+* This is the second movie:
+** To not feature [[Saiko Bichitaru]] and [[Melony]] at all after [[SMG4 Movie: PUZZLEVISION|the previous one]].
+** To not have [[Meggy Spletzer]] in the thumbnail, the first was 2022's ''[[SMG4 Movie: REVELATIONS|REVELATIONS]]'', as she wasn't entirely in that movie there.
+* This is the third movie:
+** To not feature [[SMG1 and SMG2]] at all, after [[SMG4 Movie: IT'S GOTTA BE PERFECT]] and [[SMG4 Movie: PUZZLEVISION]].
+** To not capitalize its title entirely, after the [[SMG4 Movie: Meggy's Destiny|first]] [[SMG4 Movie: 10 Year Anniversary Special|two]] movies.
+** To be released in April after [[SMG4 Movie: REVELATIONS]] and [[SMG4 Movie: PUZZLEVISION]].
+* Despite the thumbnail, [[SMG4]] isn’t with [[Karen Katphish|Karen]] throughout most of the movie. However, his advice does lead to Karen getting her kids back.
+* This movie has the least amount of characters.
+* Due to his minor role Mario appears unusually late into the movie a little after the 24 minute mark.
+* This movie reveals Karen's original name was Katana.
+
+== References ==
+* '''''{{W|The Silence of the Lambs (film)|The Silence of the Lambs}}''''' -  The title of the movie is based on the 1991 American psychological horror film of Orion Pictures ''The Silence of the Lambs''.
+* '''''[https://en.wikipedia.org/wiki/A_History_of_Violence A History of Violence]''''' & '''''[https://en.wikipedia.org/wiki/Leo_(2023_Indian_film) Leo]''' -'' This movie is also inspired by both the 2005 American action thriller film ''A History of Violence'' and it's 2023 Indian adaption ''Leo'', where the main characters flee their past gangster life for the sake of their family.
+* '''''{{W|Pizza Tower}}''''' - The clip where [[Mr. WPNZ]] is showing his skills by riding a motorcycle intro Rocks, He does the taunts, like the game itself. Later their kids also do the taunts, like their father.
+* '''''{{W|Antonblast}}''''' - During the fight scene between Mr. WPNZ and Karen their kids, the battle themes of [https://summitpedia.miraheze.org/wiki/Satan Satan], the final boss of the game, plays. This could also be a reference to the fact that Mr. WPNZ and Satan share the same voice actor, [[Gianni Matragrano]].
+*'''''{{W|Super Mario Bros Z}}'''''- The part where WPNZ tries to take down bomb Cory with his machine gun is similar to episode 2 of the reboot where Metallix tries to take down Yoshi's eggs in a similar manner.
+* '''''{{W|Chainsaw Man}}''''' - Zack's weapon transformation is similar to Denji's transformation as the Chainsaw Man.
+* '''''[https://en.wikipedia.org/wiki/Red_Dead_Redemption_2 Red Dead Redemption 2]''''' - In the thumbnail, Karen holds a gun, similar to how Arthur Morgan holds a revolver in the game's cover.
+
+== Navigation ==
+{{The Karen Arc}}{{PUZZLEVISION}}
+{{SMG4 Channel Nav}}
+[[Category:Movies]]
+[[Category:SMG4 Episodes]]
+[[Category:Season 15]]
+[[Category:Bloopers made in 2025]]
+[[Category:Episodes focusing on Karen]]
+[[Category:Episodes without Mario as a Main or Supporting character]]
+[[Category:PUZZLEVISION]]
+[[Category:Arc Finale]]
+[[Category:Bloopers which exceed more than 100k views]]
+[[Category:Bloopers which exceed more than 500k views]]
+[[Category:Bloopers which exceed more than 1 million views]]
+[[Category:SMG4 Channel Videos]]
