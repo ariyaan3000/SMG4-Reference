@@ -1,0 +1,36 @@
+{{Character Tab 2|SMG3|appearances = yes|costumes = yes|relationships = yes|background=-webkit-linear-gradient(#5b00ff,#000000)|History=yes|color=black}}
+== Costumes ==
+{| class="article-table"
+!Images
+!Bloopers
+!Description
+|-
+|[[File:SMG3 Gladiator.png|thumb|225x225px]]
+|[[SMG4: Mario Gladiators]]
+|SMG3 wears a Gladiator costume to fit with the theme of having Mario and everyone else try and kill each other for his amusement.
+|-
+|[[file:F37AC317-22DA-4702-8E2F-E744A24B03AA.png|thumb]]
+|[[SMG4: If Mario Was In... Kirby Star Allies]]
+|SMG3 was disguising himself as Darth Vader to steal all the food in Dreamland since he can't afford any food.
+|-
+|[[File:SMG3 Mad Max.png|thumb|191x191px]]
+|[[SMG4: Mad Mario]]
+|SMG3 wears this costume when he, Wario and Waluigi go out to rob everyone's Internet in the Mushroom Kingdom so he would be the only available source of online entertainment.
+|-
+|<div style="float:right; max-width:200px; overflow:auto"><tabber>
+|-|GMOD=
+[[File:Spy SMG3 OFFICIAL Wiki Render.png|thumb]]
+|-|N64=
+[[File:SMG3 Spy N64.jpg|thumb]]
+</tabber></div>
+|[[You're going to help me... (WOTFI 2023 TRAILER)|You're going to help me... [WOTFI 2023 TRAILER]]]<br>[[CHOOSE WOTFI'S FATE! - THE MISSION PREP LIVESTREAM]]<br>[[Mario Plays TF2 (ft. Marty)]]<br>[[SMG4: War Of The Fat Italians 2023]]<br>[[SMG4: The Inspection]]
+[[SMG4: Find Luigi]]
+|Outfit used for the [[SMG4: War Of The Fat Italians 2023|casino heist]].
+|-
+|[[file:Old smg3.jpg|thumb]]
+|[[The Retirement of SMG3]]
+|SMG3 gets turn into an old person by [[Professor E. Gadd|E. Gadd]]'s weapon
+|}
+[[Category:A to Z]]
+[[Category:Character Costumes]]
+[[Category:Costumes]]
