@@ -1,0 +1,50 @@
+{{DISPLAYTITLE:<span style="background:#8a4c34;-webkit-background-clip:text;-webkit-text-fill-color:transparent; font-family: Papyrus">{{PAGENAME}}</span>}}
+{{Character Tab 2|1=Bob|appearances=yes|costumes=yes|History=yes|relationships=yes|background=-webkit-linear-gradient(360deg, brown, #8a4c34, #8a4c34, #8a4c34, #8a4c34, brown)}}This page is the costume page of [[Bob Bobowski|Bob]].
+
+==[[SMG4 (series)|SMG4]]==
+
+
+{| class="article-table"
+!Image
+!Bloopers
+!Description
+|-
+|[[File:Wild Bob.png|center|220x220px]]
+|[[SMG4: Wild, Wild Mario]]
+|'''Bob wears a Indian headdress and holds arrows behind him.''' 
+|-
+|[[File:The real bob.png|thumb|220x220px]]
+|[[SMG4: Mad Mario]]
+|'''Bob was altered into a more muscular body and he worked under [[The Wild Childs]].'''
+|-
+|[[File:BobTheWhite.png|thumb|220x220px]]
+|[[SMG4: Lord Of The Memes]]
+|'''Bob became Bob the White to help fight off against [[Mario Head]]'s Memewraiths.'''
+|-
+|[[File:MetalBob.png|thumb|220x220px]]
+|[[SMG4: Mario Scratches His Ass]]
+|'''Bob used the metal crates he was trapped in to absorb them and become Metal Bob, he crushed Mario to get the ass scratcher.'''
+|-
+|[[File:Bob as Lucks.png|thumb|220x220px]]
+|[[SMG4: If Mario Was In Meta Runner]]
+|'''Bob appeared in Tari's dream dressed similarly as Lucks.'''
+|-
+|[[File:YoungBob.png|thumb|220x220px]]
+|[[SMG4: Mario Babies]]
+|'''Bob told his childhood and how he spent it, he got bullied by a child Wario and Waluigi until he got advice from Small Smoke and sucked at them so he gave him blades to use as his hands instead.'''
+|-
+|[[File:Fishing bob.png|frameless]]
+|[[SMG4: If Mario Went Fishing...]]
+|'''Bob's fishing outfit. The main difference is the hat.'''
+|-
+|[[File:Fish bob.png|frameless]]
+|[[SMG4: If Mario Went Fishing...]]
+|'''Bob after turning into a fish.'''
+|-
+|[[File:ONCE UPON AN SMG4 (235).png|frameless]]
+|[[Once Upon An SMG4]]
+|'''Bob as a king.'''
+|}
+[[Category:Character Costumes]]
+[[Category:Costumes]]
+[[Category:A to Z]]
