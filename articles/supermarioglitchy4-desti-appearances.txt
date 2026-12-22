@@ -1,0 +1,93 @@
+{{Subpages of Controversial Pages}}
+{{Character Tab 2|Desti|appearances = yes|History = yes|background=-webkit-linear-gradient(360deg, navy, purple, magenta, purple, navy)}}
+This is the appearances sub-page for [[Desti]].
+
+{{How Many Appearances
+|logo = DestiGlitchLogo.png
+|apps = 17
+|no1 = 370
+|debut = [[SMG4: If Mario Was In... Splatoon 2|If Mario Was In... Splatoon 2]]
+|debutdate = June 16, 2018
+|thumbdebut = SMG4 If Mario Was In... Splatoon 2
+}}
+== ''[[SMG4 (series)|SMG4]]'' ==
+=== [[Season 8|2018]] ===
+#''[[SMG4: If Mario Was In... Splatoon 2]]'' {{debut}}
+
+=== [[Season 9|2019]] ===
+#''[[SMG4: Meggy's Bootcamp]]''
+#''[[SMG4: The Mario Showdown]]''
+#''[[SMG4: The Splatfest Incident]]''
+#''[[SMG4: The Inkling Disappearances]]''
+#''[[SMG4: Mario And The Experiment]]''
+#''[[SMG4: World War Mario]]'' {{Note|death}}
+#''[[SMG4: Final Hours]]'' {{Note|corpse/flashback}}
+#''[[SMG4: There's Something Up With Meggy...]]'' {{Note|mentioned, flashback}}
+
+=== [[Season 10|2020]] ===
+#''[[SMG4 Movie: Meggy's Destiny]]'' {{Note|Ghost, flashback}}
+#''[[SMG4 2020 COLLAB SPECIAL]]''
+
+=== [[Season 11|2021]] ===
+#''[[SMG4: WHAT IF...?]]'' {{note|Alternate Timeline}}
+
+=== [[Season 13|2023]] ===
+#''[[SMG4: Grand Theft Mario]]'' {{Note|Flashback}}
+#''[[SMG4 Movie: WESTERN SPAGHETTI]]'' {{Note|Minor, simulated}}
+
+=== [[Season 15|2025]] ===
+#''[[SMG4: War Of The Fat Italians 2025]]'' {{Note|Flashback and reference}}
+#''[[SMG4: One Last Splatfest]]'' {{Flashback}}
+#''[[SMG4: THE END]]'' {{note|End picture, final physical appearance}}
+
+=== Non-physical appearances ===
+*''[[SMG4: Mario Does The Chores]] (2019)'' {{Mentioned}}
+*''[[SMG4: The Grand Festival]] (2019)'' {{Note|alluded to}}
+*''[[SMG4: Mario's Magical TV]] (2020)'' {{Note|represented poorly}}
+*''[[SMG4: Meggy Moves In]] (2020)'' {{note|photo}}
+*''[[S̶M̶G̶4̶: I Can't Believe It's Not SMG4!]] (2020)'' {{note|alluded to}}
+*''[[SMG4: SMG4 🅴🆇🅿🅰🅽🅳🆂 His Brain]] (2020)'' {{note|on game cover}}
+*''[[SMG4: The Resurrection]] (2021)'' {{Note|alluded to}}
+*''[[SMG4: The Pursuit of Happiness]] (2021)'' {{note|on movie poster, represented by [[SpongeBob SquarePants]]}}
+*''[[SMG4 Movie: 10 Year Anniversary Special]] (2021)'' {{note|photo}}
+*''[[SMG4: War Of The Fat Italians 2021]]'' {{Mentioned}}
+*''[[SMG4: If Mario Was In... Nickelodeon]] (2021)'' {{Note|Mentioned, on the wiki}}
+*''[[SMG4: War Of The Fat Italians 2022]]'' {{Note|Photo}}
+*''[[SMG4 and SMG3 Rank SMG4 Characters]] (2024)'' {{Note|Picture on tier list}}
+*''[[SMG4 & SMG3 Look Back On Their Adventures]] (2025)'' {{Note|in-video thumbnail}}
+
+==Other==
+*[[Meggy's Destiny - ANNOUNCEMENT TRAILER]] {{Note|memory}}
+
+== Thumbnail Appearances ==
+Desti appeared on 3 thumbnails of [[SMG4 (series)|main series]] episodes, all of them posthumously:
+<center>
+{|class="article-table"
+|+
+!'''Episode'''
+!'''Release Date'''
+!<center>'''Thumbnail'''</center>
+|-
+! colspan="3" |
+===[[Season 10|2020]]===
+|-
+|''[[SMG4 Movie: Meggy's Destiny|Meggy's Destiny]]''
+|February 29
+|<center>[[File:SMG4 Movie Meggy's Destiny|140px]]</center>
+|-
+! colspan="3" |
+===[[Season 11|2021]]===
+|-
+|''[[SMG4: WHAT IF...?|WHAT IF...?]]''
+|July 24
+|<center>[[File:SMG4- WHAT IF...?|140px]]</center>
+|-
+! colspan="3" |
+===[[Season 14|2024]]===
+|-
+|''[[SMG4 and SMG3 Rank SMG4 Characters]]''
+|March 2
+|<center>[[File:SMG4 and SMG3 Rank SMG4 Characters|140px]]</center>
+|}</center>
+[[Category:Character Appearances]]
+[[Category:A to Z]]
