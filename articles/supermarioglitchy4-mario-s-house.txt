@@ -1,0 +1,56 @@
+{{Not to be confused with|[[SMG4's house]]}}
+{{Location Tab|appearances=yes|background=red}}
+{{Quote
+|text = '''Mario:''' This is gonna be Mario's room!<br>
+''(Mario place several Mario-related objects on the floor with his kart until he gets stopped by Meggy.)''<br>
+'''Meggy:''' Mario, first off, you have a house already.
+|saidby = [[Mario]] and [[Meggy Spletzer|Meggy]]
+|reference = [[SMG4: THE NEW CASTLE!!]]}}
+{{Location Infobox
+|title = Mario's House<br>[[File:MarioLogo.svg|link=wikipedia:Mario (franchise)|This location originates from the Mario franchise|25px]]
+|image = Mario's house in Mario Commits Tax Fraud.jpeg
+|caption = Mario's House
+|type = House
+|owner = [[Mario]] and [[Luigi]]
+|address = Somewhere in the [[Mushroom Kingdom]]
+|first = [[SM64, MK64, PM64 Bloopers: Quest for a Console]]
+|latest=[[Cooking With Bowser: The Last Roast ft. Luigi]]
+}}
+'''Mario's House''' is the house in which [[Mario]] and [[Luigi]] inhabit, despite them spending most of their time in [[Peach Toadstool|Princess Peach]]'s [[Peach's Castle|castle]], and then in [[The SMG4 Castle]]. 
+
+The location had a major role in [[Super Mario 64 Bloopers: Hotel Mario]], where [[Bowser]], [[Lakitu]], Luigi, Mario, Princess Peach, [[SMG4]], and [[Toad]] stayed in after Mario set the castle on fire upon attempting to cook [[Spaghetti]].
+
+[[SMG4: Detective Mario & Pikachu|Mario once hid his stolen piece of Bowser's statue here]]. However, he later got caught out by [[Detective Pikachu]].
+
+Before his death in [[SMG4: Stupid Mario Arcade]], [[Greg The Alien]] resided in the house after meeting Mario in [[SMG4: Mario Raids Area 51]].
+
+In [[Mario Reacts To Nintendo Memes 8]], it is revealed that Mario has pet Nintendog. But it may be non-canon since [[Mario Does Things]] series are non-canons.
+
+In [[SMG4: My Roommate Mario]] SMG4 comes to stay temporarily after the events of [[SMG4 Movie: IT'S GOTTA BE PERFECT|It’s Gotta Be Perfect]] and the destruction of Peach’s Castle. Then, he moved out later that day and is currently staying in [[SMG4's RV|Luigi’s RV]] while the new castle is under construction.
+
+==Trivia==
+{{Section Stub}}
+*His house is based off the house in the game, ''[[Paper Mario]]''.
+*There is a [[Notch|homeless person]] in the basement sometimes. In recent years however, he hasn't been seen at all, indicating that he eventually moved out off-screen.
+*In [[SMG4: Mario The Scam Artist]], it is shown for the first time that Mario's house has a TV.
+**It was seen again in [[SMG4: Mario and the Waluigi Apocalypse]], [[SMG4: A Day In The Life Of Everyone]], [[SMG4: Mario's Magical TV]] and [[SMG4: Mario Gets【﻿Ｗｏｋｅ】]].
+*Starting with [[SMG4: Mario Saves Anime]], Mario’s House is now created in [[Garry's Mod]] by [[Weegeepie]].
+*[[Parakarry]] from ''[[Paper Mario]]'' visits the house on various occasions to deliver mail. In recent years however, his appearances have been greatly decreased with his last appearance being in the 2020 SMG4 episode Mario's Magical TV.
+*Following the [[Destruction of Peach's Castle|destruction]] of [[Peach's Castle]], it became the current most recurring Nintendo-related location the [[SMG4 (series)|series]].
+
+== GMOD map ==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1641762847 <s>Paper Mario - Mario Bros. House (Map)</s>] <sup>[https://drive.google.com/file/d/1CveORpsTfbVP_tdV0Ki7sD0MrqqL8ayy/view?usp=sharing <nowiki>[download]</nowiki>]</sup>
+{{Location Navigation}}
+
+[[Category:A to Z]]
+[[Category:Locations]]
+[[Category:Article stubs]]
+[[Category:Needs cleanup]]
+[[Category:Living locations]]
+[[Category:Houses]]
+[[Category:Recurring places]]
+[[Category:Residences]]
+[[Category:Mushroom Kingdom]]
+[[Category:Areas]]
+[[Category:Mario's stuff]]
