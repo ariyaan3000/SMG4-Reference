@@ -1,0 +1,69 @@
+{{Location Infobox
+|image = <gallery>
+1A8DE695-9496-4407-9047-8D0082338C1F.png|Current
+Bob&Breakfast.png|Previous
+MeggysHouse.png|Debut
+</gallery>
+|type = House<br>Hotel (formerly)
+|owner = [[Meggy Spletzer]]<br>[[Mario]] and [[Bob Bobowski]] <small>(formerly, [[SMG4: Mario's Bed and Breakfast]] to [[SMG4: She's Back!]])</small>
+|address = [[Belmont]], [[Mushroom Kingdom]]
+|first = [[SMG4: Meggy Moves In]]
+|latest=[[SMG4: A VERY Unlikely Friendship]]
+|opening=Bought April 18 2020|fate=Separated From [[Hotel Bob]]}}
+'''[[Meggy Spletzer]]'s House''' is located in [[Belmont]], [[Mushroom City]]. It is a recurring location during [[Season 10]] of SMG4. It made its debut appearance in [[SMG4: Meggy Moves In]].
+
+During Meggy's temporary departure from the series, [[Mario]] and [[Bob Bobowski]] transformed it into a hotel named '''Bob & Breakfast,''' and later '''Bob & Breakfast 2''' in order to pay off the loans that Bob took in her name. From [[SMG4: Mario Babies]] onwards, it continues to stay this way even after Meggy returned from [[Port Aurora]] in [[SMG4: She's Back!]].
+
+During [[SMG4: The Pawn Business]], it was revealed that Bob had gambled away the deed for the hotel. Because of this, Bob and Meggy were forced to open a pawn shop together in order to pay off the debt. Following their success, Meggy decided to move her house right next to the hotel, so she wouldn't have to rely on Bob keeping the [[Hotel Bob|hotel]] up and running for her living space.
+==Description==
+The house looks like a tan standard suburban house, with a spacious one-room living interior, as well as a basement, and an upstairs sector.
+
+As Bob & Breakfast 2, it now has a multi-story hotel installed on top of the house (which is still intact), featuring a foyer, multiple bedrooms, a convention stage, a dedicated gaming room, a spa (with a one-way window added per [[Luigi]]'s request), and a bar.
+
+Once Bob and Meggy made enough money through their pawn shop business, Meggy moved her original house next to the hotel so she wouldn't have to rely on Bob for her living space.
+
+==Appearances==
+*[[SMG4: Meggy Moves In]]
+*[[SMG4: 🌽🌽🌽🌽𝓒𝓸𝓻𝓷🌽🌽🌽🌽]]
+*[[SMG4: Meggy's Part-Time Job]]
+*[[SMG4: The Resurrection]]
+*[[SMG4: Mario VS Youtubers]]
+*[[SMG4: The Pursuit of Happiness]]
+*[[SMG4: Mario's Bed and Breakfast]]
+*[[SMG4: Mario Babies]]
+*[[SMG4: She's Back!]]
+*[[Mario Plays: Deltarune]]
+*[[SMG4: Mario Does Literally Anything For Views]]
+*[[SMG4: THE 5,000,000 SUB SPECIAL]]
+*[[SMG4 Christmas Special 2021]]
+*[[SMG4: The Mario Documentary]]
+*[[SMG4: The Pawn Business]]
+*[[SMG4: A Happy Little Road Trip]]
+*[[SMG4: Mario's Tunnel Of Doom]]
+*[[SMG4: Grand Theft Mario]]
+*[[SMG4: We Interrupt This Broadcast]]
+*[[Mario Does Pranks 2]]
+*[[Mr. Puzzles Clubhouse]]
+*[[SMG4: SPLIT]]
+*[[SMG4: A VERY Unlikely Friendship]]
+
+== Gallery ==
+<gallery>
+File:16E6E5CA-B9F3-410E-8743-14B478AF5606.png|[[Meggy Spletzer|Meggy]] finally arriving at home.
+File:83F385D5-276C-49CD-A465-E00041E3FE92.png|[[Luigi]] helping with the unpacking.
+File:EEE49BCD-539B-4434-8A64-D12C2962AB2B.png|The house covered in paint splats.
+File:16EABB44-D65B-4474-8283-F7294A492007.png|[[Mario]] in the kitchen with Meggy, albeit he got Among Us'ed.
+File:BF7C9508-4319-4765-8125-AC2283C33098.png|[[SMG1 and SMG2]] rallying outside of the house.
+File:8FF9F102-EAE2-4420-A0E3-C550EAA3F0CE.png|The Bob & Breakfast logo on the front door.
+File:E2D347CD-F7D9-4C89-9FBD-EE521CFDC076.png|Mario and [[Bob Bobowski|Bob]] in the ad for Bob & Breakfast 2.
+File:9C2DE59D-D85A-417C-8BA6-62B8764E2103.png|Bob and Mario welcoming Meggy back to her house, which has now become a profitable B&B.
+File:1A8DE695-9496-4407-9047-8D0082338C1F.png
+</gallery>
+==GMOD contents==
+* {{GMOD|513210372|rp_downtown_reloaded}}
+* {{GMOD|3486818967|Meggy's House Content Pack}}
+{{Location Navigation}}
+[[Category:Locations]]
+[[Category:A to Z]]
+[[Category:Season 10 Debuts]]
+[[Category:Houses]]
