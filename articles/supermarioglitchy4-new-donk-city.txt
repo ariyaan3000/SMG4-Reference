@@ -1,0 +1,40 @@
+{{Stub}}
+{{Location Infobox
+|title = New Donk City
+|type = City
+|image = File:NewDonkCity.png
+|address = Metro Kingdom
+|first = [[SMG4: The Mario Concert]] (mentioned)<br>[[SMG4: If Mario Was In... Anime]]
+|latest = [[Mario Reacts To Nintendo Memes 7 ft. Luigi]]
+|ruler=[[Pauline]] (mayor)
+|opening=Before the events of the first episode
+}}
+'''New Donk City''' is a city that located in Metro Kingdom and one of main settings of ''Super Mario Odyssey''.
+
+It appears in [[SMG4 (series)|SMG4 series]] as a city in the Metro Kingdom as a part of [[Mushroom Kingdom]], implied to be north of [[Mushroom City]]. From its appearance, it is the second-largest city in the kingdom. It is also where Melony' apartment (previously Axol's) is located.
+==Notable residents==
+*[[Melony]]
+*[[Axol]] {{note|deceased}}
+*[[Pauline]] {{note|mayor}}
+
+== Appearances ==
+
+*[[SMG4: If Mario Was In... Anime]]
+*[[SMG4: If Mario Was In... Nickelodeon]]
+*[[SMG4: Absolute Betrayal]]
+*[[SMG4: Welcome To Mario Mart™]]
+*[[Mario Reacts To Nintendo Memes 7 ft. Luigi]]
+
+==GMOD map==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=1494892603 gm_newdonkcity_smc (Super Mario Odyssey)]
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=875594189 Rp_Downtown_2017]
+
+== Trivia ==
+* According to [[SMG4: Welcome To Mario Mart™|Welcome To Mario Mart™]], prostitution is legal in New Donk City, shown as a strip club was open in the night when Fishy Boopkins went in there after he mistakenly thought that he could find a microwave oven in there.
+{{Location Navigation}}
+[[Category:Cities]]
+[[Category:Areas]]
+[[Category:A to Z]]
+[[Category:Towns]]
+[[Category:Places]]
