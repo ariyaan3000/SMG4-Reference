@@ -1,0 +1,79 @@
+{{Urgent Cleanup|Plot section incomplete, it's been 9 months !}}{{Episode Tab}}{{Not to be confused with|[[WOODY'S DEATHRUN]]}}{{Blooper Infobox
+|season = 15
+|number = 6
+|overall = 921
+|image = MARIO’S DEATHRUN
+|airdate = February 22, 2025
+|uk/aus airdate = February 23, 2025
+|series = [[SMG4 (series)|SMG4]]<br>[[SMG4 and SMG3]]
+|viewers = 1M+
+|guest = [[Aaron Rogers]] <small>(Mario's gameplay)</small><br> [[James Bailey]] <small>(SMG3’s gameplay)</small>
+|idea = Aaron Rogers
+|editor = Aaron Rogers <small>(lead)</small><br>[[MediExcalibur2012|Paul Stylianou]]<br>[https://x.com/TIShadow6 TheInvertedShadow]<br>[[Electricstar]]
+|producer = [[Cube]]<br>Phil Mendoza <small>(co-ordinator)</small>
+|thumbnail = [[BenJoJoGV]]
+|artist = [https://x.com/doritofu Evan Huang] <small>(technical artist)</small>
+|previous = '''Series:''' ''[[SMG4: Find Luigi]]''<br>'''SMG4 and SMG3:''' ''[[SMG4 and SMG3 come up with an episode]]''
+|next = '''Series:''' ''[[SMG4: IT'S A ME.........]]''<br>'''SMG4 and SMG3:''' ''[[SMG4 & SMG3 Look Back On Their Adventures]]''
+}}
+{{Video Page Intro (ver. 2)
+|Series name = SMG4
+|Season number = 15
+|no1 = sixth
+|no2 = nine hundred and twenty-first
+|no3 = six hundred and ninety-ninth
+|upload date = February 22, 2025
+|new info = This is the fifth installment of the [[SMG4 and SMG3]] sub-series, the first to also physically involve another character other than the namesakes of the series
+}}
+== Synopsis ==
+The boys are back playing some Gmod Death run and things get a lil outta hand
+
+== Summary ==
+Mario and the SMGs run a GMod deathrun course, with the plumber as the hunter in charge of impeding their wacky progress.
+
+== Plot ==
+{{Section Stub}}Earlier on, Mario spawns out of a toilet to beat up SMG4 for making fun of him. When he goes for it again after another round of Unsportsmanlike Gloating, SMG4 knocks him back out just in time... and is jumped by three more Marios. Then the entire toilet room becomes filled with angry Marios after SMG4 "betrays" him.{{Expand}}SMG4, SMG3 and Mario are playing some gmod smg4 is in the bathroom
+
+{{#SQuote:|text=THAT'S ************* CHEATING|speaker=[[Mario]]|receiver=[[SMG4]]|attribution=|source=|id=LICS-PHFN-F5L9|template=}}
+
+== Characters ==
+=== Main characters ===
+* [[SMG3]]
+* [[SMG4]]
+* [[Mario]]
+
+=== Cameos ===
+* [[Koopa Troopa]]s {{note|on gang's computers}}
+* [[Thwomp]]s {{note|on gang's computers}}
+* [[Chain Chomp]]s {{note|on gang's computers}}
+* [[Cheep Cheep]]s {{note|on gang's computers}} 
+* [[Peach Toadstool]] painting, human form, illusion, on gang's computers
+* [[Bowser]] {{note|on gang's computers}}
+* [[Goomba]]s {{note|on gang's computers}}
+
+== Voices Used ==
+* [[Luke Lerdwichagul]] as SMG4
+* [[James Bailey]] as SMG3
+
+== Music Used ==
+{{Music Needed}}
+
+== Trivia ==
+* The same map used in this episode is the same as the main setting of 2023's [[SMG4: SMG4 & SMG3 Are Forced To Hold Hands|SMG4 & SMG3 Are Forced To Hold Hands]].
+* Since this episode doesn’t have the prefix, this is a new episode of the SMG4 & SMG3 series rather than a new episode from the main series. This suggests that the prefix is only used for main SMG4 episodes to differentiate main from other side episodes, and it would likely do the same thing for the [[SMG4 CREW|SMG4 CREW / Mario Reacts]] episodes.
+* The video is recorded on January 15, 2025. During the recording, [[James Bailey]] took control of Glitch Productions’ steam account and renamed to “SMG3” for the video.
+**Later he would rename the account to mess with the fans for fun.<ref>https://x.com/Not_Jame/status/1894669910367989964</ref>
+
+== Sources ==
+{{Reflist}}
+
+== Navigation ==
+{{SMG4 Channel Nav}}
+[[Category:Season 15]]
+[[Category:Bloopers made in 2025]]
+[[Category:SMG4 Episodes]]
+[[Category:Bloopers which exceed more than 1 million views]]
+[[Category:Episodes focusing on Mario]]
+[[Category:Episodes focusing on SMG4]]
+[[Category:Episodes focusing on SMG3]]
+[[Category:SMG4 Channel Videos]]
