@@ -1,0 +1,77 @@
+{{Location Infobox
+|title = Didney Worl
+|image = Didney Worl Sign.png
+|owner =[[Mickey Mouse]] (formerly)<br>[[Mr. Puzzles]] (temporarily)<br>Unknown person 
+|type = Theme Park
+|address = [[Francisco Fajardo]], [[Mushroom Kingdom]]
+|first = [[R64: Mario's Road Trip]]
+|latest=[[SMG4: One Last Splatfest]]{{Note|mentioned}}
+|ruler=[[Mr. Puzzles]] (formely)
+|closure=September 28, 2024 (Didney Worl) {{Note|reopened later}}<br>October 19, 2024 ([[Puzzle Park]])|opening=Prior to ''[[R64: Mario's Road Trip|Mario's Road Trip]]'' (Didney Worl)<br>October 5, 2024 ([[Puzzle Park]])<br>Between October 6, 2024 and December 20, 2025 (Didney Worl; reopened)}}
+
+'''Didney Worl''' is a [[Didney]] theme park. As its name implies, it is a parody of the real life Walt Disney World, specifically the Magic Kingdom in Orlando, Florida. The park is shown to be rather run down. It is located in [[Francisco Fajardo]] in the [[Mushroom Kingdom]]. It was a amazing park ever since [[SMG4]], [[Mario]] and [[Toad]] did a [[R64: Mario's Road Trip|road trip]] to go that place.
+
+During the events of [[Mr. Puzzles Clubhouse]], it was taken over by [[Mr. Puzzles]] and changed into [[Puzzle Park]], in order to fulfill his childhood dream of owning an amusement park ''the hard way''.
+
+After the events of the [[SMG4: War Of The Fat Italians 2024|War Of The Fat Italians 2024]], Puzzle Park was now permanently closed following Mr. Puzzles' arrest, and Didney has shut down forever as a result since Mr. Puzzles owned it after [[Mr. Puzzles Clubhouse|the incident]] involving [[Mickey Mouse]]. Following the park's closure, SMG4 has acquired new rides he salvaged out of the destroyed park to boost the Showgrounds' business, Thus Didney was officially abandoned to this day.
+
+However, as of [[SMG4: One Last Splatfest]], it was revealed that Didney reopened since SMG4 offered a trip to [[Nintendofan997|X]] and [[FightingMario54321|FM]] to [[Didney Worl]] after those moments in [[Inkopolis]].
+
+==Appearances==
+*[[R64: Mario's Road Trip]] {{debut}}
+*[[SMG4: Mario goes to DIDNEY WORL]]
+*[[R64: Mario's Boat Trip]] {{note|DidneySea}}
+*[[SMG4: Mario Waits For The Bus]] {{Mentioned}}
+*[[REMASTERED64: Mario's Road Trip]]
+*[[Mr. Puzzles Clubhouse]]
+*[[Welcome To Puzzle Park]] {{Note|rebranded to [[Puzzle Park]]}}
+*[[Step Right Up]] {{Note|rebranded to [[Puzzle Park]]}}
+*[[SMG4: War Of The Fat Italians 2024|War Of The Fat Italians 2024]] {{Note|rebranded to [[Puzzle Park]] and later closed down.}}
+*[[SMG4: SOUL SEARCH]] {{Note|picture}}
+* [[SMG4: War Of The Fat Italians 2025]] {{note|debut appearance}}
+* [[SMG4: One Last Splatfest]] {{Note|mentioned ; Puzzle Park rebranded back to Didney Worl}}
+
+==Staff==
+*[[Mr. Puzzles]] (ruler)
+*[[Demoman]] (ticket collector)
+*[[Mickey Mouse]] (security guard, former ruler)
+*[[Solid Snake]] (ride operator)
+*[[Donald Duck]] (carnival game operator)
+*[[Ariel]] (unknown occupation)
+
+==Attractions==
+*The Big Spinner (operated by Solid Snake)
+*Bumper Cars
+*The Race (new version)
+*Ferris Wheel
+*Haunted House (a parody of the Haunted Mansion)
+*Log Flume Ride (a parody of Splash Mountain)
+*Roller Coaster
+*Drop Tower
+*Car (a parody of test track)
+
+==GMOD maps==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=251850928 gm_themepark]: Theme Park
+*sd_doomsday_event: Carnival of Carnage {{Note|TF2 map}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=169600867 GM_BigIsland] {{Note|DidneySea}}
+
+==Trivia==
+*Despite being called Didney Worl, it is more closely based on Disney's California Adventure.
+*The park also has a sister location called Didney Sea, a parody of either Tokyo DisneySea or the various Disneyland parks.
+*It's name is based off a meme where characters from animated films in a unusual derp mode where the text says "DIDNEY WORL"
+
+==Gallery==
+<gallery>
+the big spinner.PNG|The Big Spinner at Didney worl.
+MickeyHanging.png|Mickey Mouse hanging onto the roller coaster.
+SMG4BumperCars.gif|The Bumper Cars.
+DidneySea.png|DidneySea.
+</gallery>
+{{Location Navigation}}
+[[Category:A to Z]]
+[[Category:Locations]]
+[[Category:Parodies]]
+[[Category:Destroyed]]
+[[Category:Article stubs]]
+[[Category:Recurring places]]
+[[Category:Destroyed locations]]
