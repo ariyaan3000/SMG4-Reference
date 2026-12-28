@@ -1,0 +1,98 @@
+{{Stub}}
+{{Character Tab|General|No|nocostumes|no}}
+{{Character Infobox
+|name=[[File:MarieGlitchLogo.png|center|100px]]
+|image=<gallery>
+File:Marie Render (Promo).png|Render (Promo)
+File:Marie Render (S3).png|Render (S3, in-game)
+File:Marie Render.webp|Render (S1, in-game)
+File:Marie2.png|GMOD
+</gallery>
+|imagecaption=
+|first=[[SMG4: If Mario Was In... Splatoon]]
+|last=[[SMG4: One Last Splatfest]]
+|inspiration=
+|fullname=
+|alias=
+|birthday=
+|age=At least 17
+At least 19 (in Splatoon 2)
+At least 24 (in Splatoon 3)
+|status=Alive
+|occupation=
+|alliance=
+|goal=
+|home=[[Inkopolis]]
+|nationality = [[File:Inkopolisflag.png|25px]] Inkopolitan<br>Calamari County <small>(Splatoon canon)</small>
+|family=[[Callie]] (Cousin)<br>[[Heavy Squid]] (Cousin)<br>[[Cap'n Cuttlefish]] (Grandfather)
+|friends=
+|minions=
+|enemies=
+|likes=
+|dislikes=[[Bob Bobowski]]
+|powers=
+|weapons=
+|quote=Staaaay fresh!
+|signature=
+}}
+
+'''Marie''' (in Japanese: '''ホタル''', Hepburn: Hotaru) is a minor character in the [[SMG4 (series)|SMG4 series]].
+
+She is a part of the Squid Sisters pop idol duo and a host of [[Inkopolis]] News, alongside her co host cousin [[Callie]]. The duo originates from the ''Splatoon'' series and first appeared in [[SMG4: If Mario Was In... Splatoon]].
+
+==History==
+Marie first appeared in [[SMG4: If Mario Was In... Splatoon]].
+
+Presumably, she was one of the many victims of the inknapper caused by Anime characters created by [[Francis]]. At the very least, she decided not to show up for the news on account on what was happening.
+
+{{Incomplete}}
+
+==Appearance==
+Marie is a very fashionable Inkling, and has a more laid-back design in comparison to her cousin. Her tentacles, which are light gray, are tied in a large bow on the right side of her head, with the ends wrapped around to the other side and curling up slightly at the ends, along with a bang swept to the left of her face. Marie also has a faint green tinge at the ends of her tentacles. She has large, downturned eyes with gold irises and light brown pupils in the shape of a plus or a 'ninja star'. Her eye markings end in small, slightly curved points, and her eyebrows are large and oval shaped. Her ears are slightly narrower, longer, and downturned than those of the average Inkling, and on them she wears a pair of chunky, milky white earrings.
+Her outfit, which appears to be a corset dress with green lacing in the back, is black with a reflective texture, as if covered in sequins. On the front are three bright green marks which, somewhat morbidly, are made to look like the cuts made in squid when it is cooked, and the underside of the skirt portion is also bright green. With this outfit, she wears lime green tights, black shorts, white gloves, and a small, white, pointed neck accessory giving the impression of a shirt collar. On her feet, Marie wears a pair of black wedge shoes with a texture similar to leather, which have a shiny green material on the bottom and two green buttons on either side of the ankle. She wears a green and white hat resembling a calamari ring, and has a birthmark or a beauty mark on her right cheek. It was revealed in Splatoon 2 that she has scars where Callie hit her with a bug net.
+
+==Personality==
+{{Expand}}
+????
+
+==Appearances==
+===Episodes=== 
+*[[SMG4: The Splatfest Incident]]
+*[[SMG4: The Inkling Disappearances]] {{Mentioned}}
+*[[SMG4: Final Hours]] {{Cameo}}
+*[[SMG4: The Grand Festival]] {{note|Toy}}
+*[[SMG4 Movie: Meggy's Destiny]]
+*[[SMG4: Deleted.]] {{Cameo}}
+*[[SMG4: THE 5,000,000 SUB SPECIAL]] {{Note|Thumbnail Only}}
+*[[SMG4: One Last Splatfest]]
+===If Mario Was In...=== 
+*[[SMG4: If Mario Was In... Splatoon]] {{debut}}
+*[[SMG4: If Mario Was In... Splatoon 3]] {{Cameo}}
+===War of the Fat Italians=== 
+*[[SMG4: War Of The Fat Italians 2018]]
+*[[SMG4: War Of The Fat Italians 2025]] {{Cameo}}
+===SSENMODNAR=== 
+*[[2 MILLION FAN COLLABERATION SPECIAL! (SSENMODNAR)]] ([https://www.youtube.com/user/LizzietheRatcicle15 LizzietheRatcicle15] Ver.)
+*[[SMG4: 3 MILLION SUB FAN COLLABORATION!]] (LizzietheRatcicle15 Ver.)
+===Non-Episodic=== 
+*[[Mario Reacts To Nintendo Memes 4]]
+
+==GMOD model==
+{{Removed Models}}
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=730457653 <s>Splatoon 1</s>] <sup>[https://cdn.discordapp.com/attachments/1232927437034094623/1232927437738999828/enhanced_squid_sisters_now_featuring_casuals_7304576530.7z?ex=6639bd27&is=66386ba7&hm=99684c9a445e1a44c0c77c8c31f5aa868b31f3102fe09965b15c87499bcdfdb0& <nowiki>[download]</nowiki>]</sup>
+*Splatoon 2
+**Normal <sup>[https://cdn.discordapp.com/attachments/1232927437034094623/1232930243120205834/splatoon_2_squid_sisters_model_pack_1433606634.7z?ex=6639bfc4&is=66386e44&hm=d2c5038358b1bf58913aaafe980e3e2d2a62988d6d24ae2ebc640d5993817aae& <nowiki>[download]</nowiki>]</sup>
+**Octo Sisters <sup>[https://cdn.discordapp.com/attachments/1232927437034094623/1232930242335739934/splatoon_2_octo_sisters_2291930377.7z?ex=6639bfc4&is=66386e44&hm=f71fb604083571ddad1c1d3f43ef61419ee904cc887f76c4a04c9f96798257c2& <nowiki>[download]</nowiki>]</sup>
+*Splatoon 3 <sup>[https://cdn.discordapp.com/attachments/1232927437034094623/1232930243975843870/splatoon_3_squid_sisters_model_pack_3001631790.7z?ex=6639bfc4&is=66386e44&hm=9b8f3af4fcf2d97bf0a6ff8ee01ae95a10ae561f2f1bfd28f247a6058f214e3b& <nowiki>[download]</nowiki>]</sup>
+{{Character Navbox}}
+[[Category:Nintendo]]
+[[Category:Minor Characters]]
+[[Category:Females]]
+[[Category:Inklings]]
+[[Category:Game Characters]]
+[[Category:Splatoon Characters]]
+[[Category:Season 7 Debuts]]
+[[Category:Squids]]
+[[Category:Splatoon]]
+[[Category:War of the Fat Italians Characters]]
+[[Category:Ssenmodnar characters]]
