@@ -1,0 +1,29 @@
+{{Location Infobox
+|title = Meggy's Apartment
+|image = 1500x500.jpg
+|first =  [[SMG4: The Splatfest Incident]]|latest=[[SMG4 Movie: Meggy's Destiny]]}}
+'''13 Woomy Avenue'''  is a minor location and is the apartment where [[Meggy Spletzer]] used to live. It is located further south of Inkopolis Plaza, just south of the Inkopolis Plaza subway station. As of April 18, 2020, she has moved out of the apartment and moved into [[Meggy's House|her own house]] in the [[Mushroom Kingdom]] in the episode [[SMG4: Meggy Moves In]].
+
+== Appearances ==
+*[[SMG4: The Splatfest Incident]]
+*[[SMG4: A Day In The Life Of Everyone]]
+*[[SMG4: Smart Mario]]
+*[[SMG4: SMG4 Runs Out of Memes]]
+*[[SMG4 Movie: Meggy's Destiny]]
+
+==Gallery==
+<gallery>
+Meggy's Apartment Destroyed.jpeg|Meggy's apartment ransacked by [[Francis]] and the [[Anime Cartel]].
+1500x500.jpg|Meggy's apartment as seen on SMG4's channel banner after [[SMG4: Bowser Loses Custody Of His Children]] was released.
+</gallery>
+
+==GMOD map==
+*[https://steamcommunity.com/sharedfiles/filedetails/?id=188679232 gm_highriseapartmentiguess]
+{{Location Navigation}}
+[[Category:Locations]]
+[[Category:A to Z]]
+[[Category:Areas]]
+[[Category:Splatoon]]
+[[Category:Buildings]]
+[[Category:Towns]]
+[[Category:SuperMarioGlitchy4 Wiki]]
